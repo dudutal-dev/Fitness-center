@@ -8,7 +8,11 @@ export const NAMES = [
   { name: 'טל', en: 'Tal', he: '\u05d8\u05dc', slug: 'tal', sex: 'm', spoken: 'טַל' },
   { name: 'טל', en: 'Tal', he: '\u05d8\u05dc', slug: 'tal_f', sex: 'f', spoken: 'טַל' },
   { name: 'שירה', en: 'Shira', he: '\u05e9\u05d9\u05e8\u05d4', slug: 'shira', sex: 'f', spoken: 'שִׁירָה' },
-  { name: 'שרית', en: 'Sarit', he: '\u05e9\u05e8\u05d9\u05ea', slug: 'sarit', sex: 'f', spoken: 'שָׂרִית' },
+  { name: 'שרית', en: 'Sarit', he: '\u05e9\u05e8\u05d9\u05ea', slug: 'sarit', sex: 'f', spoken: 'סָרִית' },   // בסמך: 'שָׂרִית' נקרא לא נכון (בעל המוצר, 16.12.2026)
+  // לילך, דנה, ליאת (בקשת בעל המוצר, 16.12.2026)
+  { name: 'לילך', en: 'Lilach', he: '\u05dc\u05d9\u05dc\u05da', slug: 'lilach', sex: 'f', spoken: 'לִילַךְ' },
+  { name: 'דנה', en: 'Dana', he: '\u05d3\u05e0\u05d4', slug: 'dana', sex: 'f', spoken: 'דָּנָה' },
+  { name: 'ליאת', en: 'Liat', he: '\u05dc\u05d9\u05d0\u05ea', slug: 'liat', sex: 'f', spoken: 'לִיאַת' },
   { name: 'יפעת', en: 'Yifat', he: '\u05d9\u05e4\u05e2\u05ea', slug: 'yifat', sex: 'f', spoken: 'יִפְעַת' },
   { name: 'דודו', en: 'Dudu', he: '\u05d3\u05d5\u05d3\u05d5', slug: 'dudu', sex: 'm', spoken: 'דוּדוּ' },
   { name: 'אלכס', en: 'Alex', he: '\u05d0\u05dc\u05db\u05e1', slug: 'alex', sex: 'm', spoken: 'אָלֶקְס' },

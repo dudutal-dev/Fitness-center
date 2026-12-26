@@ -1,0 +1,6012 @@
+{
+ "version": 1,
+ "updated": "2026-12-26",
+ "note": "המקור היחיד לערכים. מספרי הקול, אחוזי הדיבור והספים הם הצעת עיצוב שנגזרה מהמחקר ולא ממצא מדוד; ראו references/evidence-safety.md",
+ "families": {
+  "meditation": "מדיטציה בהליכה",
+  "coaching": "הליכה אימונית (קואוצ'ינג)",
+  "journey": "מסע פנימי",
+  "walk": "אימון הליכה",
+  "run": "ריצה"
+ },
+ "evidence_labels": {
+  "E": "יש מחקר על הרכיב המרכזי (לא על הגרסה הקולית בהליכה)",
+  "T": "מסורת מתועדת",
+  "C": "מנהג מקצועי",
+  "D": "עיצוב שלנו",
+  "B": "אמונה או סמל, בלי תמיכה מחקרית"
+ },
+ "talk_levels": {
+  "full": 1,
+  "light": 0.55,
+  "quiet": 0.22
+ },
+ "talk_length_exponent": 0.5,
+ "paces": {
+  "stand": {
+   "he": "עמידה",
+   "of_usual": [
+    0,
+    0
+   ]
+  },
+  "very_slow": {
+   "he": "איטי מאוד",
+   "of_usual": [
+    0.25,
+    0.5
+   ]
+  },
+  "slow": {
+   "he": "מעט איטי מהרגיל",
+   "of_usual": [
+    0.85,
+    0.95
+   ]
+  },
+  "natural": {
+   "he": "הקצב הטבעי שלי",
+   "of_usual": [
+    0.95,
+    1.08
+   ]
+  },
+  "brisk": {
+   "he": "זריז: אפשר לדבר, לא לשיר",
+   "of_usual": [
+    1.12,
+    1.3
+   ]
+  },
+  "power": {
+   "he": "נמרץ: כמה מילים בכל פעם",
+   "of_usual": [
+    1.3,
+    1.5
+   ]
+  },
+  "intervals": {
+   "he": "מהיר ואיטי לסירוגין"
+  },
+  "easy_run": {
+   "he": "ריצה קלה: אפשר לספר סיפור"
+  },
+  "run_walk": {
+   "he": "ריצה קלה והליכה לסירוגין"
+  },
+  "tempo": {
+   "he": "טמפו: 3–5 מילים"
+  }
+ },
+ "pace_modes": {
+  "none": {
+   "he": "בלי הכוונת קצב",
+   "rule": "לא מדברים על קצב. שינוי קצב רק כחלק מהתסריט"
+  },
+  "soft": {
+   "he": "רכה",
+   "window_s": 60,
+   "fast": 0.2,
+   "slow": null,
+   "clear": 0.12,
+   "ignore_first_s": 120,
+   "hold_s": 40,
+   "gap_s": 240,
+   "max_per": "1 לכל 10 דקות"
+  },
+  "easy": {
+   "he": "הליכה קלה",
+   "window_s": 90,
+   "fast": 0.15,
+   "slow": 0.15,
+   "clear": 0.08,
+   "ignore_first_s": 90,
+   "hold_s": 30,
+   "gap_s": 180,
+   "max_per": "1 לכל 8 דקות"
+  },
+  "brisk": {
+   "he": "הליכה מהירה",
+   "window_s": 90,
+   "fast": 0.18,
+   "slow": 0.12,
+   "clear": 0.06,
+   "ignore_first_s": 90,
+   "hold_s": 30,
+   "gap_s": 180,
+   "max_per": "להגביר 2, לשחרר 1",
+   "when": "יעד 4.5 קמ״ש ומעלה",
+   "slower_walker": {
+    "when": "יעד 3–4.5 קמ״ש",
+    "window_s": 120,
+    "fast": 0.2,
+    "slow": 0.15,
+    "clear": 0.08,
+    "ignore_first_s": 120,
+    "hold_s": 30,
+    "gap_s": 180,
+    "max_per": "להגביר 1, לשחרר 1"
+   },
+   "feel": {
+    "when": "יעד מתחת ל-3 קמ״ש, או בלי כיול",
+    "max_per": "0; רק משפטים קבועים"
+   }
+  },
+  "iwt": {
+   "he": "אינטרוולים 3–3",
+   "fast_part": {
+    "window_s": 45,
+    "slow": 0.12,
+    "fast": null,
+    "clear": 0.06,
+    "ignore_first_s": 45,
+    "hold_s": 15,
+    "max_per": "1 למקטע"
+   },
+   "easy_part": {
+    "window_s": 45,
+    "slow": null,
+    "fast": 0.15,
+    "clear": 0.08,
+    "ignore_first_s": 45,
+    "hold_s": 20,
+    "max_per": "1 למקטע"
+   }
+  },
+  "mindful_run": {
+   "he": "תקרה בלבד",
+   "window_s": 60,
+   "fast": 0.08,
+   "slow": null,
+   "clear": 0.03,
+   "ignore_first_s": 90,
+   "hold_s": 45,
+   "gap_s": 120,
+   "max_per": "2, ואז מציעים דקת הליכה"
+  },
+  "easy_run": {
+   "he": "ריצה קלה",
+   "window_s": 60,
+   "fast": 0.08,
+   "slow": 0.12,
+   "clear": 0.03,
+   "ignore_first_s": 90,
+   "hold_s": 20,
+   "gap_s": 120,
+   "max_per": "1 לקילומטר"
+  },
+  "tempo": {
+   "he": "טמפו",
+   "window_s": 60,
+   "fast": 0.06,
+   "slow": 0.06,
+   "clear": 0.03,
+   "ignore_first_s": 60,
+   "hold_s": 20,
+   "gap_s": 120,
+   "max_per": "1 לכל 4 דקות"
+  },
+  "run_interval": {
+   "he": "ממוצע המקטע",
+   "fast": 0.05,
+   "slow": 0.05,
+   "rule": "משוב רק אחרי המקטע"
+  }
+ },
+ "music": {
+  "silence": {
+   "he": "כמעט שקט",
+   "bpm": null,
+   "spec": "צליל ארוך אחד כל 15–30 שניות, והרבה אוויר סביבו; הפעמון מסמן מעליו"
+  },
+  "nature": {
+   "he": "קרובה לטבע",
+   "bpm": null,
+   "spec": "מים, רוח ומיתר בודד, חלש מאוד, כדי שצלילי המקום יישמעו מעליה; אוזניות במצב שקיפות"
+  },
+  "drone": {
+   "he": "משטח בלי קצב",
+   "bpm": null,
+   "spec": "דרון ופדים רכים, קערות; בלי תופים ובלי לחן קליט; עמום מתחת ל-90 הרץ"
+  },
+  "soft_pulse": {
+   "he": "דופק חלש",
+   "bpm": [
+    60,
+    85
+   ],
+   "spec": "פסנתר רך, הנדפן, נבל; לא צמוד לצעד. בריצה או במנטרה אפשר חצי קצב"
+  },
+  "warm": {
+   "he": "חם",
+   "bpm": [
+    60,
+    84
+   ],
+   "spec": "מיתרים, קלימבה, מקהלה בלי מילים; גל עדין באמצע"
+  },
+  "bright": {
+   "he": "מתבהר",
+   "bpm": [
+    80,
+    112
+   ],
+   "spec": "עולה בהדרגה: 80 ← 100 ← 112; שכבת קצב נכנסת בחלק השלישי"
+  },
+  "reflect": {
+   "he": "רקע לחשיבה",
+   "bpm": [
+    80,
+    95
+   ],
+   "spec": "מוטיב אחד, צפיפות נמוכה, בלי שירה; נשאר נמוך ושטוח גם בשתיקה שאחרי שאלה; בהתחייבות 106–116"
+  },
+  "action": {
+   "he": "תנועה",
+   "bpm": [
+    100,
+    116
+   ],
+   "spec": "קיק קל ותופי יד; בלי שירה"
+  },
+  "journey": {
+   "he": "קשת מסע",
+   "bpm": [
+    60,
+    115
+   ],
+   "spec": "60–70 ← 80–100 ← 100–115 או גל בלי קצב ← שקט מוכרז ← 60–80; תופי מסגרת, דרון, קול בלי מילים; הנושא מההתחלה חוזר בסוף"
+  },
+  "walk_mid": {
+   "he": "הליכה בינונית",
+   "bpm": [
+    98,
+    114
+   ],
+   "spec": "גרוב נעים; שירה מותרת"
+  },
+  "walk_brisk": {
+   "he": "הליכה מהירה",
+   "bpm": [
+    115,
+    125
+   ],
+   "spec": "פעמה ברורה, פעמה לצעד; כאן הסנכרון הכי טבעי"
+  },
+  "walk_power": {
+   "he": "הליכה נמרצת",
+   "bpm": [
+    125,
+    138
+   ],
+   "spec": "ארבעה־על־הרצפה"
+  },
+  "intervals_walk": {
+   "he": "גל מרובע",
+   "bpm": [
+    104,
+    132
+   ],
+   "spec": "איטי 100–110, מהיר 125–138; המעבר על תיבה, עם אות מוזיקלי"
+  },
+  "run_ambient": {
+   "he": "אווירה",
+   "bpm": [
+    78,
+    84
+   ],
+   "spec": "חצי קצב (156–168) או בלי קצב; נמוך; בלי מילים"
+  },
+  "run_easy": {
+   "he": "ריצה קלה",
+   "bpm": [
+    155,
+    168
+   ],
+   "spec": "או חצי קצב 78–84; או 123–140 לא מסונכרן, למצב רוח"
+  },
+  "run_fast": {
+   "he": "טמפו ואינטרוולים",
+   "bpm": [
+    170,
+    185
+   ],
+   "spec": "התאוששות 120–140 בלי סנכרון"
+  }
+ },
+ "types": [
+  {
+   "id": "steps",
+   "family": "meditation",
+   "name": "צעד אחר צעד",
+   "term": "FA · קשב ממוקד; caṅkama; תרגול בהליכה (MBSR)",
+   "aim": "לייצב קשב ולהרגיע עומס",
+   "anchor": "כפות הרגליים: שמאל, ימין",
+   "minutes": {
+    "min": 10,
+    "default": 20,
+    "max": 45,
+    "choices": [
+     10,
+     20,
+     30,
+     45
+    ]
+   },
+   "talk30": 15,
+   "tone": "נמוך, רך, ענייני; משפט יורד בסופו",
+   "music": "drone",
+   "pace_mode": "none",
+   "evidence": "E",
+   "rating": "green",
+   "running": "light",
+   "speed_up": "ישנוניות או קהות: \"אפשר קצת יותר חי, ולהרגיש את הדחיפה\"",
+   "slow_down": "מוח רץ: \"אפשר לרכך את הצעד\"",
+   "avoid": "",
+   "pre": "",
+   "stages": [
+    {
+     "name": "עמידה והגעה",
+     "pct": 10,
+     "pace": "stand",
+     "talk": 28,
+     "say": "תנוחה, משקל על כפות הרגליים, מה התרגול ומה עושים כשהמחשבה נודדת"
+    },
+    {
+     "name": "קצב טבעי",
+     "pct": 15,
+     "pace": "natural",
+     "talk": 20,
+     "say": "הולכים דקה בלי משימה, ואז \"שמאל, ימין\" על כמה צעדים"
+    },
+    {
+     "name": "עוגן",
+     "pct": 35,
+     "pace": "natural",
+     "talk": 24,
+     "say": "הזמנה קצרה לחזור לצעד הבא, כל 2–3 דקות"
+    },
+    {
+     "name": "שקט",
+     "pct": 30,
+     "pace": "natural",
+     "talk": 8,
+     "say": "פעמון או משפט אחד. ההכרזה על השקט נאמרת לפניו"
+    },
+    {
+     "name": "הרחבה וסיום",
+     "pct": 10,
+     "pace": "slow",
+     "talk": 20,
+     "say": "מרחיבים מהרגליים לכל הגוף ולרחוב; עוצרים; מה השתנה"
+    }
+   ],
+   "voice": {
+    "profile": "mindful",
+    "default_voice": "אישה",
+    "alt_voice": "גבר",
+    "apparent_age": "35–50",
+    "timbre": "חם, מודאלי, מעט אוורירי",
+    "tone_arc": "ברור ומעשי → יבש ורך, כמעט בלי תוכן → מעט בהיר יותר",
+    "tts_tags": "[calm] [softly]",
+    "wpm_voicing": [
+     105,
+     120
+    ],
+    "wpm_with_pauses": [
+     60,
+     70
+    ],
+    "pause_in_block_s": [
+     1.5,
+     3
+    ],
+    "silence_between_blocks_s": [
+     60,
+     150
+    ],
+    "pitch_shift_semitones": [
+     -2,
+     -1
+    ],
+    "pitch_range_semitones": [
+     5,
+     7
+    ],
+    "level_db_vs_neutral": -2,
+    "stability": 0.65,
+    "similarity": 0.8
+   }
+  },
+  {
+   "id": "noting",
+   "family": "meditation",
+   "name": "ציון עדין",
+   "term": "sati · ציון / תיוג (noting, labelling)",
+   "aim": "ללמוד לראות מחשבה בלי להיסחף",
+   "anchor": "מילה אחת לכל מה שבולט: \"חושבים\", \"שומעים\", \"מרגישים\"",
+   "minutes": {
+    "min": 15,
+    "default": 20,
+    "max": 40,
+    "choices": [
+     15,
+     20,
+     30,
+     40
+    ]
+   },
+   "talk30": 17,
+   "tone": "יבש מעט, מדויק, בלי דרמה",
+   "music": "drone",
+   "pace_mode": "none",
+   "evidence": "T",
+   "rating": "green",
+   "running": "light",
+   "speed_up": "כשהציון נעשה עצל או מנומנם",
+   "slow_down": "כשהציון רודף אחרי מחשבות",
+   "avoid": "לא לציין כל צעד לאורך זמן; לא \"תרדפו אחרי המחשבה\"",
+   "pre": "",
+   "stages": [
+    {
+     "name": "הגעה לצעדים",
+     "pct": 15,
+     "pace": "natural",
+     "talk": 30,
+     "say": "עוגן בכפות הרגליים, והסבר של הציון בשני משפטים"
+    },
+    {
+     "name": "תרגול מודרך",
+     "pct": 30,
+     "pace": "natural",
+     "talk": 34,
+     "say": "שלוש דוגמאות לציון, ואז לבד; תזכורת כל 90 שניות"
+    },
+    {
+     "name": "לבד",
+     "pct": 40,
+     "pace": "natural",
+     "talk": 14,
+     "say": "משפט אחד כל 3–4 דקות"
+    },
+    {
+     "name": "חזרה לצעדים וסיום",
+     "pct": 15,
+     "pace": "slow",
+     "talk": 22,
+     "say": "מניחים את המילים; נשארים עם הצעד"
+    }
+   ],
+   "voice": {
+    "profile": "mindful",
+    "default_voice": "גבר",
+    "alt_voice": "אישה",
+    "apparent_age": "35–50",
+    "timbre": "יבש, מדויק",
+    "tone_arc": "מסביר ונעים → ענייני, כמו מישהו שמציין עובדות → רך",
+    "tts_tags": "[calm]",
+    "wpm_voicing": [
+     110,
+     122
+    ],
+    "wpm_with_pauses": [
+     60,
+     70
+    ],
+    "pause_in_block_s": [
+     1.5,
+     3
+    ],
+    "silence_between_blocks_s": [
+     60,
+     150
+    ],
+    "pitch_shift_semitones": [
+     -2,
+     -1
+    ],
+    "pitch_range_semitones": [
+     4,
+     6
+    ],
+    "level_db_vs_neutral": -2,
+    "stability": 0.65,
+    "similarity": 0.8
+   }
+  },
+  {
+   "id": "breath_steps",
+   "family": "meditation",
+   "name": "נשימה וצעדים",
+   "term": "ספירת צעדים בנשימה; Plum Village; gatha (משפט מלווה)",
+   "aim": "לתאם נשימה וצעד ולהירגע בתנועה",
+   "anchor": "כמה צעדים בשאיפה, כמה בנשיפה — כפי שהם",
+   "minutes": {
+    "min": 10,
+    "default": 20,
+    "max": 40,
+    "choices": [
+     10,
+     20,
+     30,
+     40
+    ]
+   },
+   "talk30": 15,
+   "tone": "לגאטו, על קצב הצעדים; מילה על צעד",
+   "music": "soft_pulse",
+   "pace_mode": "none",
+   "evidence": "E",
+   "rating": "green",
+   "running": "no",
+   "speed_up": "לא מגבירים; הספירה משתנה לבד עם הקצב",
+   "slow_down": "כשקשה לנשום או כשהספירה מתקצרת — מאטים או מפסיקים לספור",
+   "avoid": "בלי עצירת נשימה; בלי 4:6 בהליכה רגילה; לא \"נשימה עמוקה\" חוזרת; לא לטעון שנשיפה ארוכה \"מעלה HRV\"",
+   "pre": "",
+   "stages": [
+    {
+     "name": "הגעה",
+     "pct": 10,
+     "pace": "natural",
+     "talk": 24,
+     "say": "קודם מבחינים בנשימה הטבעית, בלי לשנות"
+    },
+    {
+     "name": "סופרים",
+     "pct": 25,
+     "pace": "natural",
+     "talk": 32,
+     "say": "\"כמה צעדים נכנסים בשאיפה? וכמה בנשיפה?\" ואז מאפשרים לנשיפה צעד אחד נוסף"
+    },
+    {
+     "name": "משפט מלווה",
+     "pct": 30,
+     "pace": "slow",
+     "talk": 22,
+     "say": "משפט קצר לשאיפה ומשפט לנשיפה, פעמיים, ואז בלב"
+    },
+    {
+     "name": "שקט",
+     "pct": 25,
+     "pace": "natural",
+     "talk": 6,
+     "say": "בלי מילים, או פעמון"
+    },
+    {
+     "name": "שחרור הספירה",
+     "pct": 10,
+     "pace": "slow",
+     "talk": 16,
+     "say": "מפסיקים לספור; הנשימה מנהלת את עצמה"
+    }
+   ],
+   "voice": {
+    "profile": "breath",
+    "default_voice": "אישה",
+    "alt_voice": "גבר",
+    "apparent_age": "35–50",
+    "timbre": "רך, מילה קצרה על צעד",
+    "tone_arc": "שואל בסקרנות → קצבי, על רשת הצעדים → משחרר, בלי קצב",
+    "tts_tags": "[softly] [rhythmic]",
+    "wpm_voicing": [
+     95,
+     110
+    ],
+    "wpm_with_pauses": [
+     55,
+     65
+    ],
+    "pause_in_block_s": [
+     1,
+     2
+    ],
+    "silence_between_blocks_s": [
+     60,
+     90
+    ],
+    "pitch_shift_semitones": [
+     0,
+     0
+    ],
+    "pitch_range_semitones": [
+     3,
+     5
+    ],
+    "level_db_vs_neutral": -1,
+    "stability": 0.65,
+    "similarity": 0.8
+   }
+  },
+  {
+   "id": "mantra",
+   "family": "meditation",
+   "name": "מילה בצעדים",
+   "term": "mantra / japa; Buddho; מילה או צליל לכל צעד",
+   "aim": "לתת למוח אחיזה פשוטה בקצב רגיל או מהיר",
+   "anchor": "מילה בת שתי הברות על שני צעדים",
+   "minutes": {
+    "min": 10,
+    "default": 20,
+    "max": 45,
+    "choices": [
+     10,
+     20,
+     30,
+     45
+    ]
+   },
+   "talk30": 12,
+   "tone": "קצבי, אחיד, כמעט שיר לכת חרישי",
+   "music": "soft_pulse",
+   "pace_mode": "soft",
+   "evidence": "E",
+   "rating": "green",
+   "running": "yes",
+   "speed_up": "קהות: מילה מהירה יותר, וצעד איתה",
+   "slow_down": "אי שקט: מילה איטית יותר",
+   "avoid": "",
+   "pre": "",
+   "stages": [
+    {
+     "name": "בחירת מילה",
+     "pct": 12,
+     "pace": "natural",
+     "talk": 34,
+     "say": "שלוש הצעות ניטרליות, או מילה שלי; בלי שם קודש ובלי שיוך למסורת בלי הקשר"
+    },
+    {
+     "name": "בקול שקט",
+     "pct": 18,
+     "pace": "natural",
+     "talk": 26,
+     "say": "שמונה חזרות יחד על הצעדים"
+    },
+    {
+     "name": "בלב",
+     "pct": 50,
+     "pace": "natural",
+     "talk": 18,
+     "say": "שתיקה; תזכורת אחת כל 3–4 דקות"
+    },
+    {
+     "name": "המילה נושרת",
+     "pct": 20,
+     "pace": "slow",
+     "talk": 22,
+     "say": "נשאר רק הקצב; סיום"
+    }
+   ],
+   "voice": {
+    "profile": "breath",
+    "default_voice": "גבר",
+    "alt_voice": "אישה",
+    "apparent_age": "35–55",
+    "timbre": "עמוק ואחיד",
+    "tone_arc": "ידידותי → כמעט זמזום קצבי → נמוג",
+    "tts_tags": "[low, warm voice] [rhythmic]",
+    "wpm_voicing": [
+     95,
+     110
+    ],
+    "wpm_with_pauses": [
+     55,
+     65
+    ],
+    "pause_in_block_s": [
+     1,
+     2
+    ],
+    "silence_between_blocks_s": [
+     120,
+     240
+    ],
+    "pitch_shift_semitones": [
+     -2,
+     -1
+    ],
+    "pitch_range_semitones": [
+     3,
+     5
+    ],
+    "level_db_vs_neutral": -1,
+    "stability": 0.65,
+    "similarity": 0.8
+   }
+  },
+  {
+   "id": "senses",
+   "family": "meditation",
+   "name": "חמישה חושים",
+   "term": "FA לחושים; עוגן חיצוני",
+   "aim": "נוכחות, ועוגן בטוח למי שלא נוח לו עם הגוף או הנשימה",
+   "anchor": "צליל, אור, אוויר, מגע",
+   "minutes": {
+    "min": 10,
+    "default": 20,
+    "max": 45,
+    "choices": [
+     10,
+     20,
+     30,
+     45
+    ]
+   },
+   "talk30": 15,
+   "tone": "סקרן, קל, חיוך קטן בקול",
+   "music": "nature",
+   "pace_mode": "none",
+   "evidence": "E",
+   "rating": "green",
+   "running": "yes",
+   "speed_up": "רק אם הליכה איטית מדי מרדימה",
+   "slow_down": "כשעוברים ליד משהו שמזמין מבט",
+   "avoid": "",
+   "pre": "",
+   "stages": [
+    {
+     "name": "הגעה",
+     "pct": 10,
+     "pace": "natural",
+     "talk": 22,
+     "say": "המבט על הדרך; מה התרגול"
+    },
+    {
+     "name": "שומעים",
+     "pct": 25,
+     "pace": "natural",
+     "talk": 22,
+     "say": "קרוב, רחוק, הצעדים שלי; גם המכוניות"
+    },
+    {
+     "name": "רואים",
+     "pct": 25,
+     "pace": "natural",
+     "talk": 20,
+     "say": "צבע אחד, תנועה אחת, אור וצל"
+    },
+    {
+     "name": "מרגישים",
+     "pct": 20,
+     "pace": "slow",
+     "talk": 18,
+     "say": "אוויר על הפנים, קרקע מתחת"
+    },
+    {
+     "name": "הכול יחד",
+     "pct": 20,
+     "pace": "natural",
+     "talk": 18,
+     "say": "שתיקה, ואז סיום"
+    }
+   ],
+   "voice": {
+    "profile": "mindful",
+    "default_voice": "אישה",
+    "alt_voice": "גבר",
+    "apparent_age": "30–45",
+    "timbre": "קליל, חיוך קטן",
+    "tone_arc": "מזמין → מגלה, סקרן → רגוע ורחב",
+    "tts_tags": "[warm] [curious]",
+    "wpm_voicing": [
+     112,
+     125
+    ],
+    "wpm_with_pauses": [
+     60,
+     70
+    ],
+    "pause_in_block_s": [
+     1.5,
+     3
+    ],
+    "silence_between_blocks_s": [
+     60,
+     150
+    ],
+    "pitch_shift_semitones": [
+     -1,
+     0
+    ],
+    "pitch_range_semitones": [
+     7,
+     9
+    ],
+    "level_db_vs_neutral": -2,
+    "stability": 0.65,
+    "similarity": 0.8
+   }
+  },
+  {
+   "id": "open",
+   "family": "meditation",
+   "name": "מודעות פתוחה",
+   "term": "OM · open monitoring; choiceless awareness",
+   "aim": "מרחב; לא להיאחז בשום דבר",
+   "anchor": "מה שבולט ברגע הזה; הרגליים כעוגן גיבוי",
+   "minutes": {
+    "min": 20,
+    "default": 30,
+    "max": 60,
+    "choices": [
+     20,
+     30,
+     45,
+     60
+    ]
+   },
+   "talk30": 10,
+   "tone": "רחב, איטי, הרבה אוויר",
+   "music": "drone",
+   "pace_mode": "none",
+   "evidence": "E",
+   "rating": "green",
+   "running": "light",
+   "speed_up": "לא מבקשים להגביר",
+   "slow_down": "בשלב \"איסוף\"; רק מתוך התסריט",
+   "avoid": "לא למתחילים מוחלטים; בלי \"אין גבולות\" ובלי \"אתם נעלמים\"",
+   "pre": "",
+   "stages": [
+    {
+     "name": "עוגן בצעדים",
+     "pct": 20,
+     "pace": "natural",
+     "talk": 38,
+     "say": "5–6 דקות קשב ממוקד לפני שפותחים"
+    },
+    {
+     "name": "פותחים",
+     "pct": 15,
+     "pace": "natural",
+     "talk": 26,
+     "say": "\"מה בולט עכשיו? ... ועכשיו?\""
+    },
+    {
+     "name": "שהייה",
+     "pct": 50,
+     "pace": "natural",
+     "talk": 14,
+     "say": "פעמון כל 4–5 דקות, או משפט אחד"
+    },
+    {
+     "name": "איסוף",
+     "pct": 15,
+     "pace": "slow",
+     "talk": 22,
+     "say": "חזרה לרגליים, לשם המקום, לסיום"
+    }
+   ],
+   "voice": {
+    "profile": "mindful",
+    "default_voice": "אישה",
+    "alt_voice": "גבר",
+    "apparent_age": "40–55",
+    "timbre": "רחב, הרבה אוויר",
+    "tone_arc": "מייצב → שאלה תלויה באוויר → חוזר לקרקע",
+    "tts_tags": "[calm] [slowly]",
+    "wpm_voicing": [
+     100,
+     112
+    ],
+    "wpm_with_pauses": [
+     50,
+     60
+    ],
+    "pause_in_block_s": [
+     1.5,
+     3
+    ],
+    "silence_between_blocks_s": [
+     180,
+     300
+    ],
+    "pitch_shift_semitones": [
+     -2,
+     -1
+    ],
+    "pitch_range_semitones": [
+     5,
+     7
+    ],
+    "level_db_vs_neutral": -2,
+    "stability": 0.65,
+    "similarity": 0.8
+   }
+  },
+  {
+   "id": "body_check",
+   "family": "meditation",
+   "name": "הגוף הולך",
+   "term": "סריקת גוף קצרה בהליכה (walking body scan)",
+   "aim": "לשחרר מתח ולהחזיר תחושה",
+   "anchor": "אזור אחד בכל פעם, 20–40 שניות",
+   "minutes": {
+    "min": 10,
+    "default": 20,
+    "max": 30,
+    "choices": [
+     10,
+     20,
+     25,
+     30
+    ]
+   },
+   "talk30": 26,
+   "tone": "חם, איטי, מגע במילה",
+   "music": "drone",
+   "pace_mode": "none",
+   "evidence": "C",
+   "rating": "green",
+   "running": "light",
+   "speed_up": "לא מבקשים להגביר",
+   "slow_down": "בזמן הסריקה עצמה",
+   "avoid": "לא סריקה של 30–45 דקות בשכיבה; לא \"הריפוי זורם\"; כאב אמיתי — עוצרים, לא \"מתבוננים בו\"",
+   "pre": "",
+   "stages": [
+    {
+     "name": "הגעה",
+     "pct": 10,
+     "pace": "natural",
+     "talk": 16,
+     "say": "עיניים פקוחות; אם אזור לא נעים — מדלגים"
+    },
+    {
+     "name": "מלמטה למעלה",
+     "pct": 45,
+     "pace": "slow",
+     "talk": 50,
+     "say": "כפות רגליים, ברכיים, אגן, בטן, כתפיים, ידיים, לסת; 6–7 תחנות"
+    },
+    {
+     "name": "הגוף כולו",
+     "pct": 30,
+     "pace": "natural",
+     "talk": 12,
+     "say": "שקט, תחושה כללית אחת"
+    },
+    {
+     "name": "סיום",
+     "pct": 15,
+     "pace": "natural",
+     "talk": 22,
+     "say": "מה התרכך; צעד רגיל"
+    }
+   ],
+   "voice": {
+    "profile": "body",
+    "default_voice": "אישה",
+    "alt_voice": "גבר",
+    "apparent_age": "40–55",
+    "timbre": "נמוך, שווה, ירידות ארוכות",
+    "tone_arc": "מרגיע ונותן רשות → שטוח וארוך → מתעורר קצת",
+    "tts_tags": "[softly] [slowly]",
+    "wpm_voicing": [
+     100,
+     115
+    ],
+    "wpm_with_pauses": [
+     50,
+     60
+    ],
+    "pause_in_block_s": [
+     3,
+     5
+    ],
+    "silence_between_blocks_s": [
+     20,
+     45
+    ],
+    "pitch_shift_semitones": [
+     -2,
+     -2
+    ],
+    "pitch_range_semitones": [
+     4,
+     6
+    ],
+    "level_db_vs_neutral": -2.5,
+    "stability": 0.75,
+    "similarity": 0.8
+   }
+  },
+  {
+   "id": "metta",
+   "family": "meditation",
+   "name": "לב רחב",
+   "term": "mettā · נדיבות לב אוהבת (loving-kindness, LKM)",
+   "aim": "חיבור, רוך, פחות ביקורת עצמית",
+   "anchor": "ארבעה איחולים קצרים, על קצב הצעדים",
+   "minutes": {
+    "min": 15,
+    "default": 20,
+    "max": 40,
+    "choices": [
+     15,
+     20,
+     30,
+     40
+    ]
+   },
+   "talk30": 26,
+   "tone": "חם וקרוב, בלי מתיקות; הפסקה אחרי כל איחול",
+   "music": "warm",
+   "pace_mode": "none",
+   "evidence": "E",
+   "rating": "green",
+   "running": "light",
+   "speed_up": "לא מבקשים להגביר",
+   "slow_down": "בחזרות עצמן",
+   "avoid": "אדם קשה — רק בבחירה, ולא בהליכה הראשונה; נוסח ניטרלי למגדר",
+   "pre": "",
+   "stages": [
+    {
+     "name": "הגעה",
+     "pct": 10,
+     "pace": "natural",
+     "talk": 16,
+     "say": "הרגליים, ואז אזור הלב או תמונה של אדם"
+    },
+    {
+     "name": "אליי",
+     "pct": 22,
+     "pace": "natural",
+     "talk": 24,
+     "say": "\"שיהיה לי ביטחון. שיהיה לי קל.\" — או לאדם אהוב, אם קשה להתחיל בי"
+    },
+    {
+     "name": "לאדם אהוב",
+     "pct": 20,
+     "pace": "natural",
+     "talk": 20,
+     "say": "אותם איחולים; שקט של דקה"
+    },
+    {
+     "name": "לעוברים ולשבים",
+     "pct": 28,
+     "pace": "natural",
+     "talk": 20,
+     "say": "אדם אחד שחולף, בלי שידע; ואז שקט"
+    },
+    {
+     "name": "חזרה וסיום",
+     "pct": 20,
+     "pace": "slow",
+     "talk": 20,
+     "say": "האיחול האחרון חוזר אליי"
+    }
+   ],
+   "voice": {
+    "profile": "metta",
+    "default_voice": "אישה",
+    "alt_voice": "גבר",
+    "apparent_age": "35–50",
+    "timbre": "חיוך נשמע, התחלות רכות",
+    "tone_arc": "קרוב → איחול, ואז מקום לחזור עליו → אסיר תודה",
+    "tts_tags": "[warm] [gentle]",
+    "wpm_voicing": [
+     105,
+     115
+    ],
+    "wpm_with_pauses": [
+     50,
+     60
+    ],
+    "pause_in_block_s": [
+     4,
+     6
+    ],
+    "silence_between_blocks_s": [
+     30,
+     60
+    ],
+    "pitch_shift_semitones": [
+     0,
+     1
+    ],
+    "pitch_range_semitones": [
+     6,
+     8
+    ],
+    "level_db_vs_neutral": -2,
+    "stability": 0.6,
+    "similarity": 0.8
+   }
+  },
+  {
+   "id": "gratitude",
+   "family": "meditation",
+   "name": "הודיה",
+   "term": "gratitude practice; משפחה בונה (constructive)",
+   "aim": "להטות קשב לטוב בלי להכחיש את הקשה",
+   "anchor": "שלושה דברים: גוף, אדם, רגע",
+   "minutes": {
+    "min": 10,
+    "default": 20,
+    "max": 40,
+    "choices": [
+     10,
+     20,
+     30,
+     40
+    ]
+   },
+   "talk30": 17,
+   "tone": "חם, פשוט, מחייך",
+   "music": "warm",
+   "pace_mode": "soft",
+   "evidence": "E",
+   "rating": "green",
+   "running": "yes",
+   "speed_up": "בסיום: מצב הרוח עולה עם הצעד",
+   "slow_down": "אם ממהרים בבירור (מעל 20%) — הזמנה אחת, אף פעם לא בתוך שתיקה",
+   "avoid": "לא \"תודה גם על הכאב\"; לא חובה להרגיש",
+   "pre": "",
+   "stages": [
+    {
+     "name": "הגעה",
+     "pct": 10,
+     "pace": "natural",
+     "talk": 18,
+     "say": "הצעדים, ומשפט אחד: \"היום מחפשים שלושה דברים טובים, קטנים\""
+    },
+    {
+     "name": "הגוף שנושא אותי",
+     "pct": 22,
+     "pace": "natural",
+     "talk": 20,
+     "say": "תודה אחת לגוף, קונקרטית"
+    },
+    {
+     "name": "אדם אחד",
+     "pct": 28,
+     "pace": "natural",
+     "talk": 22,
+     "say": "מה בדיוק עשה; אפשר לתכנן הודעת תודה אחרי ההליכה"
+    },
+    {
+     "name": "רגע מהיום",
+     "pct": 25,
+     "pace": "natural",
+     "talk": 18,
+     "say": "לחזור לרגע ולראות אותו, לא לנתח"
+    },
+    {
+     "name": "סיום קליל",
+     "pct": 15,
+     "pace": "brisk",
+     "talk": 22,
+     "say": "צעד חי; מה לוקחים"
+    }
+   ],
+   "voice": {
+    "profile": "gratitude",
+    "default_voice": "אישה",
+    "alt_voice": "גבר",
+    "apparent_age": "35–50",
+    "timbre": "חם ופשוט",
+    "tone_arc": "רגוע → אישי ומחייך → קליל וער",
+    "tts_tags": "[warm] [smiling]",
+    "wpm_voicing": [
+     110,
+     125
+    ],
+    "wpm_with_pauses": [
+     60,
+     75
+    ],
+    "pause_in_block_s": [
+     2,
+     4
+    ],
+    "silence_between_blocks_s": [
+     60,
+     120
+    ],
+    "pitch_shift_semitones": [
+     0,
+     1
+    ],
+    "pitch_range_semitones": [
+     7,
+     9
+    ],
+    "level_db_vs_neutral": -1,
+    "stability": 0.6,
+    "similarity": 0.8
+   }
+  },
+  {
+   "id": "slow_lane",
+   "family": "meditation",
+   "name": "הליכה איטית רשמית",
+   "term": "lifting–moving–placing · הרמה, הנעה, הנחה; kinhin (経行)",
+   "aim": "תרגול ריכוז מלא",
+   "anchor": "שלבי הצעד, במסלול של 10–30 צעדים",
+   "minutes": {
+    "min": 5,
+    "default": 10,
+    "max": 15,
+    "choices": [
+     5,
+     10,
+     15
+    ]
+   },
+   "talk30": 24,
+   "tone": "יבש, זעיר, כמעט בלי תוכן",
+   "music": "silence",
+   "pace_mode": "none",
+   "evidence": "E",
+   "rating": "green",
+   "running": "no",
+   "speed_up": "חזרה לקצב טבעי בסוף",
+   "slow_down": "זה התרגול; לא ברחוב",
+   "avoid": "לא כאימון שלם ברחוב; לא למי שיש חשש נפילה בלי תמיכה; GPS חסר משמעות במהירות הזאת",
+   "pre": "",
+   "stages": [
+    {
+     "name": "בחירת מסלול ועמידה",
+     "pct": 15,
+     "pace": "stand",
+     "talk": 30,
+     "say": "מקום שטוח ובטוח, בלי תנועה; ידיים נוחות"
+    },
+    {
+     "name": "שניים: מרימים, מניחים",
+     "pct": 25,
+     "pace": "very_slow",
+     "talk": 26,
+     "say": "שתי מילים, צמודות לתנועה, כמה צעדים; ואז בלב"
+    },
+    {
+     "name": "שלושה: הרמה, הנעה, הנחה",
+     "pct": 40,
+     "pace": "very_slow",
+     "talk": 22,
+     "say": "נעצרים בקצה, מסתובבים לאט, מתחילים שוב"
+    },
+    {
+     "name": "חזרה לקצב רגיל",
+     "pct": 20,
+     "pace": "natural",
+     "talk": 22,
+     "say": "כמה דקות של הליכה רגילה, עם אותה תשומת לב"
+    }
+   ],
+   "voice": {
+    "profile": "mindful",
+    "default_voice": "גבר",
+    "alt_voice": "אישה",
+    "apparent_age": "40–60",
+    "timbre": "יבש, זעיר",
+    "tone_arc": "הוראה ברורה → מילים בודדות: \"הרמה. הנעה. הנחה.\" → חוזר לדיבור",
+    "tts_tags": "[calm] [quiet]",
+    "wpm_voicing": [
+     100,
+     112
+    ],
+    "wpm_with_pauses": [
+     45,
+     55
+    ],
+    "pause_in_block_s": [
+     1.5,
+     3
+    ],
+    "silence_between_blocks_s": [
+     30,
+     90
+    ],
+    "pitch_shift_semitones": [
+     -2,
+     -1
+    ],
+    "pitch_range_semitones": [
+     4,
+     5
+    ],
+    "level_db_vs_neutral": -2,
+    "stability": 0.65,
+    "similarity": 0.8
+   }
+  },
+  {
+   "id": "morning",
+   "family": "meditation",
+   "name": "בוקר",
+   "term": "הליכה ממריצה (energizing); קשב ואז תנופה",
+   "aim": "לעבור מערות לעשייה",
+   "anchor": "אור, נשימה, צעד; כוונה אחת ליום",
+   "minutes": {
+    "min": 10,
+    "default": 20,
+    "max": 30,
+    "choices": [
+     10,
+     20,
+     25,
+     30
+    ]
+   },
+   "talk30": 15,
+   "tone": "ערני וחם; מתבהר לאורך הדרך",
+   "music": "bright",
+   "pace_mode": "soft",
+   "evidence": "C",
+   "rating": "green",
+   "running": "yes",
+   "speed_up": "מהשליש השני, במדרגות של כ-5%",
+   "slow_down": "רק אם אי אפשר לדבר",
+   "avoid": "",
+   "pre": "",
+   "stages": [
+    {
+     "name": "להתעורר",
+     "pct": 20,
+     "pace": "natural",
+     "talk": 24,
+     "say": "הגוף, האוויר, האור"
+    },
+    {
+     "name": "לפתוח חושים",
+     "pct": 25,
+     "pace": "natural",
+     "talk": 20,
+     "say": "מה חדש בבוקר הזה"
+    },
+    {
+     "name": "להגביר",
+     "pct": 30,
+     "pace": "brisk",
+     "talk": 22,
+     "say": "הצעד מתארך; משפט אחד, ואז מוזיקה"
+    },
+    {
+     "name": "כוונה ליום",
+     "pct": 25,
+     "pace": "brisk",
+     "talk": 34,
+     "say": "דבר אחד חשוב; משפט \"היום אני...\"; סיום ערני"
+    }
+   ],
+   "voice": {
+    "profile": "energize",
+    "default_voice": "אישה",
+    "alt_voice": "גבר",
+    "apparent_age": "28–40",
+    "timbre": "בהיר, עוד לא חזק",
+    "tone_arc": "רך של בוקר → מתבהר → ערני ומחייך",
+    "tts_tags": "[bright] [smiling]",
+    "wpm_voicing": [
+     120,
+     142
+    ],
+    "wpm_with_pauses": [
+     75,
+     100
+    ],
+    "pause_in_block_s": [
+     0.5,
+     1
+    ],
+    "silence_between_blocks_s": [
+     45,
+     120
+    ],
+    "pitch_shift_semitones": [
+     0,
+     2
+    ],
+    "pitch_range_semitones": [
+     9,
+     12
+    ],
+    "level_db_vs_neutral": 0,
+    "stability": 0.45,
+    "similarity": 0.8
+   }
+  },
+  {
+   "id": "unwind",
+   "family": "meditation",
+   "name": "שחרור מתח",
+   "term": "הרפיה פעילה; גל מאמץ־הרפיה",
+   "aim": "לפרוק יום עמוס",
+   "anchor": "הגברה קצרה ואז ריכוך; כתפיים, ידיים, נשיפה",
+   "minutes": {
+    "min": 15,
+    "default": 25,
+    "max": 45,
+    "choices": [
+     15,
+     25,
+     35,
+     45
+    ]
+   },
+   "talk30": 15,
+   "tone": "יציב ונמוך; בלי רחמים",
+   "music": "soft_pulse",
+   "pace_mode": "soft",
+   "evidence": "C",
+   "rating": "green",
+   "running": "no",
+   "speed_up": "בחלק הפריקה",
+   "slow_down": "מיד אחריה: ההאטה היא התרגול",
+   "avoid": "לא \"לשחרר טראומה\"; לא לשחזר ריב",
+   "pre": "",
+   "stages": [
+    {
+     "name": "הגעה",
+     "pct": 12,
+     "pace": "natural",
+     "talk": 24,
+     "say": "מה כבד היום, במילה אחת"
+    },
+    {
+     "name": "להוציא",
+     "pct": 26,
+     "pace": "brisk",
+     "talk": 22,
+     "say": "צעד חזק, ידיים חופשיות, נשיפה נשמעת"
+    },
+    {
+     "name": "להרפות",
+     "pct": 30,
+     "pace": "natural",
+     "talk": 22,
+     "say": "כתפיים, כפות ידיים, לסת"
+    },
+    {
+     "name": "שקט",
+     "pct": 20,
+     "pace": "natural",
+     "talk": 6,
+     "say": "מוזיקה וצעדים בלבד"
+    },
+    {
+     "name": "הביתה",
+     "pct": 12,
+     "pace": "slow",
+     "talk": 26,
+     "say": "מה נשאר כאן ומה בא איתי"
+    }
+   ],
+   "voice": {
+    "profile": "mindful",
+    "default_voice": "אישה",
+    "alt_voice": "גבר",
+    "apparent_age": "35–50",
+    "timbre": "יציב, קרקע",
+    "tone_arc": "מבין, בלי רחמים → חזק מעט בפריקה → נופל לרוך",
+    "tts_tags": "[warm] [steady]",
+    "wpm_voicing": [
+     110,
+     125
+    ],
+    "wpm_with_pauses": [
+     62,
+     78
+    ],
+    "pause_in_block_s": [
+     1.5,
+     3
+    ],
+    "silence_between_blocks_s": [
+     60,
+     150
+    ],
+    "pitch_shift_semitones": [
+     -2,
+     -1
+    ],
+    "pitch_range_semitones": [
+     6,
+     9
+    ],
+    "level_db_vs_neutral": -2,
+    "stability": 0.65,
+    "similarity": 0.8
+   }
+  },
+  {
+   "id": "evening",
+   "family": "meditation",
+   "name": "סוף היום",
+   "term": "הרגעה לפני הבית",
+   "aim": "לסגור יום ולהוריד הילוך",
+   "anchor": "אורות, צללים, נשיפה רכה",
+   "minutes": {
+    "min": 10,
+    "default": 15,
+    "max": 30,
+    "choices": [
+     10,
+     15,
+     20,
+     30
+    ]
+   },
+   "talk30": 16,
+   "tone": "הכי איטי ורך, אבל נשמע בחוץ; בלי לחישה",
+   "music": "drone",
+   "pace_mode": "soft",
+   "evidence": "C",
+   "rating": "green",
+   "running": "no",
+   "speed_up": "לא מבקשים להגביר",
+   "slow_down": "כ-5% בכל שליש",
+   "avoid": "לא יוגה נידרה ולא הרדמה תוך כדי הליכה — רק בבית, בשכיבה",
+   "pre": "",
+   "stages": [
+    {
+     "name": "יוצאים מהיום",
+     "pct": 20,
+     "pace": "natural",
+     "talk": 32,
+     "say": "שלושה דברים שנגמרו"
+    },
+    {
+     "name": "מאטים",
+     "pct": 40,
+     "pace": "slow",
+     "talk": 26,
+     "say": "צליל אחד, אור אחד"
+    },
+    {
+     "name": "שקט",
+     "pct": 25,
+     "pace": "slow",
+     "talk": 10,
+     "say": "משפט אחד באמצע, או פעמון"
+    },
+    {
+     "name": "סוגרים",
+     "pct": 15,
+     "pace": "slow",
+     "talk": 32,
+     "say": "משפט לילה טוב ליום; הגעה הביתה"
+    }
+   ],
+   "voice": {
+    "profile": "night",
+    "default_voice": "אישה",
+    "alt_voice": "גבר",
+    "apparent_age": "40–55",
+    "timbre": "הכי נמוך ושקט, אבל עם קול (לא לחישה)",
+    "tone_arc": "סוגר דלת בעדינות → מאט → כמעט נעלם",
+    "tts_tags": "[softly] [slowly]",
+    "wpm_voicing": [
+     90,
+     105
+    ],
+    "wpm_with_pauses": [
+     40,
+     50
+    ],
+    "pause_in_block_s": [
+     4,
+     8
+    ],
+    "silence_between_blocks_s": [
+     45,
+     180
+    ],
+    "pitch_shift_semitones": [
+     -3,
+     -1
+    ],
+    "pitch_range_semitones": [
+     3,
+     5
+    ],
+    "level_db_vs_neutral": -2.5,
+    "stability": 0.75,
+    "similarity": 0.8
+   }
+  },
+  {
+   "id": "silent",
+   "family": "meditation",
+   "name": "הליכה בשקט",
+   "term": "הליכה מודעת עם פעמון בלבד",
+   "aim": "למי שמכיר את הדרך, ולמי שדיבור מפריע לו",
+   "anchor": "פעמון = חוזרים לצעד הבא",
+   "minutes": {
+    "min": 10,
+    "default": 30,
+    "max": 60,
+    "choices": [
+     10,
+     30,
+     45,
+     60
+    ]
+   },
+   "talk30": 3,
+   "tone": "שני משפטים, וזהו",
+   "music": "silence",
+   "pace_mode": "none",
+   "evidence": "E",
+   "rating": "green",
+   "running": "yes",
+   "speed_up": "לא מבקשים להגביר",
+   "slow_down": "בשלב \"סיום\"; רק מתוך התסריט",
+   "avoid": "",
+   "pre": "",
+   "stages": [
+    {
+     "name": "פתיחה",
+     "pct": 6,
+     "pace": "natural",
+     "talk": 60,
+     "say": "\"הקול ישתוק. פעמון אחד — חוזרים לצעדים. שניים — הסוף.\""
+    },
+    {
+     "name": "שקט",
+     "pct": 88,
+     "pace": "natural",
+     "talk": 10,
+     "say": "פעמון כל 4–6 דקות"
+    },
+    {
+     "name": "סיום",
+     "pct": 6,
+     "pace": "slow",
+     "talk": 30,
+     "say": "שני פעמונים, ומשפט אחד: \"הגענו. רגע לשים לב מה השתנה\""
+    }
+   ],
+   "voice": {
+    "profile": "mindful",
+    "default_voice": "אישה",
+    "alt_voice": "גבר",
+    "apparent_age": "35–50",
+    "timbre": "חם וקצר",
+    "tone_arc": "שני משפטים ברורים → אין קול → משפט אחד",
+    "tts_tags": "[calm]",
+    "wpm_voicing": [
+     105,
+     120
+    ],
+    "wpm_with_pauses": [
+     60,
+     70
+    ],
+    "pause_in_block_s": [
+     1.5,
+     3
+    ],
+    "silence_between_blocks_s": [
+     240,
+     360
+    ],
+    "pitch_shift_semitones": [
+     -2,
+     -1
+    ],
+    "pitch_range_semitones": [
+     5,
+     7
+    ],
+    "level_db_vs_neutral": -2,
+    "stability": 0.65,
+    "similarity": 0.8
+   }
+  },
+  {
+   "id": "wish",
+   "family": "coaching",
+   "name": "משאלה אחת",
+   "term": "WOOP / MCII · ניגוד מנטלי וכוונות יישום",
+   "aim": "להפוך רצון לתוכנית אם־אז",
+   "anchor": "משאלה, תוצאה, מכשול פנימי, תוכנית",
+   "minutes": {
+    "min": 15,
+    "default": 20,
+    "max": 30,
+    "choices": [
+     15,
+     20,
+     25,
+     30
+    ]
+   },
+   "talk30": 17,
+   "tone": "סקרן ושווה; בסוף קצת אנרגיה",
+   "music": "reflect",
+   "pace_mode": "soft",
+   "evidence": "E",
+   "rating": "green",
+   "running": "light",
+   "speed_up": "כחלק מהתסריט, בשלב \"אם–אז\"",
+   "slow_down": "אם ממהרים בבירור (מעל 20%) — הזמנה אחת, אף פעם לא בתוך שתיקה",
+   "avoid": "",
+   "pre": "",
+   "stages": [
+    {
+     "name": "הגעה וחוזה",
+     "pct": 14,
+     "pace": "natural",
+     "talk": 18,
+     "say": "מה זה, מי לא מקשיב, ועל מה חושבים היום — דבר אחד"
+    },
+    {
+     "name": "משאלה",
+     "pct": 16,
+     "pace": "natural",
+     "talk": 16,
+     "say": "\"מה דבר אחד שחשוב לך, ואפשרי בחודש הקרוב?\""
+    },
+    {
+     "name": "התוצאה הטובה",
+     "pct": 22,
+     "pace": "natural",
+     "talk": 16,
+     "say": "לראות תמונה אחת שלה"
+    },
+    {
+     "name": "מה בתוכי עוצר",
+     "pct": 22,
+     "pace": "natural",
+     "talk": 18,
+     "say": "לא הנסיבות; אני"
+    },
+    {
+     "name": "אם–אז",
+     "pct": 18,
+     "pace": "brisk",
+     "talk": 22,
+     "say": "\"אם ... אז אני ...\" בקול, פעמיים; ביטחון 0–10"
+    },
+    {
+     "name": "לכידה",
+     "pct": 8,
+     "pace": "slow",
+     "talk": 10,
+     "say": "משפט אחד לטלפון"
+    }
+   ],
+   "voice": {
+    "profile": "coach",
+    "default_voice": "אישה",
+    "alt_voice": "גבר",
+    "apparent_age": "35–50",
+    "timbre": "שיחתי, סקרן",
+    "tone_arc": "מסדיר ופשוט → שואל ומחכה → תנופה קלה ב\"אם–אז\"",
+    "tts_tags": "[warm] [curious]",
+    "wpm_voicing": [
+     120,
+     135
+    ],
+    "wpm_with_pauses": [
+     65,
+     85
+    ],
+    "pause_in_block_s": [
+     1.5,
+     2
+    ],
+    "silence_between_blocks_s": [
+     90,
+     240
+    ],
+    "pitch_shift_semitones": [
+     0,
+     0
+    ],
+    "pitch_range_semitones": [
+     8,
+     10
+    ],
+    "level_db_vs_neutral": -0.5,
+    "stability": 0.5,
+    "similarity": 0.8
+   }
+  },
+  {
+   "id": "miracle",
+   "family": "coaching",
+   "name": "היום שאחרי",
+   "term": "ממוקד פתרון (solution-focused): שאלת הנס, סולם, חריגים",
+   "aim": "לראות פתרון לפני שמנתחים בעיה",
+   "anchor": "בוקר אחד שבו זה כבר אחרת",
+   "minutes": {
+    "min": 20,
+    "default": 30,
+    "max": 45,
+    "choices": [
+     20,
+     30,
+     40,
+     45
+    ]
+   },
+   "talk30": 17,
+   "tone": "משחקי, פתוח",
+   "music": "reflect",
+   "pace_mode": "soft",
+   "evidence": "E",
+   "rating": "green",
+   "running": "light",
+   "speed_up": "כחלק מהתסריט, בשלב \"צעד אחד בסולם\"",
+   "slow_down": "אם ממהרים בבירור (מעל 20%) — הזמנה אחת, אף פעם לא בתוך שתיקה",
+   "avoid": "",
+   "pre": "",
+   "stages": [
+    {
+     "name": "הגעה וחוזה",
+     "pct": 14,
+     "pace": "natural",
+     "talk": 18,
+     "say": "מה זה, מי לא מקשיב, ועל מה חושבים היום — דבר אחד"
+    },
+    {
+     "name": "הבוקר שאחרי",
+     "pct": 24,
+     "pace": "natural",
+     "talk": 20,
+     "say": "\"מה הדבר הראשון שיהיה שונה?\""
+    },
+    {
+     "name": "סולם",
+     "pct": 16,
+     "pace": "natural",
+     "talk": 16,
+     "say": "\"איפה אני, 0 עד 10? ולמה לא פחות?\""
+    },
+    {
+     "name": "כשזה כבר קרה",
+     "pct": 16,
+     "pace": "natural",
+     "talk": 16,
+     "say": "פעם אחת שזה עבד, אפילו קצת"
+    },
+    {
+     "name": "צעד אחד בסולם",
+     "pct": 18,
+     "pace": "brisk",
+     "talk": 18,
+     "say": "מה יעלה אותי בחצי נקודה"
+    },
+    {
+     "name": "לכידה",
+     "pct": 12,
+     "pace": "slow",
+     "talk": 12,
+     "say": "\"איזה משפט אחד לוקחים מכאן?\""
+    }
+   ],
+   "voice": {
+    "profile": "coach",
+    "default_voice": "אישה",
+    "alt_voice": "גבר",
+    "apparent_age": "30–45",
+    "timbre": "משחקי",
+    "tone_arc": "\"רגע, דמיינו...\" → מתפלא → מעשי",
+    "tts_tags": "[curious] [playful]",
+    "wpm_voicing": [
+     120,
+     135
+    ],
+    "wpm_with_pauses": [
+     65,
+     85
+    ],
+    "pause_in_block_s": [
+     1.5,
+     2
+    ],
+    "silence_between_blocks_s": [
+     90,
+     240
+    ],
+    "pitch_shift_semitones": [
+     0,
+     1
+    ],
+    "pitch_range_semitones": [
+     9,
+     11
+    ],
+    "level_db_vs_neutral": -0.5,
+    "stability": 0.5,
+    "similarity": 0.8
+   }
+  },
+  {
+   "id": "future_self",
+   "family": "coaching",
+   "name": "אני בעוד שנה",
+   "term": "העצמי העתידי; best possible self",
+   "aim": "כיוון ותקווה",
+   "anchor": "תמונה של יום רגיל בעתיד",
+   "minutes": {
+    "min": 20,
+    "default": 30,
+    "max": 45,
+    "choices": [
+     20,
+     30,
+     40,
+     45
+    ]
+   },
+   "talk30": 17,
+   "tone": "חולם אבל מקורקע",
+   "music": "reflect",
+   "pace_mode": "soft",
+   "evidence": "E",
+   "rating": "green",
+   "running": "no",
+   "speed_up": "כחלק מהתסריט, בשלב \"חזרה להיום\"",
+   "slow_down": "אם ממהרים בבירור (מעל 20%) — הזמנה אחת, אף פעם לא בתוך שתיקה",
+   "avoid": "",
+   "pre": "",
+   "stages": [
+    {
+     "name": "הגעה וחוזה",
+     "pct": 14,
+     "pace": "natural",
+     "talk": 18,
+     "say": "מה זה, מי לא מקשיב, ועל מה חושבים היום — דבר אחד"
+    },
+    {
+     "name": "לצאת לדרך",
+     "pct": 18,
+     "pace": "natural",
+     "talk": 14,
+     "say": "שנה קדימה, הליכה כזאת בדיוק (אפשר לבחור גם שלוש שנים)"
+    },
+    {
+     "name": "יום אחד שם",
+     "pct": 28,
+     "pace": "natural",
+     "talk": 22,
+     "say": "איפה, עם מי, מה עושות הידיים; שקט ארוך"
+    },
+    {
+     "name": "מה ברור שם",
+     "pct": 16,
+     "pace": "natural",
+     "talk": 16,
+     "say": "\"מה הגרסה ההיא הייתה אומרת לי היום?\""
+    },
+    {
+     "name": "חזרה להיום",
+     "pct": 14,
+     "pace": "brisk",
+     "talk": 18,
+     "say": "מה אפשר כבר השבוע"
+    },
+    {
+     "name": "לכידה",
+     "pct": 10,
+     "pace": "slow",
+     "talk": 12,
+     "say": "\"משפט אחד מהעתיד, לשמור\""
+    }
+   ],
+   "voice": {
+    "profile": "coach",
+    "default_voice": "גבר",
+    "alt_voice": "אישה",
+    "apparent_age": "40–55",
+    "timbre": "חולם אבל עם רגליים על הקרקע",
+    "tone_arc": "מזמין → תמונות קצרות, זמן הווה → חוזר להיום",
+    "tts_tags": "[warm] [thoughtful]",
+    "wpm_voicing": [
+     112,
+     126
+    ],
+    "wpm_with_pauses": [
+     60,
+     75
+    ],
+    "pause_in_block_s": [
+     1.5,
+     2
+    ],
+    "silence_between_blocks_s": [
+     90,
+     240
+    ],
+    "pitch_shift_semitones": [
+     -1,
+     0
+    ],
+    "pitch_range_semitones": [
+     8,
+     10
+    ],
+    "level_db_vs_neutral": -0.5,
+    "stability": 0.5,
+    "similarity": 0.8
+   }
+  },
+  {
+   "id": "values",
+   "family": "coaching",
+   "name": "מה חשוב לי",
+   "term": "ACT · בירור ערכים (values clarification)",
+   "aim": "לשמוע מה מנחה אותי, ולא רק מה דחוף",
+   "anchor": "שניים–שלושה ערכים בשם שלי",
+   "minutes": {
+    "min": 20,
+    "default": 30,
+    "max": 45,
+    "choices": [
+     20,
+     30,
+     40,
+     45
+    ]
+   },
+   "talk30": 16,
+   "tone": "שקט, רציני, חם",
+   "music": "reflect",
+   "pace_mode": "soft",
+   "evidence": "E",
+   "rating": "green",
+   "running": "no",
+   "speed_up": "כחלק מהתסריט, בשלב \"מעשה אחד\"",
+   "slow_down": "אם ממהרים בבירור (מעל 20%) — הזמנה אחת, אף פעם לא בתוך שתיקה",
+   "avoid": "",
+   "pre": "",
+   "stages": [
+    {
+     "name": "הגעה וחוזה",
+     "pct": 14,
+     "pace": "natural",
+     "talk": 18,
+     "say": "מה זה, מי לא מקשיב, ועל מה חושבים היום — דבר אחד"
+    },
+    {
+     "name": "רגע של \"זה אני\"",
+     "pct": 24,
+     "pace": "natural",
+     "talk": 20,
+     "say": "מתי הרגשתי הכי אני"
+    },
+    {
+     "name": "לתת שם",
+     "pct": 18,
+     "pace": "natural",
+     "talk": 16,
+     "say": "איזה ערך היה שם"
+    },
+    {
+     "name": "הפער",
+     "pct": 18,
+     "pace": "natural",
+     "talk": 16,
+     "say": "איפה הוא חסר השבוע; בלי האשמה"
+    },
+    {
+     "name": "מעשה אחד",
+     "pct": 16,
+     "pace": "brisk",
+     "talk": 18,
+     "say": "\"איזה דבר קטן, עוד השבוע, יהיה נאמן לזה?\" ואז אם–אז"
+    },
+    {
+     "name": "לכידה",
+     "pct": 10,
+     "pace": "slow",
+     "talk": 12,
+     "say": "\"הערך שהכי בלט, במילה אחת\""
+    }
+   ],
+   "voice": {
+    "profile": "coach",
+    "default_voice": "אישה",
+    "alt_voice": "גבר",
+    "apparent_age": "40–55",
+    "timbre": "שקט, רציני, חם",
+    "tone_arc": "איטי → שאלה ושתיקה ארוכה → בטוח",
+    "tts_tags": "[warm] [thoughtful]",
+    "wpm_voicing": [
+     112,
+     126
+    ],
+    "wpm_with_pauses": [
+     60,
+     75
+    ],
+    "pause_in_block_s": [
+     1.5,
+     2
+    ],
+    "silence_between_blocks_s": [
+     120,
+     240
+    ],
+    "pitch_shift_semitones": [
+     -1,
+     0
+    ],
+    "pitch_range_semitones": [
+     8,
+     10
+    ],
+    "level_db_vs_neutral": -0.5,
+    "stability": 0.5,
+    "similarity": 0.8
+   }
+  },
+  {
+   "id": "strengths",
+   "family": "coaching",
+   "name": "החוזקות שלי",
+   "term": "VIA · חוזקות חתימה",
+   "aim": "ביטחון שנשען על עובדות",
+   "anchor": "הצלחה אחת, ומה בי אפשר אותה",
+   "minutes": {
+    "min": 15,
+    "default": 20,
+    "max": 40,
+    "choices": [
+     15,
+     20,
+     30,
+     40
+    ]
+   },
+   "talk30": 16,
+   "tone": "מוקיר, לא מחמיא",
+   "music": "action",
+   "pace_mode": "soft",
+   "evidence": "E",
+   "rating": "green",
+   "running": "yes",
+   "speed_up": "כחלק מהתסריט, בשלב \"שימוש חדש\"",
+   "slow_down": "אם ממהרים בבירור (מעל 20%) — הזמנה אחת, אף פעם לא בתוך שתיקה",
+   "avoid": "",
+   "pre": "",
+   "stages": [
+    {
+     "name": "הגעה וחוזה",
+     "pct": 14,
+     "pace": "natural",
+     "talk": 18,
+     "say": "מה זה, מי לא מקשיב, ועל מה חושבים היום — דבר אחד"
+    },
+    {
+     "name": "סיפור הצלחה",
+     "pct": 26,
+     "pace": "natural",
+     "talk": 20,
+     "say": "לחזור לשם ולראות; לא לנתח"
+    },
+    {
+     "name": "מה בי עשה את זה",
+     "pct": 22,
+     "pace": "natural",
+     "talk": 20,
+     "say": "שתי חוזקות"
+    },
+    {
+     "name": "שימוש חדש",
+     "pct": 22,
+     "pace": "brisk",
+     "talk": 26,
+     "say": "איפה החוזקה הזאת נכנסת מחר"
+    },
+    {
+     "name": "לכידה",
+     "pct": 16,
+     "pace": "slow",
+     "talk": 16,
+     "say": "\"החוזקה שלי, ואיפה היא נכנסת מחר\""
+    }
+   ],
+   "voice": {
+    "profile": "coach",
+    "default_voice": "גבר",
+    "alt_voice": "אישה",
+    "apparent_age": "35–50",
+    "timbre": "מוקיר, ישר",
+    "tone_arc": "סקרן → מאשר בלי להחמיא → מעודד",
+    "tts_tags": "[warm] [encouraging]",
+    "wpm_voicing": [
+     120,
+     135
+    ],
+    "wpm_with_pauses": [
+     65,
+     85
+    ],
+    "pause_in_block_s": [
+     1.5,
+     2
+    ],
+    "silence_between_blocks_s": [
+     90,
+     240
+    ],
+    "pitch_shift_semitones": [
+     0,
+     1
+    ],
+    "pitch_range_semitones": [
+     9,
+     11
+    ],
+    "level_db_vs_neutral": -0.5,
+    "stability": 0.5,
+    "similarity": 0.8
+   }
+  },
+  {
+   "id": "ambivalence",
+   "family": "coaching",
+   "name": "רוצה ולא רוצה",
+   "term": "MI · גישור מוטיבציוני: סולם חשיבות וביטחון",
+   "aim": "לפגוש אמביוולנטיות בלי ללחוץ",
+   "anchor": "כמה זה חשוב, כמה ביטחון שזה אפשרי",
+   "minutes": {
+    "min": 15,
+    "default": 20,
+    "max": 30,
+    "choices": [
+     15,
+     20,
+     25,
+     30
+    ]
+   },
+   "talk30": 17,
+   "tone": "בלי שום דחיפה",
+   "music": "reflect",
+   "pace_mode": "soft",
+   "evidence": "E",
+   "rating": "green",
+   "running": "no",
+   "speed_up": "כחלק מהתסריט, בשלב \"מה יעלה בנקודה\"",
+   "slow_down": "בשלב \"לכידה, גם אם לא החלטתי\"; ואם ממהרים בבירור (מעל 20%) — הזמנה אחת, אף פעם לא בתוך שתיקה",
+   "avoid": "",
+   "pre": "",
+   "stages": [
+    {
+     "name": "הגעה וחוזה",
+     "pct": 14,
+     "pace": "natural",
+     "talk": 18,
+     "say": "מה זה, מי לא מקשיב, ועל מה חושבים היום — דבר אחד"
+    },
+    {
+     "name": "הצד שרוצה",
+     "pct": 20,
+     "pace": "natural",
+     "talk": 18,
+     "say": "\"מה טוב יקרה, אם כן?\" בלי להוסיף סיבות משלנו"
+    },
+    {
+     "name": "הצד שלא",
+     "pct": 20,
+     "pace": "natural",
+     "talk": 18,
+     "say": "על מה הוא שומר"
+    },
+    {
+     "name": "כמה חשוב, 0–10",
+     "pct": 18,
+     "pace": "natural",
+     "talk": 16,
+     "say": "\"ולמה לא פחות?\""
+    },
+    {
+     "name": "מה יעלה בנקודה",
+     "pct": 18,
+     "pace": "brisk",
+     "talk": 18,
+     "say": "\"מה היה מעלה את המספר בנקודה אחת?\""
+    },
+    {
+     "name": "לכידה, גם אם לא החלטתי",
+     "pct": 10,
+     "pace": "slow",
+     "talk": 12,
+     "say": "\"גם 'עוד לא ברור' הוא משפט טוב\""
+    }
+   ],
+   "voice": {
+    "profile": "coach",
+    "default_voice": "אישה",
+    "alt_voice": "גבר",
+    "apparent_age": "35–50",
+    "timbre": "הכי פחות לחץ בכל הקטלוג",
+    "tone_arc": "נותן רשות → אותה אינטונציה לשני הצדדים → פתוח, בלי מסקנה",
+    "tts_tags": "[warm] [soft]",
+    "wpm_voicing": [
+     115,
+     128
+    ],
+    "wpm_with_pauses": [
+     65,
+     85
+    ],
+    "pause_in_block_s": [
+     1.5,
+     2
+    ],
+    "silence_between_blocks_s": [
+     90,
+     240
+    ],
+    "pitch_shift_semitones": [
+     0,
+     0
+    ],
+    "pitch_range_semitones": [
+     7,
+     9
+    ],
+    "level_db_vs_neutral": -1.5,
+    "stability": 0.5,
+    "similarity": 0.8
+   }
+  },
+  {
+   "id": "decision",
+   "family": "coaching",
+   "name": "צומת",
+   "term": "קבלת החלטה; חשיבה מתרחבת ואז מתכנסת",
+   "aim": "להתקרב להחלטה בלי לכפות אותה",
+   "anchor": "כל דרך מקבלת קטע הליכה משלה",
+   "minutes": {
+    "min": 20,
+    "default": 30,
+    "max": 45,
+    "choices": [
+     20,
+     30,
+     40,
+     45
+    ]
+   },
+   "talk30": 16,
+   "tone": "הוגן לשני הצדדים; אותה אינטונציה",
+   "music": "reflect",
+   "pace_mode": "soft",
+   "evidence": "E",
+   "rating": "green",
+   "running": "no",
+   "speed_up": "לא מבקשים להגביר",
+   "slow_down": "אם ממהרים בבירור (מעל 20%) — הזמנה אחת, אף פעם לא בתוך שתיקה",
+   "avoid": "לא החלטות של בטיחות, רפואה, או \"האם לעזוב\" בקשר פוגעני",
+   "pre": "",
+   "stages": [
+    {
+     "name": "הגעה וחוזה",
+     "pct": 14,
+     "pace": "natural",
+     "talk": 18,
+     "say": "מה זה, מי לא מקשיב, ועל מה חושבים היום — דבר אחד"
+    },
+    {
+     "name": "הדרך הראשונה",
+     "pct": 22,
+     "pace": "natural",
+     "talk": 18,
+     "say": "ללכת כאילו כבר בחרתי בה"
+    },
+    {
+     "name": "הדרך השנייה",
+     "pct": 22,
+     "pace": "natural",
+     "talk": 18,
+     "say": "אותם משפטים, אותו אורך"
+    },
+    {
+     "name": "דרך שלישית",
+     "pct": 14,
+     "pace": "natural",
+     "talk": 12,
+     "say": "גם מוזרה"
+    },
+    {
+     "name": "מה חשוב בהחלטה",
+     "pct": 14,
+     "pace": "natural",
+     "talk": 16,
+     "say": "שני קריטריונים"
+    },
+    {
+     "name": "עוצרים ומחליטים, או קובעים מתי",
+     "pct": 14,
+     "pace": "stand",
+     "talk": 18,
+     "say": "ההכרעה בעמידה או אחרי ההליכה"
+    }
+   ],
+   "voice": {
+    "profile": "coach",
+    "default_voice": "גבר",
+    "alt_voice": "אישה",
+    "apparent_age": "35–50",
+    "timbre": "הוגן, מאוזן",
+    "tone_arc": "מסדר את השאלה → דרך א ודרך ב באותו טון בדיוק → מאט לפני ההכרעה",
+    "tts_tags": "[calm] [curious]",
+    "wpm_voicing": [
+     120,
+     135
+    ],
+    "wpm_with_pauses": [
+     65,
+     85
+    ],
+    "pause_in_block_s": [
+     1.5,
+     2
+    ],
+    "silence_between_blocks_s": [
+     90,
+     240
+    ],
+    "pitch_shift_semitones": [
+     0,
+     0
+    ],
+    "pitch_range_semitones": [
+     7,
+     9
+    ],
+    "level_db_vs_neutral": -0.5,
+    "stability": 0.5,
+    "similarity": 0.8
+   }
+  },
+  {
+   "id": "transition",
+   "family": "coaching",
+   "name": "פרק חדש",
+   "term": "אימון במעבר; שאלה נרטיבית",
+   "aim": "לתת שם לשלב שבין לבין",
+   "anchor": "מה נגמר, מה עוד לא התחיל",
+   "minutes": {
+    "min": 20,
+    "default": 30,
+    "max": 45,
+    "choices": [
+     20,
+     30,
+     40,
+     45
+    ]
+   },
+   "talk30": 16,
+   "tone": "סבלני, לא מנחם מדי",
+   "music": "reflect",
+   "pace_mode": "soft",
+   "evidence": "D",
+   "rating": "green",
+   "running": "no",
+   "speed_up": "כחלק מהתסריט, בשלב \"שורה ראשונה בפרק הבא\"",
+   "slow_down": "אם ממהרים בבירור (מעל 20%) — הזמנה אחת, אף פעם לא בתוך שתיקה",
+   "avoid": "שינוי כפוי או טראומטי — אדם, לא הקלטה",
+   "pre": "",
+   "stages": [
+    {
+     "name": "הגעה וחוזה",
+     "pct": 14,
+     "pace": "natural",
+     "talk": 18,
+     "say": "מה זה, מי לא מקשיב, ועל מה חושבים היום — דבר אחד"
+    },
+    {
+     "name": "שם לפרק שנגמר",
+     "pct": 22,
+     "pace": "natural",
+     "talk": 18,
+     "say": "\"אם זה היה פרק בספר, איזו כותרת הייתה לו?\""
+    },
+    {
+     "name": "מה לוקחים ממנו",
+     "pct": 18,
+     "pace": "natural",
+     "talk": 16,
+     "say": "\"מה מהפרק הזה ממשיך איתי?\""
+    },
+    {
+     "name": "הבין לבין",
+     "pct": 20,
+     "pace": "natural",
+     "talk": 12,
+     "say": "שקט; מותר לא לדעת"
+    },
+    {
+     "name": "שורה ראשונה בפרק הבא",
+     "pct": 16,
+     "pace": "brisk",
+     "talk": 22,
+     "say": "משפט פתיחה בזמן הווה, בקול"
+    },
+    {
+     "name": "לכידה",
+     "pct": 10,
+     "pace": "slow",
+     "talk": 14,
+     "say": "הכותרת והשורה הראשונה, לטלפון"
+    }
+   ],
+   "voice": {
+    "profile": "coach",
+    "default_voice": "אישה",
+    "alt_voice": "גבר",
+    "apparent_age": "40–55",
+    "timbre": "סבלני",
+    "tone_arc": "מכיר בקושי בלי לנחם → שקט ב\"בין לבין\" → פותח חלון",
+    "tts_tags": "[warm] [thoughtful]",
+    "wpm_voicing": [
+     110,
+     125
+    ],
+    "wpm_with_pauses": [
+     58,
+     72
+    ],
+    "pause_in_block_s": [
+     1.5,
+     2
+    ],
+    "silence_between_blocks_s": [
+     90,
+     240
+    ],
+    "pitch_shift_semitones": [
+     -1,
+     0
+    ],
+    "pitch_range_semitones": [
+     8,
+     10
+    ],
+    "level_db_vs_neutral": -0.5,
+    "stability": 0.5,
+    "similarity": 0.8
+   }
+  },
+  {
+   "id": "critic",
+   "family": "coaching",
+   "name": "הקול שאומר לא",
+   "term": "ACT · הפרדה (defusion); המבקר הפנימי",
+   "aim": "לשים לב לביקורת בלי לציית לה",
+   "anchor": "לתת לקול שם ומקום לצד הדרך",
+   "minutes": {
+    "min": 15,
+    "default": 20,
+    "max": 30,
+    "choices": [
+     15,
+     20,
+     25,
+     30
+    ]
+   },
+   "talk30": 16,
+   "tone": "הומור עדין; מרחק",
+   "music": "reflect",
+   "pace_mode": "soft",
+   "evidence": "E",
+   "rating": "green",
+   "running": "no",
+   "speed_up": "כחלק מהתסריט, בשלב \"ללכת עם הקול, לא אחריו\"",
+   "slow_down": "אם ממהרים בבירור (מעל 20%) — הזמנה אחת, אף פעם לא בתוך שתיקה",
+   "avoid": "לא ילדות, לא טראומה, לא \"להשתיק\"",
+   "pre": "",
+   "stages": [
+    {
+     "name": "הגעה וחוזה",
+     "pct": 14,
+     "pace": "natural",
+     "talk": 18,
+     "say": "מה זה, מי לא מקשיב, ועל מה חושבים היום — דבר אחד"
+    },
+    {
+     "name": "מה הוא אומר",
+     "pct": 18,
+     "pace": "natural",
+     "talk": 16,
+     "say": "המשפט המוכר, במילים שלו"
+    },
+    {
+     "name": "שם ודמות",
+     "pct": 18,
+     "pace": "natural",
+     "talk": 18,
+     "say": "\"הנה שוב ...\""
+    },
+    {
+     "name": "על מה הוא שומר",
+     "pct": 18,
+     "pace": "natural",
+     "talk": 16,
+     "say": "\"ממה הקול הזה מנסה להגן?\""
+    },
+    {
+     "name": "חבר טוב הולך לידי",
+     "pct": 18,
+     "pace": "natural",
+     "talk": 16,
+     "say": "מה הוא היה אומר"
+    },
+    {
+     "name": "ללכת עם הקול, לא אחריו",
+     "pct": 14,
+     "pace": "brisk",
+     "talk": 16,
+     "say": "מעשה קטן אחד"
+    }
+   ],
+   "voice": {
+    "profile": "coach",
+    "default_voice": "גבר",
+    "alt_voice": "אישה",
+    "apparent_age": "30–45",
+    "timbre": "הומור עדין",
+    "tone_arc": "מקשיב לקול → מחייך אליו → הולך הלאה",
+    "tts_tags": "[warm] [amused]",
+    "wpm_voicing": [
+     120,
+     135
+    ],
+    "wpm_with_pauses": [
+     65,
+     85
+    ],
+    "pause_in_block_s": [
+     1.5,
+     2
+    ],
+    "silence_between_blocks_s": [
+     90,
+     240
+    ],
+    "pitch_shift_semitones": [
+     0,
+     0
+    ],
+    "pitch_range_semitones": [
+     9,
+     11
+    ],
+    "level_db_vs_neutral": -0.5,
+    "stability": 0.5,
+    "similarity": 0.8
+   }
+  },
+  {
+   "id": "hard_talk",
+   "family": "coaching",
+   "name": "שיחה שאני דוחה",
+   "term": "הכנה לשיחה; אימון בתקשורת ובמנהיגות עצמית",
+   "aim": "להגיע לשיחה עם משפט פתיחה",
+   "anchor": "מה חשוב שיישאר אחרי השיחה",
+   "minutes": {
+    "min": 15,
+    "default": 20,
+    "max": 30,
+    "choices": [
+     15,
+     20,
+     25,
+     30
+    ]
+   },
+   "talk30": 17,
+   "tone": "ישיר, רגוע",
+   "music": "action",
+   "pace_mode": "soft",
+   "evidence": "D",
+   "rating": "green",
+   "running": "no",
+   "speed_up": "כחלק מהתסריט, בשלב \"מתי\"",
+   "slow_down": "אם ממהרים בבירור (מעל 20%) — הזמנה אחת, אף פעם לא בתוך שתיקה",
+   "avoid": "לא כשיש חשש לאלימות או פגיעה",
+   "pre": "",
+   "stages": [
+    {
+     "name": "הגעה וחוזה",
+     "pct": 14,
+     "pace": "natural",
+     "talk": 18,
+     "say": "מה זה, מי לא מקשיב, ועל מה חושבים היום — דבר אחד"
+    },
+    {
+     "name": "עם מי, ועל מה",
+     "pct": 14,
+     "pace": "natural",
+     "talk": 14,
+     "say": "נושא אחד, במשפט אחד"
+    },
+    {
+     "name": "מה חשוב לי שיישאר",
+     "pct": 22,
+     "pace": "natural",
+     "talk": 18,
+     "say": "\"אחרי השיחה, מה חשוב שיישאר בינינו?\""
+    },
+    {
+     "name": "הצד השני",
+     "pct": 18,
+     "pace": "natural",
+     "talk": 16,
+     "say": "מה חשוב לו; רק השערה"
+    },
+    {
+     "name": "משפט הפתיחה",
+     "pct": 20,
+     "pace": "natural",
+     "talk": 22,
+     "say": "בקול, פעמיים"
+    },
+    {
+     "name": "מתי",
+     "pct": 12,
+     "pace": "brisk",
+     "talk": 12,
+     "say": "יום ושעה; ומה עושים אם זה לא זמן טוב"
+    }
+   ],
+   "voice": {
+    "profile": "coach",
+    "default_voice": "אישה",
+    "alt_voice": "גבר",
+    "apparent_age": "35–50",
+    "timbre": "ישיר, רגוע",
+    "tone_arc": "ענייני → שקול → משפט הפתיחה נאמר ברור ובטוח",
+    "tts_tags": "[calm] [clear]",
+    "wpm_voicing": [
+     124,
+     138
+    ],
+    "wpm_with_pauses": [
+     65,
+     85
+    ],
+    "pause_in_block_s": [
+     1.5,
+     2
+    ],
+    "silence_between_blocks_s": [
+     90,
+     240
+    ],
+    "pitch_shift_semitones": [
+     0,
+     0
+    ],
+    "pitch_range_semitones": [
+     8,
+     10
+    ],
+    "level_db_vs_neutral": -0.5,
+    "stability": 0.5,
+    "similarity": 0.8
+   }
+  },
+  {
+   "id": "review",
+   "family": "coaching",
+   "name": "מה למדתי השבוע",
+   "term": "רפלקציה; סקירה תקופתית",
+   "aim": "לסגור שבוע וללמוד ממנו",
+   "anchor": "רגע טוב, רגע קשה, דבר אחד לשבוע הבא",
+   "minutes": {
+    "min": 15,
+    "default": 20,
+    "max": 30,
+    "choices": [
+     15,
+     20,
+     25,
+     30
+    ]
+   },
+   "talk30": 15,
+   "tone": "נינוח",
+   "music": "reflect",
+   "pace_mode": "soft",
+   "evidence": "D",
+   "rating": "green",
+   "running": "light",
+   "speed_up": "כחלק מהתסריט, בשלב \"שבוע הבא: דבר אחד\"",
+   "slow_down": "אם ממהרים בבירור (מעל 20%) — הזמנה אחת, אף פעם לא בתוך שתיקה",
+   "avoid": "",
+   "pre": "",
+   "stages": [
+    {
+     "name": "הגעה וחוזה",
+     "pct": 14,
+     "pace": "natural",
+     "talk": 18,
+     "say": "מה זה, מי לא מקשיב, ועל מה חושבים היום — דבר אחד"
+    },
+    {
+     "name": "רגע טוב",
+     "pct": 22,
+     "pace": "natural",
+     "talk": 18,
+     "say": "לחזור אליו ולראות אותו, לא להסביר למה"
+    },
+    {
+     "name": "רגע קשה, במבט מהצד",
+     "pct": 20,
+     "pace": "natural",
+     "talk": 18,
+     "say": "\"אם זה היה קורה לחבר...\""
+    },
+    {
+     "name": "מה למדתי",
+     "pct": 22,
+     "pace": "natural",
+     "talk": 18,
+     "say": "\"מה השבוע הזה לימד?\""
+    },
+    {
+     "name": "שבוע הבא: דבר אחד",
+     "pct": 14,
+     "pace": "brisk",
+     "talk": 16,
+     "say": "דבר אחד, ומתי"
+    },
+    {
+     "name": "לכידה",
+     "pct": 8,
+     "pace": "slow",
+     "talk": 12,
+     "say": "משפט אחד; יופיע בתחילת ההליכה הבאה"
+    }
+   ],
+   "voice": {
+    "profile": "coach",
+    "default_voice": "אישה",
+    "alt_voice": "גבר",
+    "apparent_age": "30–50",
+    "timbre": "נינוח, סוף שבוע",
+    "tone_arc": "קליל → מהצד, בלי שיפוט → מסכם",
+    "tts_tags": "[relaxed] [warm]",
+    "wpm_voicing": [
+     120,
+     135
+    ],
+    "wpm_with_pauses": [
+     65,
+     85
+    ],
+    "pause_in_block_s": [
+     1.5,
+     2
+    ],
+    "silence_between_blocks_s": [
+     90,
+     240
+    ],
+    "pitch_shift_semitones": [
+     0,
+     0
+    ],
+    "pitch_range_semitones": [
+     8,
+     10
+    ],
+    "level_db_vs_neutral": -0.5,
+    "stability": 0.5,
+    "similarity": 0.8
+   }
+  },
+  {
+   "id": "habit",
+   "family": "coaching",
+   "name": "הרגל קטן",
+   "term": "אימון בריאות והרגלים; תוכנית אם־אז",
+   "aim": "להתחיל הרגל שאי אפשר לא להתחיל",
+   "anchor": "הצעד הכי קטן, והעוגן שלו ביום",
+   "minutes": {
+    "min": 10,
+    "default": 15,
+    "max": 20,
+    "choices": [
+     10,
+     15,
+     20
+    ]
+   },
+   "talk30": 19,
+   "tone": "מעשי, קליל",
+   "music": "action",
+   "pace_mode": "soft",
+   "evidence": "E",
+   "rating": "green",
+   "running": "light",
+   "speed_up": "כחלק מהתסריט, בשלב \"מה יפריע\"",
+   "slow_down": "בשלב \"לכידה ותזכורת\"; ואם ממהרים בבירור (מעל 20%) — הזמנה אחת, אף פעם לא בתוך שתיקה",
+   "avoid": "בלי ייעוץ רפואי או תזונתי",
+   "pre": "",
+   "stages": [
+    {
+     "name": "הגעה וחוזה",
+     "pct": 14,
+     "pace": "natural",
+     "talk": 18,
+     "say": "מה זה, מי לא מקשיב, ועל מה חושבים היום — דבר אחד"
+    },
+    {
+     "name": "למה זה חשוב לי",
+     "pct": 20,
+     "pace": "natural",
+     "talk": 18,
+     "say": "סולם 0–10"
+    },
+    {
+     "name": "הכי קטן שאפשר",
+     "pct": 22,
+     "pace": "natural",
+     "talk": 20,
+     "say": "\"מה הגרסה של שתי דקות?\""
+    },
+    {
+     "name": "אחרי מה ביום",
+     "pct": 20,
+     "pace": "brisk",
+     "talk": 20,
+     "say": "הרגל קיים כעוגן"
+    },
+    {
+     "name": "מה יפריע",
+     "pct": 14,
+     "pace": "brisk",
+     "talk": 14,
+     "say": "אם–אז"
+    },
+    {
+     "name": "לכידה ותזכורת",
+     "pct": 10,
+     "pace": "slow",
+     "talk": 10,
+     "say": "המשפט, ושעה לתזכורת"
+    }
+   ],
+   "voice": {
+    "profile": "coach",
+    "default_voice": "אישה",
+    "alt_voice": "גבר",
+    "apparent_age": "28–45",
+    "timbre": "מעשי וקליל",
+    "tone_arc": "זריז → ממוקד → \"עשינו תוכנית\"",
+    "tts_tags": "[friendly] [upbeat]",
+    "wpm_voicing": [
+     128,
+     142
+    ],
+    "wpm_with_pauses": [
+     75,
+     95
+    ],
+    "pause_in_block_s": [
+     1.5,
+     2
+    ],
+    "silence_between_blocks_s": [
+     60,
+     150
+    ],
+    "pitch_shift_semitones": [
+     0,
+     1
+    ],
+    "pitch_range_semitones": [
+     8,
+     10
+    ],
+    "level_db_vs_neutral": -0.5,
+    "stability": 0.5,
+    "similarity": 0.8
+   }
+  },
+  {
+   "id": "career",
+   "family": "coaching",
+   "name": "העבודה שלי",
+   "term": "אימון קריירה",
+   "aim": "קריטריונים לבחירה, ושיחה אחת לקבוע",
+   "anchor": "מה מעיר אותי ומה מכבה",
+   "minutes": {
+    "min": 20,
+    "default": 30,
+    "max": 45,
+    "choices": [
+     20,
+     30,
+     40,
+     45
+    ]
+   },
+   "talk30": 16,
+   "tone": "ענייני וסקרן",
+   "music": "reflect",
+   "pace_mode": "soft",
+   "evidence": "D",
+   "rating": "green",
+   "running": "no",
+   "speed_up": "כחלק מהתסריט, בשלב \"שיחה אחת\"",
+   "slow_down": "אם ממהרים בבירור (מעל 20%) — הזמנה אחת, אף פעם לא בתוך שתיקה",
+   "avoid": "",
+   "pre": "",
+   "stages": [
+    {
+     "name": "הגעה וחוזה",
+     "pct": 14,
+     "pace": "natural",
+     "talk": 18,
+     "say": "מה זה, מי לא מקשיב, ועל מה חושבים היום — דבר אחד"
+    },
+    {
+     "name": "מה מעיר אותי",
+     "pct": 22,
+     "pace": "natural",
+     "talk": 18,
+     "say": "\"באיזה רגע בעבודה הזמן עובר מהר?\""
+    },
+    {
+     "name": "מה מכבה",
+     "pct": 14,
+     "pace": "natural",
+     "talk": 14,
+     "say": "\"ומה לוקח כוח?\" קצר, בלי להתעכב"
+    },
+    {
+     "name": "שלושה כיוונים, גם מוזר",
+     "pct": 22,
+     "pace": "natural",
+     "talk": 18,
+     "say": "\"כיוון אחד מוכר, אחד אפשרי, אחד מוזר\""
+    },
+    {
+     "name": "שיחה אחת",
+     "pct": 16,
+     "pace": "brisk",
+     "talk": 18,
+     "say": "עם מי, ומתי"
+    },
+    {
+     "name": "לכידה",
+     "pct": 12,
+     "pace": "slow",
+     "talk": 14,
+     "say": "קורות חיים ומספרים — אחר כך, בישיבה"
+    }
+   ],
+   "voice": {
+    "profile": "coach",
+    "default_voice": "גבר",
+    "alt_voice": "אישה",
+    "apparent_age": "35–50",
+    "timbre": "ענייני, סקרן",
+    "tone_arc": "מסדר → פותח אפשרויות → מכוון לשיחה אחת",
+    "tts_tags": "[curious]",
+    "wpm_voicing": [
+     120,
+     135
+    ],
+    "wpm_with_pauses": [
+     65,
+     85
+    ],
+    "pause_in_block_s": [
+     1.5,
+     2
+    ],
+    "silence_between_blocks_s": [
+     90,
+     240
+    ],
+    "pitch_shift_semitones": [
+     0,
+     0
+    ],
+    "pitch_range_semitones": [
+     8,
+     10
+    ],
+    "level_db_vs_neutral": -0.5,
+    "stability": 0.5,
+    "similarity": 0.8
+   }
+  },
+  {
+   "id": "performance",
+   "family": "coaching",
+   "name": "היום הטוב שלי",
+   "term": "אימון ביצועים; מטרת תהליך, מילת מפתח",
+   "aim": "שגרה ומילה ליום של מבחן, תחרות או הופעה",
+   "anchor": "איך נראה יום טוב, ומה גורם לו",
+   "minutes": {
+    "min": 15,
+    "default": 20,
+    "max": 30,
+    "choices": [
+     15,
+     20,
+     25,
+     30
+    ]
+   },
+   "talk30": 16,
+   "tone": "חד, מעודד",
+   "music": "action",
+   "pace_mode": "soft",
+   "evidence": "D",
+   "rating": "green",
+   "running": "yes",
+   "speed_up": "כחלק מהתסריט, בשלב \"השגרה\"",
+   "slow_down": "אם ממהרים בבירור (מעל 20%) — הזמנה אחת, אף פעם לא בתוך שתיקה",
+   "avoid": "",
+   "pre": "",
+   "stages": [
+    {
+     "name": "הגעה וחוזה",
+     "pct": 14,
+     "pace": "natural",
+     "talk": 18,
+     "say": "מה זה, מי לא מקשיב, ועל מה חושבים היום — דבר אחד"
+    },
+    {
+     "name": "הפעם הטובה",
+     "pct": 24,
+     "pace": "natural",
+     "talk": 20,
+     "say": "לראות אותה שוב"
+    },
+    {
+     "name": "מה עשיתי לפני",
+     "pct": 20,
+     "pace": "natural",
+     "talk": 18,
+     "say": "\"מה היה שם לפני שהתחיל? שינה, מוזיקה, מילה?\""
+    },
+    {
+     "name": "מילת מפתח",
+     "pct": 22,
+     "pace": "brisk",
+     "talk": 22,
+     "say": "מילה על הצעדים"
+    },
+    {
+     "name": "השגרה",
+     "pct": 12,
+     "pace": "brisk",
+     "talk": 12,
+     "say": "שלושה צעדים קבועים לפני, במשפט אחד"
+    },
+    {
+     "name": "לכידה",
+     "pct": 8,
+     "pace": "slow",
+     "talk": 10,
+     "say": "מילת המפתח, לטלפון"
+    }
+   ],
+   "voice": {
+    "profile": "coach",
+    "default_voice": "גבר",
+    "alt_voice": "אישה",
+    "apparent_age": "28–45",
+    "timbre": "חד, מעודד",
+    "tone_arc": "ממוקד → רואה את זה איתך → קצבי, מילה על צעד",
+    "tts_tags": "[confident] [encouraging]",
+    "wpm_voicing": [
+     125,
+     145
+    ],
+    "wpm_with_pauses": [
+     80,
+     100
+    ],
+    "pause_in_block_s": [
+     1.5,
+     2
+    ],
+    "silence_between_blocks_s": [
+     90,
+     240
+    ],
+    "pitch_shift_semitones": [
+     0,
+     2
+    ],
+    "pitch_range_semitones": [
+     9,
+     12
+    ],
+    "level_db_vs_neutral": 0.5,
+    "stability": 0.5,
+    "similarity": 0.8
+   }
+  },
+  {
+   "id": "relations",
+   "family": "coaching",
+   "name": "החלק שלי בקשר",
+   "term": "אימון ביחסים ובהורות (גרסה צרה)",
+   "aim": "מחווה או בקשה אחת",
+   "anchor": "מה בא ממני לקשר",
+   "minutes": {
+    "min": 15,
+    "default": 20,
+    "max": 30,
+    "choices": [
+     15,
+     20,
+     25,
+     30
+    ]
+   },
+   "talk30": 15,
+   "tone": "רך, בלי שיפוט",
+   "music": "reflect",
+   "pace_mode": "soft",
+   "evidence": "D",
+   "rating": "amber",
+   "running": "no",
+   "speed_up": "כחלק מהתסריט, בשלב \"מתי\"",
+   "slow_down": "אם ממהרים בבירור (מעל 20%) — הזמנה אחת, אף פעם לא בתוך שתיקה",
+   "avoid": "רק החלק שלי; לא בקשר פוגעני; לא \"האם לעזוב\"",
+   "pre": "",
+   "stages": [
+    {
+     "name": "הגעה וחוזה",
+     "pct": 14,
+     "pace": "natural",
+     "talk": 18,
+     "say": "מה זה, מי לא מקשיב, ועל מה חושבים היום — דבר אחד"
+    },
+    {
+     "name": "מה יש בינינו",
+     "pct": 22,
+     "pace": "natural",
+     "talk": 18,
+     "say": "\"מה טוב כאן, גם אם קטן?\""
+    },
+    {
+     "name": "איך נראית נוכחות טובה שלי",
+     "pct": 22,
+     "pace": "natural",
+     "talk": 20,
+     "say": "\"איך נראית הנוכחות שלי בקשר הזה, ביום טוב?\""
+    },
+    {
+     "name": "בקשה או מחווה",
+     "pct": 22,
+     "pace": "natural",
+     "talk": 22,
+     "say": "אחת בלבד, קונקרטית; משפט בגוף ראשון"
+    },
+    {
+     "name": "מתי",
+     "pct": 12,
+     "pace": "brisk",
+     "talk": 12,
+     "say": "היום או מחר"
+    },
+    {
+     "name": "לכידה",
+     "pct": 8,
+     "pace": "slow",
+     "talk": 10,
+     "say": "משפט אחד"
+    }
+   ],
+   "voice": {
+    "profile": "coach",
+    "default_voice": "אישה",
+    "alt_voice": "גבר",
+    "apparent_age": "35–55",
+    "timbre": "רך, בלי שיפוט",
+    "tone_arc": "זהיר → מקשיב → פשוט",
+    "tts_tags": "[warm] [gentle]",
+    "wpm_voicing": [
+     112,
+     126
+    ],
+    "wpm_with_pauses": [
+     65,
+     85
+    ],
+    "pause_in_block_s": [
+     1.5,
+     2
+    ],
+    "silence_between_blocks_s": [
+     90,
+     240
+    ],
+    "pitch_shift_semitones": [
+     0,
+     0
+    ],
+    "pitch_range_semitones": [
+     8,
+     10
+    ],
+    "level_db_vs_neutral": -1.5,
+    "stability": 0.5,
+    "similarity": 0.8
+   }
+  },
+  {
+   "id": "awe",
+   "family": "journey",
+   "name": "פליאה",
+   "term": "awe walk · הליכת התפעמות",
+   "aim": "להרגיש קטן בתוך משהו גדול, ולהתרחב",
+   "anchor": "משהו זעיר, משהו עצום, משהו עתיק",
+   "minutes": {
+    "min": 15,
+    "default": 20,
+    "max": 45,
+    "choices": [
+     15,
+     20,
+     30,
+     45
+    ]
+   },
+   "talk30": 14,
+   "tone": "סקרן, מואר, חיוך בקול; שקט, אבל לא לחישה",
+   "music": "nature",
+   "pace_mode": "soft",
+   "evidence": "E",
+   "rating": "green",
+   "running": "yes",
+   "speed_up": "לא מבקשים להגביר",
+   "slow_down": "ליד מה שמושך את העין; עצירה רצויה",
+   "avoid": "",
+   "pre": "",
+   "stages": [
+    {
+     "name": "סף",
+     "pct": 12,
+     "pace": "natural",
+     "talk": 30,
+     "say": "\"הולכים כאילו זו הפעם הראשונה ברחוב הזה\""
+    },
+    {
+     "name": "הדברים הקטנים",
+     "pct": 26,
+     "pace": "slow",
+     "talk": 20,
+     "say": "משהו קטן שלא ראיתי אף פעם"
+    },
+    {
+     "name": "המבט הרחב",
+     "pct": 26,
+     "pace": "natural",
+     "talk": 20,
+     "say": "לעצור, ואז להרים מבט: שמיים, צמרות"
+    },
+    {
+     "name": "קטן בתוך גדול",
+     "pct": 18,
+     "pace": "natural",
+     "talk": 10,
+     "say": "שקט"
+    },
+    {
+     "name": "חזרה",
+     "pct": 18,
+     "pace": "natural",
+     "talk": 20,
+     "say": "דבר אחד לספר למישהו"
+    }
+   ],
+   "voice": {
+    "profile": "journey",
+    "default_voice": "אישה",
+    "alt_voice": "גבר",
+    "apparent_age": "30–50",
+    "timbre": "מואר, מתפעל",
+    "tone_arc": "סקרן → כמעט ילדי, ואז שותק → מחייך",
+    "tts_tags": "[warm] [wonder]",
+    "wpm_voicing": [
+     105,
+     122
+    ],
+    "wpm_with_pauses": [
+     55,
+     70
+    ],
+    "pause_in_block_s": [
+     2,
+     5
+    ],
+    "silence_between_blocks_s": [
+     120,
+     240
+    ],
+    "pitch_shift_semitones": [
+     -1,
+     0
+    ],
+    "pitch_range_semitones": [
+     8,
+     11
+    ],
+    "level_db_vs_neutral": -2,
+    "stability": 0.55,
+    "similarity": 0.8
+   }
+  },
+  {
+   "id": "forest",
+   "family": "journey",
+   "name": "רחצת יער",
+   "term": "shinrin-yoku · forest therapy; הזמנות (invitations)",
+   "aim": "להירגע דרך החושים בטבע",
+   "anchor": "סף, חושים, תנועה, מקום ישיבה",
+   "minutes": {
+    "min": 30,
+    "default": 45,
+    "max": 60,
+    "choices": [
+     30,
+     45,
+     50,
+     60
+    ]
+   },
+   "talk30": 17,
+   "tone": "רך ושקוף; הזמנה, לא הוראה",
+   "music": "nature",
+   "pace_mode": "none",
+   "evidence": "E",
+   "rating": "green",
+   "running": "no",
+   "speed_up": "לא מבקשים להגביר",
+   "slow_down": "כל הזמן; אין יעד מרחק",
+   "avoid": "",
+   "pre": "",
+   "stages": [
+    {
+     "name": "סף",
+     "pct": 7,
+     "pace": "stand",
+     "talk": 20,
+     "say": "בוחרים שער: עץ, שביל, אבן. עוצרים, נושמים, ונכנסים. מים, שמש, וטלפון בכיס"
+    },
+    {
+     "name": "חושים",
+     "pct": 20,
+     "pace": "slow",
+     "talk": 26,
+     "say": "צליל, ריח, מרקם"
+    },
+    {
+     "name": "מה זז כאן",
+     "pct": 25,
+     "pace": "very_slow",
+     "talk": 18,
+     "say": "\"מה זז סביבי? עלה, ענן, ציפור\" ואז שתיקה ארוכה"
+    },
+    {
+     "name": "הזמנה חופשית",
+     "pct": 20,
+     "pace": "natural",
+     "talk": 10,
+     "say": "שקט"
+    },
+    {
+     "name": "מקום אחד",
+     "pct": 14,
+     "pace": "stand",
+     "talk": 8,
+     "say": "לשבת או לעמוד"
+    },
+    {
+     "name": "חזרה",
+     "pct": 14,
+     "pace": "natural",
+     "talk": 18,
+     "say": "לשתות משהו, מילה אחת"
+    }
+   ],
+   "voice": {
+    "profile": "journey",
+    "default_voice": "אישה",
+    "alt_voice": "גבר",
+    "apparent_age": "40–60",
+    "timbre": "שקוף, אוורירי",
+    "tone_arc": "רך מאוד, עם קול → הזמנות קצרות → אסיר תודה",
+    "tts_tags": "[softly] [gentle]",
+    "wpm_voicing": [
+     95,
+     115
+    ],
+    "wpm_with_pauses": [
+     45,
+     60
+    ],
+    "pause_in_block_s": [
+     2,
+     5
+    ],
+    "silence_between_blocks_s": [
+     120,
+     300
+    ],
+    "pitch_shift_semitones": [
+     -2,
+     -1
+    ],
+    "pitch_range_semitones": [
+     6,
+     9
+    ],
+    "level_db_vs_neutral": -2,
+    "stability": 0.55,
+    "similarity": 0.8
+   }
+  },
+  {
+   "id": "labyrinth",
+   "family": "journey",
+   "name": "שחרור, קבלה, חזרה",
+   "term": "מבוך · labyrinth: Releasing – Receiving – Returning",
+   "aim": "להניח משהו בדרך, לקבל במרכז, ולחזור אחרת",
+   "anchor": "הלוך־חזור באותו מסלול; האפליקציה מזהה את חצי הדרך",
+   "minutes": {
+    "min": 20,
+    "default": 30,
+    "max": 60,
+    "choices": [
+     20,
+     30,
+     45,
+     60
+    ]
+   },
+   "talk30": 20,
+   "tone": "טקסי מעט, פשוט; שינוי ברור של גוון בחזרה",
+   "music": "journey",
+   "pace_mode": "soft",
+   "evidence": "T",
+   "rating": "green",
+   "running": "no",
+   "speed_up": "מעט בחזרה: הצעד מתעורר",
+   "slow_down": "לקראת המרכז",
+   "avoid": "",
+   "pre": "",
+   "stages": [
+    {
+     "name": "לפני",
+     "pct": 6,
+     "pace": "stand",
+     "talk": 22,
+     "say": "עם מה נכנסים"
+    },
+    {
+     "name": "שחרור",
+     "pct": 38,
+     "pace": "natural",
+     "talk": 28,
+     "say": "כל צעד מניח משהו קטן"
+    },
+    {
+     "name": "מרכז",
+     "pct": 12,
+     "pace": "stand",
+     "talk": 10,
+     "say": "עצירה במקום בטוח; שקט"
+    },
+    {
+     "name": "חזרה",
+     "pct": 36,
+     "pace": "natural",
+     "talk": 24,
+     "say": "מה קיבלתי, ולאן זה הולך"
+    },
+    {
+     "name": "שורה",
+     "pct": 8,
+     "pace": "slow",
+     "talk": 16,
+     "say": "\"מילה אחת שחזרה איתי\""
+    }
+   ],
+   "voice": {
+    "profile": "journey",
+    "default_voice": "אישה",
+    "alt_voice": "גבר",
+    "apparent_age": "40–60",
+    "timbre": "טקסי מעט, פשוט",
+    "tone_arc": "נמוך בכניסה → כמעט אין במרכז → בהיר יותר בחזרה",
+    "tts_tags": "[low, warm voice] [slowly]",
+    "wpm_voicing": [
+     95,
+     115
+    ],
+    "wpm_with_pauses": [
+     45,
+     60
+    ],
+    "pause_in_block_s": [
+     2,
+     5
+    ],
+    "silence_between_blocks_s": [
+     45,
+     120
+    ],
+    "pitch_shift_semitones": [
+     -3,
+     -2
+    ],
+    "pitch_range_semitones": [
+     6,
+     9
+    ],
+    "level_db_vs_neutral": -2,
+    "stability": 0.55,
+    "similarity": 0.8
+   }
+  },
+  {
+   "id": "elements",
+   "family": "journey",
+   "name": "מסע היסודות",
+   "term": "ארבעת היסודות: אדמה, מים, אש, אוויר",
+   "aim": "להתחבר לגוף ולעולם דרך ארבע איכויות",
+   "anchor": "קרקע, זרימה, חום, רוח",
+   "minutes": {
+    "min": 20,
+    "default": 30,
+    "max": 60,
+    "choices": [
+     20,
+     30,
+     45,
+     60
+    ]
+   },
+   "talk30": 23,
+   "tone": "ארבעה צבעים: יציב, זורם, חם, קל",
+   "music": "journey",
+   "pace_mode": "soft",
+   "evidence": "T",
+   "rating": "green",
+   "running": "light",
+   "speed_up": "בפרק האש",
+   "slow_down": "באדמה",
+   "avoid": "",
+   "pre": "",
+   "stages": [
+    {
+     "name": "סף",
+     "pct": 8,
+     "pace": "natural",
+     "talk": 14,
+     "say": "ארבעה יסודות, ארבעה חלקים של הדרך; העיניים על השביל"
+    },
+    {
+     "name": "אדמה",
+     "pct": 21,
+     "pace": "slow",
+     "talk": 20,
+     "say": "משקל, קרקע"
+    },
+    {
+     "name": "מים",
+     "pct": 18,
+     "pace": "natural",
+     "talk": 17,
+     "say": "תנועה רכה, צל ולחות"
+    },
+    {
+     "name": "אש",
+     "pct": 19,
+     "pace": "brisk",
+     "talk": 17,
+     "say": "חום ודופק"
+    },
+    {
+     "name": "אוויר",
+     "pct": 18,
+     "pace": "natural",
+     "talk": 16,
+     "say": "פנים, רוח, נשיפה"
+    },
+    {
+     "name": "הכול יחד וחזרה",
+     "pct": 16,
+     "pace": "natural",
+     "talk": 16,
+     "say": "ארבעתם בצעד אחד; מה הכי חסר לי היום; שם המקום"
+    }
+   ],
+   "voice": {
+    "profile": "journey",
+    "default_voice": "אישה",
+    "alt_voice": "גבר",
+    "apparent_age": "35–55",
+    "timbre": "ארבעה גוונים",
+    "tone_arc": "אדמה: נמוך ויציב → מים: זורם → אש: חם ומהיר יותר → אוויר: קל וגבוה יותר",
+    "tts_tags": "[resonant]",
+    "wpm_voicing": [
+     98,
+     125
+    ],
+    "wpm_with_pauses": [
+     45,
+     60
+    ],
+    "pause_in_block_s": [
+     2,
+     5
+    ],
+    "silence_between_blocks_s": [
+     45,
+     120
+    ],
+    "pitch_shift_semitones": [
+     -3,
+     1
+    ],
+    "pitch_range_semitones": [
+     8,
+     11
+    ],
+    "level_db_vs_neutral": -2,
+    "stability": 0.55,
+    "similarity": 0.8
+   }
+  },
+  {
+   "id": "calling",
+   "family": "journey",
+   "name": "ייעוד",
+   "term": "purpose / calling; שאלה ששולחים קדימה",
+   "aim": "להקשיב לכיוון, בלי לדרוש תשובה",
+   "anchor": "שאלה אחת שהולכת איתי",
+   "minutes": {
+    "min": 20,
+    "default": 30,
+    "max": 60,
+    "choices": [
+     20,
+     30,
+     45,
+     60
+    ]
+   },
+   "talk30": 20,
+   "tone": "עמוק, איטי, שואל ולא יודע",
+   "music": "journey",
+   "pace_mode": "soft",
+   "evidence": "T",
+   "rating": "green",
+   "running": "no",
+   "speed_up": "בצעד האחרון",
+   "slow_down": "בשקט",
+   "avoid": "",
+   "pre": "",
+   "stages": [
+    {
+     "name": "השאלה",
+     "pct": 12,
+     "pace": "natural",
+     "talk": 24,
+     "say": "\"מה מבקש ממני תשומת לב, בתקופה הזאת?\" נאמרת פעמיים"
+    },
+    {
+     "name": "מה מאיר אותי",
+     "pct": 24,
+     "pace": "natural",
+     "talk": 22,
+     "say": "\"מתי לאחרונה נדלק משהו?\""
+    },
+    {
+     "name": "מה עוצר",
+     "pct": 18,
+     "pace": "natural",
+     "talk": 18,
+     "say": "\"מה אומר 'לא עכשיו'?\" בלי להתווכח איתו"
+    },
+    {
+     "name": "שקט עם השאלה",
+     "pct": 26,
+     "pace": "slow",
+     "talk": 8,
+     "say": "2–4 דקות, מוכרז"
+    },
+    {
+     "name": "צעד",
+     "pct": 20,
+     "pace": "brisk",
+     "talk": 28,
+     "say": "מעשה קטן אחד"
+    }
+   ],
+   "voice": {
+    "profile": "journey",
+    "default_voice": "גבר",
+    "alt_voice": "אישה",
+    "apparent_age": "45–60",
+    "timbre": "עמוק, לא יודע־כול",
+    "tone_arc": "שואל לאט → שותק עם השאלה → פועל, מילים פעילות",
+    "tts_tags": "[low, warm voice] [thoughtful]",
+    "wpm_voicing": [
+     95,
+     115
+    ],
+    "wpm_with_pauses": [
+     45,
+     60
+    ],
+    "pause_in_block_s": [
+     2,
+     5
+    ],
+    "silence_between_blocks_s": [
+     60,
+     240
+    ],
+    "pitch_shift_semitones": [
+     -3,
+     -2
+    ],
+    "pitch_range_semitones": [
+     6,
+     9
+    ],
+    "level_db_vs_neutral": -2,
+    "stability": 0.55,
+    "similarity": 0.8
+   }
+  },
+  {
+   "id": "hero",
+   "family": "journey",
+   "name": "מסע הגיבור",
+   "term": "hero's journey · שבעה שלבים",
+   "aim": "לספר את החיים כסיפור אחד עם כיוון",
+   "anchor": "אני, השינוי, החיפוש, בעלי ברית, האתגר, השינוי שבי, מה נשאר",
+   "minutes": {
+    "min": 30,
+    "default": 40,
+    "max": 60,
+    "choices": [
+     30,
+     40,
+     50,
+     60
+    ]
+   },
+   "talk30": 30,
+   "tone": "מספר סיפור: מתח נבנה, שיא קצר, חום בסוף",
+   "music": "journey",
+   "pace_mode": "soft",
+   "evidence": "E",
+   "rating": "green",
+   "running": "light",
+   "speed_up": "באתגר בלבד, 1–2 דקות",
+   "slow_down": "מיד אחריו",
+   "avoid": "",
+   "pre": "",
+   "stages": [
+    {
+     "name": "מי אני",
+     "pct": 10,
+     "pace": "natural",
+     "talk": 14,
+     "say": "\"אני בתחילת הסיפור: מה חשוב לי, מה אהוב עליי\""
+    },
+    {
+     "name": "הקריאה",
+     "pct": 10,
+     "pace": "natural",
+     "talk": 13,
+     "say": "\"מה השתנה, או מבקש להשתנות?\""
+    },
+    {
+     "name": "החיפוש",
+     "pct": 15,
+     "pace": "natural",
+     "talk": 13,
+     "say": "\"מה החיפוש האמיתי שלי?\""
+    },
+    {
+     "name": "בעלי ברית",
+     "pct": 15,
+     "pace": "natural",
+     "talk": 14,
+     "say": "\"מי הולך איתי? אדם, מקום, מילה\""
+    },
+    {
+     "name": "האתגר",
+     "pct": 15,
+     "pace": "power",
+     "talk": 12,
+     "say": "עלייה אמיתית, או דקה מהירה"
+    },
+    {
+     "name": "מה השתנה בי",
+     "pct": 15,
+     "pace": "slow",
+     "talk": 14,
+     "say": "אחרי המאמץ, בהאטה: \"מה יש בי עכשיו שלא היה בהתחלה?\""
+    },
+    {
+     "name": "הסיפור במשפט אחד",
+     "pct": 20,
+     "pace": "natural",
+     "talk": 20,
+     "say": "חיבור כל החלקים לסיפור אחד — זה הרכיב הפעיל"
+    }
+   ],
+   "voice": {
+    "profile": "journey",
+    "default_voice": "גבר",
+    "alt_voice": "אישה",
+    "apparent_age": "40–60",
+    "timbre": "מספר סיפורים",
+    "tone_arc": "סיפורי → מתח ועוצמה באתגר → חום ושקט ב\"מה השתנה בי\"",
+    "tts_tags": "[storytelling] [resonant]",
+    "wpm_voicing": [
+     108,
+     130
+    ],
+    "wpm_with_pauses": [
+     60,
+     80
+    ],
+    "pause_in_block_s": [
+     2,
+     5
+    ],
+    "silence_between_blocks_s": [
+     45,
+     120
+    ],
+    "pitch_shift_semitones": [
+     -3,
+     -2
+    ],
+    "pitch_range_semitones": [
+     9,
+     12
+    ],
+    "level_db_vs_neutral": -0.5,
+    "stability": 0.55,
+    "similarity": 0.8
+   }
+  },
+  {
+   "id": "companion_walk",
+   "family": "journey",
+   "name": "ההולך לצידך",
+   "term": "wise self / inner companion · דמות מלווה",
+   "aim": "לקבל תמיכה מדמות פנימית טובה",
+   "anchor": "מישהו שמאמין בי הולך לצידי; הדרך נשארת גלויה",
+   "minutes": {
+    "min": 15,
+    "default": 25,
+    "max": 45,
+    "choices": [
+     15,
+     25,
+     35,
+     45
+    ]
+   },
+   "talk30": 22,
+   "tone": "קרוב, רך, בלי מתיקות",
+   "music": "journey",
+   "pace_mode": "soft",
+   "evidence": "T",
+   "rating": "green",
+   "running": "no",
+   "speed_up": "לא מבקשים להגביר",
+   "slow_down": "בשלב \"משפט אחד ממנו\"; ואם ממהרים בבירור (מעל 20%) — הזמנה אחת, אף פעם לא בתוך שתיקה",
+   "avoid": "לא \"מסרים\" מהמתים; לא רוחות כעובדה",
+   "pre": "",
+   "stages": [
+    {
+     "name": "להתייצב",
+     "pct": 15,
+     "pace": "natural",
+     "talk": 20,
+     "say": "הרגליים, הרחוב, הנשימה; \"אפשר לדמיין, והדרך נשארת גלויה\""
+    },
+    {
+     "name": "מי הולך לידי",
+     "pct": 22,
+     "pace": "natural",
+     "talk": 22,
+     "say": "אדם, דמות, או אני הבוגר"
+    },
+    {
+     "name": "מה הוא רואה בי",
+     "pct": 25,
+     "pace": "natural",
+     "talk": 20,
+     "say": "שקט ארוך"
+    },
+    {
+     "name": "משפט אחד ממנו",
+     "pct": 18,
+     "pace": "slow",
+     "talk": 18,
+     "say": "\"אילו היה אומר משפט אחד, מהו?\""
+    },
+    {
+     "name": "ממשיכים לבד",
+     "pct": 20,
+     "pace": "natural",
+     "talk": 20,
+     "say": "להודות, להרפות, לחזור לצעדים; שם המקום"
+    }
+   ],
+   "voice": {
+    "profile": "journey",
+    "default_voice": "אישה",
+    "alt_voice": "גבר",
+    "apparent_age": "40–60",
+    "timbre": "קרוב, לצד האוזן",
+    "tone_arc": "מייצב → רך ונמוך → משאיר ללכת לבד",
+    "tts_tags": "[warm] [close]",
+    "wpm_voicing": [
+     95,
+     115
+    ],
+    "wpm_with_pauses": [
+     45,
+     60
+    ],
+    "pause_in_block_s": [
+     2,
+     5
+    ],
+    "silence_between_blocks_s": [
+     45,
+     120
+    ],
+    "pitch_shift_semitones": [
+     -3,
+     -2
+    ],
+    "pitch_range_semitones": [
+     6,
+     9
+    ],
+    "level_db_vs_neutral": -2,
+    "stability": 0.55,
+    "similarity": 0.8
+   }
+  },
+  {
+   "id": "hitbodedut",
+   "family": "journey",
+   "name": "שיחה בדרך",
+   "term": "התבודדות (ברסלב, ליקוטי מוהר\"ן תנינא כ\"ה)",
+   "aim": "לדבר בקול, במילים שלי",
+   "anchor": "לדבר — לאלוהים, לחיים, או לעצמי",
+   "minutes": {
+    "min": 15,
+    "default": 30,
+    "max": 60,
+    "choices": [
+     15,
+     30,
+     45,
+     60
+    ]
+   },
+   "talk30": 10,
+   "tone": "צנוע וקצר; פותח ומתרחק",
+   "music": "silence",
+   "pace_mode": "none",
+   "evidence": "T",
+   "rating": "green",
+   "running": "no",
+   "speed_up": "לא מבקשים להגביר",
+   "slow_down": "בשלב \"תודה\"; רק מתוך התסריט",
+   "avoid": "בלי טון של דרשן; בלי שם קודש בהקלטה; תוכן דתי עובר בדיקה של אדם מהמסורת",
+   "pre": "",
+   "stages": [
+    {
+     "name": "שקט",
+     "pct": 12,
+     "pace": "natural",
+     "talk": 34,
+     "say": "מאיפה זה בא, ולמי אפשר לדבר"
+    },
+    {
+     "name": "משפט ראשון",
+     "pct": 10,
+     "pace": "natural",
+     "talk": 22,
+     "say": "\"הדבר הראשון שעולה הוא...\""
+    },
+    {
+     "name": "המילים שלי",
+     "pct": 52,
+     "pace": "natural",
+     "talk": 10,
+     "say": "שקט מוחלט של הקול"
+    },
+    {
+     "name": "מילה אחת",
+     "pct": 11,
+     "pace": "natural",
+     "talk": 12,
+     "say": "חוזרים עליה"
+    },
+    {
+     "name": "תודה",
+     "pct": 15,
+     "pace": "slow",
+     "talk": 22,
+     "say": "תודה אחת, במילים שלי; חזרה לדרך"
+    }
+   ],
+   "voice": {
+    "profile": "journey",
+    "default_voice": "גבר",
+    "alt_voice": "אישה",
+    "apparent_age": "45–65",
+    "timbre": "צנוע, אנושי, לא דרשן",
+    "tone_arc": "מציע בקצרה → נעלם → מילה אחת, תודה",
+    "tts_tags": "[humble] [quiet]",
+    "wpm_voicing": [
+     105,
+     120
+    ],
+    "wpm_with_pauses": [
+     45,
+     60
+    ],
+    "pause_in_block_s": [
+     2,
+     5
+    ],
+    "silence_between_blocks_s": [
+     240,
+     900
+    ],
+    "pitch_shift_semitones": [
+     -3,
+     -2
+    ],
+    "pitch_range_semitones": [
+     5,
+     7
+    ],
+    "level_db_vs_neutral": -2,
+    "stability": 0.55,
+    "similarity": 0.8
+   }
+  },
+  {
+   "id": "new_moon",
+   "family": "journey",
+   "name": "ראש חודש",
+   "term": "מעגל השנה והחודש; טקס התחדשות",
+   "aim": "לסגור תקופה ולפתוח אחת",
+   "anchor": "העונה האמיתית, הירח אם רואים",
+   "minutes": {
+    "min": 20,
+    "default": 30,
+    "max": 45,
+    "choices": [
+     20,
+     30,
+     40,
+     45
+    ]
+   },
+   "talk30": 20,
+   "tone": "ערב, שקט, מעט חגיגי",
+   "music": "journey",
+   "pace_mode": "soft",
+   "evidence": "T",
+   "rating": "green",
+   "running": "no",
+   "speed_up": "לא מבקשים להגביר",
+   "slow_down": "ברווח",
+   "avoid": "",
+   "pre": "",
+   "stages": [
+    {
+     "name": "סף",
+     "pct": 10,
+     "pace": "natural",
+     "talk": 18,
+     "say": "איפה אנחנו בשנה: אור, קור או חום, ירח אם רואים"
+    },
+    {
+     "name": "מה נגמר",
+     "pct": 27,
+     "pace": "natural",
+     "talk": 24,
+     "say": "\"מה בחודש הזה הגיע לסופו?\""
+    },
+    {
+     "name": "הרווח",
+     "pct": 22,
+     "pace": "slow",
+     "talk": 10,
+     "say": "משפט אחד, ואז שקט: \"עוד לא מתחילים\""
+    },
+    {
+     "name": "מה מתחיל",
+     "pct": 26,
+     "pace": "natural",
+     "talk": 26,
+     "say": "\"מה רוצה מקום בחודש הבא?\" כוונה אחת"
+    },
+    {
+     "name": "חזרה",
+     "pct": 15,
+     "pace": "natural",
+     "talk": 22,
+     "say": "לומר את הכוונה בקול; שם, יום, מקום"
+    }
+   ],
+   "voice": {
+    "profile": "journey",
+    "default_voice": "אישה",
+    "alt_voice": "גבר",
+    "apparent_age": "35–55",
+    "timbre": "ערב, חגיגי מעט",
+    "tone_arc": "נמוך → רווח ריק → מתבהר",
+    "tts_tags": "[softly] [warm]",
+    "wpm_voicing": [
+     95,
+     115
+    ],
+    "wpm_with_pauses": [
+     45,
+     60
+    ],
+    "pause_in_block_s": [
+     2,
+     5
+    ],
+    "silence_between_blocks_s": [
+     45,
+     120
+    ],
+    "pitch_shift_semitones": [
+     -3,
+     -2
+    ],
+    "pitch_range_semitones": [
+     6,
+     9
+    ],
+    "level_db_vs_neutral": -2,
+    "stability": 0.55,
+    "similarity": 0.8
+   }
+  },
+  {
+   "id": "seven_centers",
+   "family": "journey",
+   "name": "שבעה מרכזי קשב",
+   "term": "צ'אקרות כמפה סמלית (chakra)",
+   "aim": "לעבור בגוף דרך שבע איכויות",
+   "anchor": "אזור בגוף, איכות אחת, וצבע שמוצאים ברחוב",
+   "minutes": {
+    "min": 30,
+    "default": 40,
+    "max": 60,
+    "choices": [
+     30,
+     40,
+     50,
+     60
+    ]
+   },
+   "talk30": 27,
+   "tone": "צבע אחר לכל מרכז; לא מאגי",
+   "music": "journey",
+   "pace_mode": "soft",
+   "evidence": "B",
+   "rating": "amber",
+   "running": "no",
+   "speed_up": "לא מבקשים להגביר",
+   "slow_down": "בשלב \"יציבות ותנועה\"; ואם ממהרים בבירור (מעל 20%) — הזמנה אחת, אף פעם לא בתוך שתיקה",
+   "avoid": "לא \"חסימה\", לא \"פתיחת צ'אקרות\", לא ריפוי",
+   "pre": "",
+   "stages": [
+    {
+     "name": "סף",
+     "pct": 8,
+     "pace": "natural",
+     "talk": 12,
+     "say": "\"מפה, לא אבחון\""
+    },
+    {
+     "name": "יציבות ותנועה",
+     "pct": 24,
+     "pace": "slow",
+     "talk": 24,
+     "say": "כפות רגליים ואגן: יציבות, ואז זרימה. צבע אדום או כתום ברחוב"
+    },
+    {
+     "name": "כוח ולב",
+     "pct": 26,
+     "pace": "natural",
+     "talk": 24,
+     "say": "בטן וחזה: החלטה, ואז רוך. צהוב, ירוק"
+    },
+    {
+     "name": "קול, מבט, מרחב",
+     "pct": 26,
+     "pace": "natural",
+     "talk": 22,
+     "say": "גרון, מצח, מעל הראש: אמת, בהירות, רוחב. כחול, שמיים"
+    },
+    {
+     "name": "חזרה לגוף השלם",
+     "pct": 16,
+     "pace": "natural",
+     "talk": 18,
+     "say": "הכול גוף אחד שהולך; הקרקע; שם המקום"
+    }
+   ],
+   "voice": {
+    "profile": "journey",
+    "default_voice": "אישה",
+    "alt_voice": "גבר",
+    "apparent_age": "35–55",
+    "timbre": "גוון אחר לכל מרכז",
+    "tone_arc": "קרקעי → עולה בהדרגה בגובה ובאור → חוזר לקרקע",
+    "tts_tags": "[resonant] [slowly]",
+    "wpm_voicing": [
+     95,
+     115
+    ],
+    "wpm_with_pauses": [
+     45,
+     60
+    ],
+    "pause_in_block_s": [
+     2,
+     5
+    ],
+    "silence_between_blocks_s": [
+     40,
+     90
+    ],
+    "pitch_shift_semitones": [
+     -3,
+     1
+    ],
+    "pitch_range_semitones": [
+     7,
+     10
+    ],
+    "level_db_vs_neutral": -2,
+    "stability": 0.55,
+    "similarity": 0.8
+   }
+  },
+  {
+   "id": "forgive",
+   "family": "journey",
+   "name": "להניח משקל",
+   "term": "סליחה (forgiveness) כתהליך, לא כאירוע",
+   "aim": "להתחיל להקל מטינה קטנה",
+   "anchor": "אבן קטנה שנושאים ומניחים",
+   "minutes": {
+    "min": 20,
+    "default": 30,
+    "max": 45,
+    "choices": [
+     20,
+     30,
+     40,
+     45
+    ]
+   },
+   "talk30": 24,
+   "tone": "יציב, נמוך, בלי רחמים ובלי מוסר",
+   "music": "journey",
+   "pace_mode": "soft",
+   "evidence": "E",
+   "rating": "amber",
+   "running": "no",
+   "speed_up": "לא מבקשים להגביר",
+   "slow_down": "בשלב \"להניח\"; ואם ממהרים בבירור (מעל 20%) — הזמנה אחת, אף פעם לא בתוך שתיקה",
+   "avoid": "אין חובה לסלוח; לא טראומה, לא פגיעה מתמשכת",
+   "pre": "",
+   "stages": [
+    {
+     "name": "בוחרים דבר קל",
+     "pct": 14,
+     "pace": "natural",
+     "talk": 20,
+     "say": "\"לא הפצע הגדול. משהו קטן.\""
+    },
+    {
+     "name": "מה זה עולה לי",
+     "pct": 24,
+     "pace": "natural",
+     "talk": 20,
+     "say": "\"כמה כוח זה לוקח, לשאת את זה?\""
+    },
+    {
+     "name": "אדם בצד השני",
+     "pct": 20,
+     "pace": "natural",
+     "talk": 18,
+     "say": "\"מה עוד היה שם, מלבד הפגיעה?\" אפשר לדלג"
+    },
+    {
+     "name": "להניח",
+     "pct": 20,
+     "pace": "slow",
+     "talk": 16,
+     "say": "האבן; או \"עוד לא\""
+    },
+    {
+     "name": "חזרה",
+     "pct": 22,
+     "pace": "natural",
+     "talk": 26,
+     "say": "מה קל יותר, ומה עוד לא; שתי התשובות טובות"
+    }
+   ],
+   "voice": {
+    "profile": "journey",
+    "default_voice": "גבר",
+    "alt_voice": "אישה",
+    "apparent_age": "45–60",
+    "timbre": "יציב, נמוך",
+    "tone_arc": "נותן רשות לא לסלוח → שקט וכבד → קל יותר בחזרה",
+    "tts_tags": "[steady] [warm]",
+    "wpm_voicing": [
+     95,
+     115
+    ],
+    "wpm_with_pauses": [
+     45,
+     60
+    ],
+    "pause_in_block_s": [
+     2,
+     5
+    ],
+    "silence_between_blocks_s": [
+     45,
+     120
+    ],
+    "pitch_shift_semitones": [
+     -3,
+     -2
+    ],
+    "pitch_range_semitones": [
+     5,
+     7
+    ],
+    "level_db_vs_neutral": -2,
+    "stability": 0.55,
+    "similarity": 0.8
+   }
+  },
+  {
+   "id": "inner_child",
+   "family": "journey",
+   "name": "הילד שבי",
+   "term": "inner child — גרסת שמחה וסקרנות",
+   "aim": "לחזור למשחק, לא לזיכרונות",
+   "anchor": "איך ילד היה רואה את הרחוב הזה",
+   "minutes": {
+    "min": 15,
+    "default": 20,
+    "max": 30,
+    "choices": [
+     15,
+     20,
+     25,
+     30
+    ]
+   },
+   "talk30": 22,
+   "tone": "קל, שובב, חם; לא מדבר אל תינוק",
+   "music": "warm",
+   "pace_mode": "soft",
+   "evidence": "B",
+   "rating": "amber",
+   "running": "no",
+   "speed_up": "במשחק, אם בא",
+   "slow_down": "אם ממהרים בבירור (מעל 20%) — הזמנה אחת, אף פעם לא בתוך שתיקה",
+   "avoid": "לא רגרסיה, לא חיפוש זיכרונות",
+   "pre": "",
+   "stages": [
+    {
+     "name": "המבוגר יוצא לדרך",
+     "pct": 18,
+     "pace": "natural",
+     "talk": 20,
+     "say": "אני, היום, הרחוב הזה; ולמה כדאי לשחק קצת"
+    },
+    {
+     "name": "משחק",
+     "pct": 36,
+     "pace": "natural",
+     "talk": 30,
+     "say": "קווים במדרכה, צבעים, חיות בעננים"
+    },
+    {
+     "name": "לתת לו דבר אחד",
+     "pct": 24,
+     "pace": "natural",
+     "talk": 22,
+     "say": "\"מה היה משמח אותו היום?\" דבר קטן שאפשר לעשות"
+    },
+    {
+     "name": "חוזרים מבוגרים",
+     "pct": 22,
+     "pace": "natural",
+     "talk": 28,
+     "say": "שם, גיל, היום"
+    }
+   ],
+   "voice": {
+    "profile": "journey",
+    "default_voice": "אישה",
+    "alt_voice": "גבר",
+    "apparent_age": "28–45",
+    "timbre": "קל ושובב; לא \"קול לתינוק\"",
+    "tone_arc": "מחייך → משחק → מבוגר, ברור, אומר מקום ויום",
+    "tts_tags": "[playful] [warm]",
+    "wpm_voicing": [
+     115,
+     135
+    ],
+    "wpm_with_pauses": [
+     65,
+     85
+    ],
+    "pause_in_block_s": [
+     2,
+     5
+    ],
+    "silence_between_blocks_s": [
+     45,
+     120
+    ],
+    "pitch_shift_semitones": [
+     0,
+     2
+    ],
+    "pitch_range_semitones": [
+     9,
+     12
+    ],
+    "level_db_vs_neutral": -1,
+    "stability": 0.55,
+    "similarity": 0.8
+   }
+  },
+  {
+   "id": "ancestors",
+   "family": "journey",
+   "name": "מי שהלכו לפניי",
+   "term": "שורשים ומורשת (legacy)",
+   "aim": "להרגיש חלק משרשרת",
+   "anchor": "כמה הלכו כדי שאני אלך",
+   "minutes": {
+    "min": 20,
+    "default": 30,
+    "max": 45,
+    "choices": [
+     20,
+     30,
+     40,
+     45
+    ]
+   },
+   "talk30": 22,
+   "tone": "רציני, רחב, נושם",
+   "music": "journey",
+   "pace_mode": "soft",
+   "evidence": "B",
+   "rating": "amber",
+   "running": "no",
+   "speed_up": "לא מבקשים להגביר",
+   "slow_down": "בשלב \"מה נשאר שם\"; ואם ממהרים בבירור (מעל 20%) — הזמנה אחת, אף פעם לא בתוך שתיקה",
+   "avoid": "שכול, שואה, משפחה פוגענית: תמיד להציע \"אדם שהשפיע\"; לא מסרים מהמתים",
+   "pre": "",
+   "stages": [
+    {
+     "name": "שורשים",
+     "pct": 24,
+     "pace": "natural",
+     "talk": 24,
+     "say": "משפחה, או אדם שהשפיע עליי"
+    },
+    {
+     "name": "איכות שקיבלתי",
+     "pct": 28,
+     "pace": "natural",
+     "talk": 24,
+     "say": "\"איזו תכונה הגיעה אליי, ועובדת גם היום?\""
+    },
+    {
+     "name": "מה נשאר שם",
+     "pct": 18,
+     "pace": "slow",
+     "talk": 16,
+     "say": "דבר אחד שלא חייבים להמשיך לשאת"
+    },
+    {
+     "name": "מה אני מעביר",
+     "pct": 18,
+     "pace": "natural",
+     "talk": 20,
+     "say": "\"מה חשוב שימשיך ממני?\""
+    },
+    {
+     "name": "חזרה",
+     "pct": 12,
+     "pace": "natural",
+     "talk": 16,
+     "say": "הצעדים שלי, השנה הזאת, הרחוב הזה"
+    }
+   ],
+   "voice": {
+    "profile": "journey",
+    "default_voice": "גבר",
+    "alt_voice": "אישה",
+    "apparent_age": "50–65",
+    "timbre": "מבוגר, נושם",
+    "tone_arc": "רחב → מכבד → פונה קדימה",
+    "tts_tags": "[low, warm voice] [respectful]",
+    "wpm_voicing": [
+     95,
+     115
+    ],
+    "wpm_with_pauses": [
+     45,
+     60
+    ],
+    "pause_in_block_s": [
+     2,
+     5
+    ],
+    "silence_between_blocks_s": [
+     45,
+     120
+    ],
+    "pitch_shift_semitones": [
+     -3,
+     -2
+    ],
+    "pitch_range_semitones": [
+     6,
+     9
+    ],
+    "level_db_vs_neutral": -2,
+    "stability": 0.55,
+    "similarity": 0.8
+   }
+  },
+  {
+   "id": "renewal",
+   "family": "journey",
+   "name": "סוף והתחלה",
+   "term": "מוות סמלי ולידה מחדש (death–rebirth) — רק כסגירת פרק",
+   "aim": "לסיים פרק ולפנות מקום",
+   "anchor": "עלה נושר, שקיעה, צעד ראשון",
+   "minutes": {
+    "min": 20,
+    "default": 30,
+    "max": 45,
+    "choices": [
+     20,
+     30,
+     40,
+     45
+    ]
+   },
+   "talk30": 20,
+   "tone": "כהה־רך, ואז מתבהר",
+   "music": "journey",
+   "pace_mode": "soft",
+   "evidence": "B",
+   "rating": "amber",
+   "running": "no",
+   "speed_up": "בלידה",
+   "slow_down": "במקום הריק",
+   "avoid": "לא \"אתם מתים\", לא המסת גבולות; לא באבל טרי",
+   "pre": "",
+   "stages": [
+    {
+     "name": "מה מסתיים",
+     "pct": 32,
+     "pace": "natural",
+     "talk": 30,
+     "say": "\"איזה פרק מבקש להסתיים?\" עלה, שקיעה, מה שיש סביב"
+    },
+    {
+     "name": "מקום ריק",
+     "pct": 22,
+     "pace": "slow",
+     "talk": 10,
+     "say": "משפט אחד, ואז שקט עם הצעדים"
+    },
+    {
+     "name": "מה נולד",
+     "pct": 28,
+     "pace": "natural",
+     "talk": 32,
+     "say": "\"מה יכול להתחיל עכשיו, במקום שהתפנה?\" הקול מתבהר"
+    },
+    {
+     "name": "חזרה",
+     "pct": 18,
+     "pace": "natural",
+     "talk": 28,
+     "say": "קול בהיר, שם, מקום"
+    }
+   ],
+   "voice": {
+    "profile": "journey",
+    "default_voice": "אישה",
+    "alt_voice": "גבר",
+    "apparent_age": "45–60",
+    "timbre": "כהה־רך",
+    "tone_arc": "מוריד → כמעט אין → עולה ומתבהר",
+    "tts_tags": "[low, warm voice] [slowly]",
+    "wpm_voicing": [
+     95,
+     115
+    ],
+    "wpm_with_pauses": [
+     45,
+     60
+    ],
+    "pause_in_block_s": [
+     2,
+     5
+    ],
+    "silence_between_blocks_s": [
+     60,
+     180
+    ],
+    "pitch_shift_semitones": [
+     -3,
+     -2
+    ],
+    "pitch_range_semitones": [
+     6,
+     9
+    ],
+    "level_db_vs_neutral": -2,
+    "stability": 0.55,
+    "similarity": 0.8
+   }
+  },
+  {
+   "id": "easy_walk",
+   "family": "walk",
+   "name": "הליכה קלה",
+   "term": "W2 · אזור קל; RPE 3",
+   "aim": "תנועה יומית והתאוששות",
+   "anchor": "נעים, אפשר לנהל שיחה",
+   "minutes": {
+    "min": 15,
+    "default": 30,
+    "max": 90,
+    "choices": [
+     15,
+     30,
+     60,
+     90
+    ]
+   },
+   "talk30": 5,
+   "tone": "חברי, רגוע, קצר",
+   "music": "walk_mid",
+   "pace_mode": "easy",
+   "evidence": "E",
+   "rating": "green",
+   "running": "no",
+   "speed_up": "כמעט אף פעם; רק אם נרדמים",
+   "slow_down": "מתנשפים, או מדברים במילים בודדות",
+   "avoid": "",
+   "pre": "",
+   "stages": [
+    {
+     "name": "חימום",
+     "pct": 14,
+     "pace": "natural",
+     "talk": 30,
+     "say": "מה היום, וכמה זמן"
+    },
+    {
+     "name": "הליכה",
+     "pct": 74,
+     "pace": "natural",
+     "talk": 50,
+     "say": "ציון דרך כל קילומטר או 10 דקות"
+    },
+    {
+     "name": "שחרור",
+     "pct": 12,
+     "pace": "slow",
+     "talk": 20,
+     "say": "מאטים, זמן ומרחק, מילה טובה"
+    }
+   ],
+   "voice": {
+    "profile": "walk",
+    "default_voice": "אישה",
+    "alt_voice": "גבר",
+    "apparent_age": "25–45",
+    "timbre": "חברי",
+    "tone_arc": "מברך → קצר ורגוע → תודה",
+    "tts_tags": "[friendly]",
+    "wpm_voicing": [
+     125,
+     140
+    ],
+    "wpm_with_pauses": [
+     100,
+     120
+    ],
+    "pause_in_block_s": [
+     0.4,
+     0.7
+    ],
+    "silence_between_blocks_s": [
+     120,
+     600
+    ],
+    "pitch_shift_semitones": [
+     0,
+     0
+    ],
+    "pitch_range_semitones": [
+     9,
+     12
+    ],
+    "level_db_vs_neutral": 0,
+    "stability": 0.45,
+    "similarity": 0.8
+   }
+  },
+  {
+   "id": "brisk_walk",
+   "family": "walk",
+   "name": "הליכה מהירה",
+   "term": "W3 · מתון; RPE 4–5; 100+ צעדים בדקה",
+   "aim": "כושר לב־ריאה",
+   "anchor": "אפשר לדבר, אי אפשר לשיר",
+   "minutes": {
+    "min": 20,
+    "default": 35,
+    "max": 60,
+    "choices": [
+     20,
+     35,
+     50,
+     60
+    ]
+   },
+   "talk30": 7,
+   "tone": "ערני, ברור, מחייך",
+   "music": "walk_brisk",
+   "pace_mode": "brisk",
+   "evidence": "E",
+   "rating": "green",
+   "running": "no",
+   "speed_up": "מתחת לטווח 20 שניות, דופק לא גבוה, ולא בעלייה",
+   "slow_down": "מעל הטווח, או לא מצליחים לדבר",
+   "avoid": "",
+   "pre": "",
+   "stages": [
+    {
+     "name": "חימום",
+     "pct": 15,
+     "pace": "natural",
+     "talk": 28,
+     "say": "היעד להיום, ואיך מרגיש קצב נכון (מדברים, לא שרים)"
+    },
+    {
+     "name": "בלוק מהיר",
+     "pct": 70,
+     "pace": "brisk",
+     "talk": 54,
+     "say": "טיפ טכני אחד לבלוק; שבח אחד אחרי 90 שניות ביעד"
+    },
+    {
+     "name": "שחרור",
+     "pct": 15,
+     "pace": "slow",
+     "talk": 18,
+     "say": "מאטים בהדרגה; סיכום במספר אחד"
+    }
+   ],
+   "voice": {
+    "profile": "walk",
+    "default_voice": "אישה",
+    "alt_voice": "גבר",
+    "apparent_age": "25–40",
+    "timbre": "ערני, ברור",
+    "tone_arc": "מחמם → משפטים קצרים → יורד",
+    "tts_tags": "[friendly] [energetic]",
+    "wpm_voicing": [
+     130,
+     145
+    ],
+    "wpm_with_pauses": [
+     100,
+     120
+    ],
+    "pause_in_block_s": [
+     0.4,
+     0.7
+    ],
+    "silence_between_blocks_s": [
+     120,
+     600
+    ],
+    "pitch_shift_semitones": [
+     0,
+     0
+    ],
+    "pitch_range_semitones": [
+     9,
+     12
+    ],
+    "level_db_vs_neutral": 0,
+    "stability": 0.45,
+    "similarity": 0.8
+   }
+  },
+  {
+   "id": "intervals_33",
+   "family": "walk",
+   "name": "הליכת אינטרוולים 3–3",
+   "term": "IWT · interval walking training (\"הליכה יפנית\")",
+   "aim": "כושר גבוה יותר בזמן קצר",
+   "anchor": "3 דקות מהר, 3 דקות לאט, חמש פעמים",
+   "minutes": {
+    "min": 18,
+    "default": 40,
+    "max": 50,
+    "choices": [
+     18,
+     40,
+     45,
+     50
+    ]
+   },
+   "talk30": 10,
+   "tone": "חד ואנרגטי במהיר; יורד ורך באיטי",
+   "music": "intervals_walk",
+   "pace_mode": "iwt",
+   "evidence": "E",
+   "rating": "green",
+   "running": "no",
+   "speed_up": "רק במקטעי המהיר",
+   "slow_down": "רק במקטעי האיטי: \"כאן מתאוששים\"",
+   "avoid": "",
+   "pre": "",
+   "stages": [
+    {
+     "name": "חימום",
+     "pct": 12,
+     "pace": "natural",
+     "talk": 18,
+     "say": "המבנה במשפט אחד, ואיך מרגיש \"מהיר\""
+    },
+    {
+     "name": "מקטעים: 3 מהיר / 3 איטי",
+     "pct": 75,
+     "pace": "intervals",
+     "talk": 68,
+     "say": "ספירה לאחור 3–2–1; \"עוד דקה\"; משפט אחד בכל איטי",
+     "repeat_s": 360
+    },
+    {
+     "name": "שחרור",
+     "pct": 13,
+     "pace": "slow",
+     "talk": 14,
+     "say": "מאטים; כמה דקות מהירות נצברו"
+    }
+   ],
+   "voice": {
+    "profile": "walk",
+    "default_voice": "אישה",
+    "alt_voice": "גבר",
+    "apparent_age": "25–40",
+    "timbre": "שני מצבים",
+    "tone_arc": "מהיר: +2 חצאי טון, 1–7 מילים → איטי: יורד ומרפה → גאה",
+    "tts_tags": "[energetic] / [relaxed]",
+    "wpm_voicing": [
+     130,
+     165
+    ],
+    "wpm_with_pauses": [
+     100,
+     145
+    ],
+    "pause_in_block_s": [
+     0.4,
+     0.7
+    ],
+    "silence_between_blocks_s": [
+     30,
+     100
+    ],
+    "pitch_shift_semitones": [
+     0,
+     3
+    ],
+    "pitch_range_semitones": [
+     10,
+     14
+    ],
+    "level_db_vs_neutral": 0,
+    "stability": 0.45,
+    "similarity": 0.8
+   }
+  },
+  {
+   "id": "power_walk",
+   "family": "walk",
+   "name": "הליכה נמרצת",
+   "term": "W4 · power walking; RPE 6–7; 125–140 צעדים",
+   "aim": "מאמץ גבוה בלי ריצה",
+   "anchor": "ידיים, תדירות צעד, דחיפה",
+   "minutes": {
+    "min": 15,
+    "default": 25,
+    "max": 40,
+    "choices": [
+     15,
+     25,
+     30,
+     40
+    ]
+   },
+   "talk30": 9,
+   "tone": "חזק, קצר, קצבי",
+   "music": "walk_power",
+   "pace_mode": "brisk",
+   "evidence": "E",
+   "rating": "green",
+   "running": "no",
+   "speed_up": "עד כ-7 קמ\"ש; מעבר לזה מציעים ריצה קלה",
+   "slow_down": "מעל התקרה, או כאב",
+   "avoid": "",
+   "pre": "",
+   "stages": [
+    {
+     "name": "חימום",
+     "pct": 20,
+     "pace": "natural",
+     "talk": 26,
+     "say": "מעלים קצב בשלוש מדרגות"
+    },
+    {
+     "name": "נמרץ",
+     "pct": 62,
+     "pace": "power",
+     "talk": 56,
+     "say": "\"צעדים קצרים ומהירים\""
+    },
+    {
+     "name": "שחרור",
+     "pct": 18,
+     "pace": "slow",
+     "talk": 18,
+     "say": "מאטים, ידיים משוחררות"
+    }
+   ],
+   "voice": {
+    "profile": "walk",
+    "default_voice": "גבר",
+    "alt_voice": "אישה",
+    "apparent_age": "25–40",
+    "timbre": "חזק, קצבי",
+    "tone_arc": "מכין → קצב על הצעדים → משחרר",
+    "tts_tags": "[energetic]",
+    "wpm_voicing": [
+     140,
+     158
+    ],
+    "wpm_with_pauses": [
+     100,
+     120
+    ],
+    "pause_in_block_s": [
+     0.4,
+     0.7
+    ],
+    "silence_between_blocks_s": [
+     120,
+     600
+    ],
+    "pitch_shift_semitones": [
+     1,
+     2
+    ],
+    "pitch_range_semitones": [
+     9,
+     12
+    ],
+    "level_db_vs_neutral": 1,
+    "stability": 0.45,
+    "similarity": 0.8
+   }
+  },
+  {
+   "id": "long_walk",
+   "family": "walk",
+   "name": "הליכה ארוכה",
+   "term": "W2–W3 · סבולת",
+   "aim": "להאריך זמן ומרחק",
+   "anchor": "קצב שאפשר להחזיק שעה",
+   "minutes": {
+    "min": 45,
+    "default": 75,
+    "max": 180,
+    "choices": [
+     45,
+     75,
+     130,
+     180
+    ]
+   },
+   "talk30": 4,
+   "tone": "סיפורי, נינוח",
+   "music": "walk_mid",
+   "pace_mode": "easy",
+   "evidence": "E",
+   "rating": "green",
+   "running": "no",
+   "speed_up": "—",
+   "slow_down": "בשליש הראשון: \"שומרים לסוף\"",
+   "avoid": "",
+   "pre": "",
+   "stages": [
+    {
+     "name": "חימום",
+     "pct": 10,
+     "pace": "natural",
+     "talk": 24,
+     "say": "מסלול, מים, וקצב שנשמר עד הסוף"
+    },
+    {
+     "name": "הדרך",
+     "pct": 80,
+     "pace": "natural",
+     "talk": 58,
+     "say": "מים כל 15–20 דקות בחום; ציון דרך"
+    },
+    {
+     "name": "שחרור",
+     "pct": 10,
+     "pace": "slow",
+     "talk": 18,
+     "say": "מאטים; מתיחה קצרה; סיכום"
+    }
+   ],
+   "voice": {
+    "profile": "walk",
+    "default_voice": "אישה",
+    "alt_voice": "גבר",
+    "apparent_age": "30–50",
+    "timbre": "סיפורי, נינוח",
+    "tone_arc": "יוצאים לדרך → נוכח לפעמים → מסכם",
+    "tts_tags": "[relaxed] [friendly]",
+    "wpm_voicing": [
+     122,
+     138
+    ],
+    "wpm_with_pauses": [
+     100,
+     120
+    ],
+    "pause_in_block_s": [
+     0.4,
+     0.7
+    ],
+    "silence_between_blocks_s": [
+     480,
+     1200
+    ],
+    "pitch_shift_semitones": [
+     0,
+     0
+    ],
+    "pitch_range_semitones": [
+     9,
+     12
+    ],
+    "level_db_vs_neutral": 0,
+    "stability": 0.45,
+    "similarity": 0.8
+   }
+  },
+  {
+   "id": "mindful_run",
+   "family": "run",
+   "name": "ריצה בקשיבות",
+   "term": "mindful running; קשב חיצוני (external focus)",
+   "aim": "ריצה רגועה ומהנה",
+   "anchor": "צלילים, אופק, אור; הצעד נשמע ולא מתוקן",
+   "minutes": {
+    "min": 20,
+    "default": 28,
+    "max": 40,
+    "choices": [
+     20,
+     28,
+     35,
+     40
+    ]
+   },
+   "talk30": 13,
+   "tone": "צלול, חם, קצבי מעט; לא לוחש ולא מנומנם",
+   "music": "run_ambient",
+   "pace_mode": "mindful_run",
+   "evidence": "C",
+   "rating": "green",
+   "running": "yes",
+   "speed_up": "אף פעם",
+   "slow_down": "מעל התקרה 45–60 שניות: \"לאט, כזה שאפשר לספר סיפור\"",
+   "avoid": "לא נשימה ספורה, לא תיקון צעד, לא \"להתבונן בכאב\"",
+   "pre": "",
+   "stages": [
+    {
+     "name": "עמידה וכוונה",
+     "pct": 4,
+     "pace": "stand",
+     "talk": 14,
+     "say": "בטיחות וכוונה"
+    },
+    {
+     "name": "הליכה זריזה",
+     "pct": 14,
+     "pace": "brisk",
+     "talk": 26,
+     "say": "הגעה לגוף"
+    },
+    {
+     "name": "ריצה קלה מאוד",
+     "pct": 11,
+     "pace": "easy_run",
+     "talk": 12,
+     "say": "\"לאט יותר ממה שחשבתם\"; בדיקת דיבור"
+    },
+    {
+     "name": "עוגן: צלילים",
+     "pct": 18,
+     "pace": "easy_run",
+     "talk": 10,
+     "say": "קרוב, רחוק, הצעדים"
+    },
+    {
+     "name": "עוגן: אופק",
+     "pct": 18,
+     "pace": "easy_run",
+     "talk": 10,
+     "say": "ואז הגוף כולו, בקצרה"
+    },
+    {
+     "name": "שקט ארוך",
+     "pct": 17,
+     "pace": "easy_run",
+     "talk": 4,
+     "say": "4 דקות רצופות"
+    },
+    {
+     "name": "הליכה וסיום",
+     "pct": 18,
+     "pace": "natural",
+     "talk": 24,
+     "say": "כאן נשימה וסריקה"
+    }
+   ],
+   "voice": {
+    "profile": "mrun",
+    "default_voice": "אישה",
+    "alt_voice": "גבר",
+    "apparent_age": "30–45",
+    "timbre": "צלול, עיצורים נקיים, בלי תנועות ארוכות",
+    "tone_arc": "ברור → קל ושמח → רך ואיטי בהליכה",
+    "tts_tags": "[calm] [clear]",
+    "wpm_voicing": [
+     125,
+     140
+    ],
+    "wpm_with_pauses": [
+     90,
+     110
+    ],
+    "pause_in_block_s": [
+     0.6,
+     1.2
+    ],
+    "silence_between_blocks_s": [
+     90,
+     240
+    ],
+    "pitch_shift_semitones": [
+     0,
+     1
+    ],
+    "pitch_range_semitones": [
+     8,
+     11
+    ],
+    "level_db_vs_neutral": 1,
+    "stability": 0.5,
+    "similarity": 0.8
+   }
+  },
+  {
+   "id": "mindful_runwalk",
+   "family": "run",
+   "name": "ריצה־הליכה בקשיבות",
+   "term": "run–walk; כניסה למתחילים",
+   "aim": "להתחיל לרוץ בלי להילחץ",
+   "anchor": "בריצה: עוגן אחד. בהליכה: נשימה, גוף, שאלה",
+   "minutes": {
+    "min": 20,
+    "default": 30,
+    "max": 40,
+    "choices": [
+     20,
+     30,
+     35,
+     40
+    ]
+   },
+   "talk30": 16,
+   "tone": "רך בהליכה, בהיר בריצה",
+   "music": "run_ambient",
+   "pace_mode": "mindful_run",
+   "evidence": "C",
+   "rating": "green",
+   "running": "yes",
+   "speed_up": "אף פעם",
+   "slow_down": "אי אפשר לספר סיפור — עוברים להליכה",
+   "avoid": "",
+   "pre": "",
+   "stages": [
+    {
+     "name": "הליכה",
+     "pct": 17,
+     "pace": "natural",
+     "talk": 24,
+     "say": "הגעה, והסבר: \"בריצה עוגן אחד, בהליכה מדברים\""
+    },
+    {
+     "name": "מקטעים: 1:30 ריצה / 2:00 הליכה",
+     "pct": 66,
+     "pace": "run_walk",
+     "talk": 56,
+     "say": "בריצה 3–8 מילים; בהליכה משפט–שניים",
+     "repeat_s": 210
+    },
+    {
+     "name": "הליכה וסיום",
+     "pct": 17,
+     "pace": "slow",
+     "talk": 20,
+     "say": "נשימה, גוף, מה השתנה"
+    }
+   ],
+   "voice": {
+    "profile": "mrun",
+    "default_voice": "אישה",
+    "alt_voice": "גבר",
+    "apparent_age": "30–45",
+    "timbre": "מרגיע מתחילים",
+    "tone_arc": "סבלני → בהיר בריצה, רך בהליכה → גאה",
+    "tts_tags": "[warm] [clear]",
+    "wpm_voicing": [
+     125,
+     140
+    ],
+    "wpm_with_pauses": [
+     90,
+     110
+    ],
+    "pause_in_block_s": [
+     0.6,
+     1.2
+    ],
+    "silence_between_blocks_s": [
+     60,
+     120
+    ],
+    "pitch_shift_semitones": [
+     0,
+     1
+    ],
+    "pitch_range_semitones": [
+     8,
+     11
+    ],
+    "level_db_vs_neutral": 1,
+    "stability": 0.5,
+    "similarity": 0.8
+   }
+  },
+  {
+   "id": "question_run",
+   "family": "run",
+   "name": "ריצה עם שאלה אחת",
+   "term": "seed – run – harvest",
+   "aim": "שאלה לפני, שקט בריצה, תשובה אחריה",
+   "anchor": "שאלה אחת קצרה",
+   "minutes": {
+    "min": 20,
+    "default": 30,
+    "max": 45,
+    "choices": [
+     20,
+     30,
+     40,
+     45
+    ]
+   },
+   "talk30": 11,
+   "tone": "סקרן ופשוט",
+   "music": "run_ambient",
+   "pace_mode": "mindful_run",
+   "evidence": "D",
+   "rating": "green",
+   "running": "yes",
+   "speed_up": "אף פעם",
+   "slow_down": "מעל התקרה",
+   "avoid": "לא תכנון בשלבים, לא רגש כבד",
+   "pre": "",
+   "stages": [
+    {
+     "name": "הליכה ושאלה",
+     "pct": 17,
+     "pace": "natural",
+     "talk": 36,
+     "say": "נושא אחד ושאלה אחת, פעמיים: \"ממה כדאי שיהיה יותר השבוע?\""
+    },
+    {
+     "name": "ריצה בשקט",
+     "pct": 66,
+     "pace": "easy_run",
+     "talk": 20,
+     "say": "השאלה חוזרת פעם אחת, בערך באמצע"
+    },
+    {
+     "name": "הליכה ותשובה",
+     "pct": 17,
+     "pace": "natural",
+     "talk": 44,
+     "say": "משפט אחד, צעד קטן, הקלטה"
+    }
+   ],
+   "voice": {
+    "profile": "mrun",
+    "default_voice": "גבר",
+    "alt_voice": "אישה",
+    "apparent_age": "30–45",
+    "timbre": "סקרן ופשוט",
+    "tone_arc": "שואל → נעלם → שומע (בלי לענות)",
+    "tts_tags": "[curious] [warm]",
+    "wpm_voicing": [
+     125,
+     140
+    ],
+    "wpm_with_pauses": [
+     90,
+     110
+    ],
+    "pause_in_block_s": [
+     0.6,
+     1.2
+    ],
+    "silence_between_blocks_s": [
+     180,
+     480
+    ],
+    "pitch_shift_semitones": [
+     0,
+     1
+    ],
+    "pitch_range_semitones": [
+     8,
+     11
+    ],
+    "level_db_vs_neutral": 1,
+    "stability": 0.5,
+    "similarity": 0.8
+   }
+  },
+  {
+   "id": "themed_run",
+   "family": "run",
+   "name": "ריצת נושא",
+   "term": "ריצה עם כוונה: עוזבים – נושאים – חוזרים",
+   "aim": "ריצה עם משמעות, בלי מסע עמוק",
+   "anchor": "מילה אחת על הצעדים",
+   "minutes": {
+    "min": 25,
+    "default": 35,
+    "max": 45,
+    "choices": [
+     25,
+     35,
+     40,
+     45
+    ]
+   },
+   "talk30": 13,
+   "tone": "חם, חגיגי מעט",
+   "music": "run_ambient",
+   "pace_mode": "mindful_run",
+   "evidence": "D",
+   "rating": "green",
+   "running": "yes",
+   "speed_up": "אף פעם",
+   "slow_down": "מעל התקרה",
+   "avoid": "לא דמיון מודרך ארוך, לא טקס, לא טראנס",
+   "pre": "",
+   "stages": [
+    {
+     "name": "הליכה וכוונה",
+     "pct": 14,
+     "pace": "natural",
+     "talk": 28,
+     "say": "בוחרים מילה אחת לדרך"
+    },
+    {
+     "name": "עוזבים",
+     "pct": 24,
+     "pace": "easy_run",
+     "talk": 14,
+     "say": "\"מה נשאר מאחור, עם כל צעד\""
+    },
+    {
+     "name": "תחנה ראשונה, בהליכה",
+     "pct": 5,
+     "pace": "natural",
+     "talk": 10,
+     "say": "20–30 שניות: מה עזבנו; המילה חוזרת"
+    },
+    {
+     "name": "נושאים",
+     "pct": 24,
+     "pace": "easy_run",
+     "talk": 12,
+     "say": "\"מה בא איתי\"; המילה על הצעדים"
+    },
+    {
+     "name": "תחנה שנייה, בהליכה",
+     "pct": 5,
+     "pace": "natural",
+     "talk": 10,
+     "say": "20–30 שניות: למי או למה מוקדשת הריצה"
+    },
+    {
+     "name": "חוזרים",
+     "pct": 14,
+     "pace": "easy_run",
+     "talk": 8,
+     "say": "משפט אחד: \"חוזרים אחרת\""
+    },
+    {
+     "name": "סיום",
+     "pct": 14,
+     "pace": "slow",
+     "talk": 18,
+     "say": "מאטים; מילה אחת לקחת"
+    }
+   ],
+   "voice": {
+    "profile": "mrun",
+    "default_voice": "אישה",
+    "alt_voice": "גבר",
+    "apparent_age": "30–50",
+    "timbre": "חגיגי מעט",
+    "tone_arc": "פותח → מילה על הצעדים → אוסף",
+    "tts_tags": "[warm] [resonant]",
+    "wpm_voicing": [
+     125,
+     140
+    ],
+    "wpm_with_pauses": [
+     90,
+     110
+    ],
+    "pause_in_block_s": [
+     0.6,
+     1.2
+    ],
+    "silence_between_blocks_s": [
+     90,
+     240
+    ],
+    "pitch_shift_semitones": [
+     0,
+     1
+    ],
+    "pitch_range_semitones": [
+     8,
+     11
+    ],
+    "level_db_vs_neutral": 1,
+    "stability": 0.5,
+    "similarity": 0.8
+   }
+  },
+  {
+   "id": "easy_run",
+   "family": "run",
+   "name": "ריצה קלה",
+   "term": "R1 · מתחת לסף האוורורי הראשון; RPE 3–4",
+   "aim": "בסיס אירובי",
+   "anchor": "משפטים שלמים",
+   "minutes": {
+    "min": 15,
+    "default": 30,
+    "max": 75,
+    "choices": [
+     15,
+     30,
+     50,
+     75
+    ]
+   },
+   "talk30": 6,
+   "tone": "נינוח, מעודד",
+   "music": "run_easy",
+   "pace_mode": "easy_run",
+   "evidence": "E",
+   "rating": "green",
+   "running": "yes",
+   "speed_up": "רק מתחת לטווח ובדופק נמוך, פעם אחת",
+   "slow_down": "מהר מדי — הטעות השכיחה",
+   "avoid": "",
+   "pre": "",
+   "stages": [
+    {
+     "name": "חימום בהליכה",
+     "pct": 14,
+     "pace": "brisk",
+     "talk": 30,
+     "say": "\"לאט זה הנכון היום\"; בדיקת דיבור"
+    },
+    {
+     "name": "ריצה",
+     "pct": 72,
+     "pace": "easy_run",
+     "talk": 48,
+     "say": "עדכון לקילומטר"
+    },
+    {
+     "name": "הליכה",
+     "pct": 14,
+     "pace": "slow",
+     "talk": 22,
+     "say": "מאטים להליכה; סיכום קצר"
+    }
+   ],
+   "voice": {
+    "profile": "run",
+    "default_voice": "גבר",
+    "alt_voice": "אישה",
+    "apparent_age": "25–40",
+    "timbre": "נינוח ומעודד",
+    "tone_arc": "מברך → קצר → מוריד",
+    "tts_tags": "[friendly]",
+    "wpm_voicing": [
+     135,
+     155
+    ],
+    "wpm_with_pauses": [
+     110,
+     130
+    ],
+    "pause_in_block_s": [
+     0.3,
+     0.6
+    ],
+    "silence_between_blocks_s": [
+     120,
+     240
+    ],
+    "pitch_shift_semitones": [
+     0,
+     1
+    ],
+    "pitch_range_semitones": [
+     10,
+     13
+    ],
+    "level_db_vs_neutral": 1,
+    "stability": 0.45,
+    "similarity": 0.8
+   }
+  },
+  {
+   "id": "run_walk",
+   "family": "run",
+   "name": "מתחילים לרוץ",
+   "term": "run–walk; בסגנון Couch to 5K",
+   "aim": "לבנות סבולת בהדרגה",
+   "anchor": "1:00 ריצה / 1:30 הליכה, ומתקדמים",
+   "minutes": {
+    "min": 20,
+    "default": 30,
+    "max": 40,
+    "choices": [
+     20,
+     30,
+     35,
+     40
+    ]
+   },
+   "talk30": 10,
+   "tone": "סבלני, חוגג כל מקטע",
+   "music": "run_easy",
+   "pace_mode": "easy_run",
+   "evidence": "E",
+   "rating": "green",
+   "running": "yes",
+   "speed_up": "—",
+   "slow_down": "בכל מקטע שבו נגמר האוויר",
+   "avoid": "",
+   "pre": "",
+   "stages": [
+    {
+     "name": "הליכה",
+     "pct": 17,
+     "pace": "brisk",
+     "talk": 22,
+     "say": "המבנה, ו\"הליכה היא חלק מהתוכנית\""
+    },
+    {
+     "name": "מקטעים: 1:00 ריצה / 1:30 הליכה",
+     "pct": 66,
+     "pace": "run_walk",
+     "talk": 62,
+     "say": "מעבר, \"חצי\", ספירה",
+     "repeat_s": 150
+    },
+    {
+     "name": "הליכה וסיום",
+     "pct": 17,
+     "pace": "slow",
+     "talk": 16,
+     "say": "מה הושג היום, ומתי הפעם הבאה"
+    }
+   ],
+   "voice": {
+    "profile": "run",
+    "default_voice": "אישה",
+    "alt_voice": "גבר",
+    "apparent_age": "25–40",
+    "timbre": "סבלני, חוגג",
+    "tone_arc": "מרגיע → ספירה ומעבר → גאה",
+    "tts_tags": "[encouraging]",
+    "wpm_voicing": [
+     135,
+     155
+    ],
+    "wpm_with_pauses": [
+     110,
+     130
+    ],
+    "pause_in_block_s": [
+     0.3,
+     0.6
+    ],
+    "silence_between_blocks_s": [
+     40,
+     90
+    ],
+    "pitch_shift_semitones": [
+     0,
+     1
+    ],
+    "pitch_range_semitones": [
+     10,
+     13
+    ],
+    "level_db_vs_neutral": 1,
+    "stability": 0.45,
+    "similarity": 0.8
+   }
+  },
+  {
+   "id": "tempo_run",
+   "family": "run",
+   "name": "ריצת טמפו",
+   "term": "R2 · threshold; RPE 6–7",
+   "aim": "להזיז את הסף",
+   "anchor": "2 × 8–10 דקות",
+   "minutes": {
+    "min": 30,
+    "default": 40,
+    "max": 60,
+    "choices": [
+     30,
+     40,
+     50,
+     60
+    ]
+   },
+   "talk30": 7,
+   "tone": "חד, 3–8 מילים",
+   "music": "run_fast",
+   "pace_mode": "tempo",
+   "evidence": "E",
+   "rating": "green",
+   "running": "yes",
+   "speed_up": "מתחת ל-4% למשך 15 שניות",
+   "slow_down": "מעל 4%, בעיקר בבלוק הראשון",
+   "avoid": "בלי מדיטציה, בלי שאלות",
+   "pre": "",
+   "stages": [
+    {
+     "name": "חימום",
+     "pct": 25,
+     "pace": "easy_run",
+     "talk": 30,
+     "say": "ריצה קלה, שתי האצות קצרות, מה היעד"
+    },
+    {
+     "name": "טמפו",
+     "pct": 50,
+     "pace": "tempo",
+     "talk": 50,
+     "say": "קצב, תדירות, כתפיים"
+    },
+    {
+     "name": "שחרור",
+     "pct": 25,
+     "pace": "easy_run",
+     "talk": 20,
+     "say": "ריצה קלה; ממוצע הבלוקים"
+    }
+   ],
+   "voice": {
+    "profile": "run",
+    "default_voice": "גבר",
+    "alt_voice": "אישה",
+    "apparent_age": "25–40",
+    "timbre": "חד, 3–8 מילים",
+    "tone_arc": "ממקד → יציב, לא צועק → מרפה",
+    "tts_tags": "[focused] [energetic]",
+    "wpm_voicing": [
+     140,
+     160
+    ],
+    "wpm_with_pauses": [
+     110,
+     130
+    ],
+    "pause_in_block_s": [
+     0.3,
+     0.6
+    ],
+    "silence_between_blocks_s": [
+     120,
+     240
+    ],
+    "pitch_shift_semitones": [
+     1,
+     2
+    ],
+    "pitch_range_semitones": [
+     10,
+     13
+    ],
+    "level_db_vs_neutral": 1,
+    "stability": 0.45,
+    "similarity": 0.8
+   }
+  },
+  {
+   "id": "run_intervals",
+   "family": "run",
+   "name": "ריצת אינטרוולים",
+   "term": "R3 · VO2max; RPE 8–9",
+   "aim": "כוח ומהירות",
+   "anchor": "מקטעים של עד 3 דקות",
+   "minutes": {
+    "min": 25,
+    "default": 35,
+    "max": 50,
+    "choices": [
+     25,
+     35,
+     40,
+     50
+    ]
+   },
+   "talk30": 8,
+   "tone": "קצר, חזק; מילה אחת",
+   "music": "run_fast",
+   "pace_mode": "run_interval",
+   "evidence": "E",
+   "rating": "green",
+   "running": "yes",
+   "speed_up": "המשוב רק אחרי המקטע",
+   "slow_down": "כשהמקטע הראשון מהיר מדי",
+   "avoid": "בלי מדיטציה, בלי שאלות",
+   "pre": "",
+   "stages": [
+    {
+     "name": "חימום",
+     "pct": 29,
+     "pace": "easy_run",
+     "talk": 30,
+     "say": "ריצה קלה ושלוש האצות"
+    },
+    {
+     "name": "מקטעים",
+     "pct": 46,
+     "pace": "intervals",
+     "talk": 54,
+     "say": "התחלה, 10 שניות אחרונות, סיכום אחרי המקטע"
+    },
+    {
+     "name": "שחרור",
+     "pct": 25,
+     "pace": "easy_run",
+     "talk": 16,
+     "say": "ריצה קלה; איזה מקטע היה הכי אחיד"
+    }
+   ],
+   "voice": {
+    "profile": "push",
+    "default_voice": "גבר",
+    "alt_voice": "אישה",
+    "apparent_age": "25–40",
+    "timbre": "קצר וחזק, אף פעם לא קשוח",
+    "tone_arc": "מכין → פקודת התחלה ועשר שניות אחרונות → מסכם",
+    "tts_tags": "[energetic]",
+    "wpm_voicing": [
+     150,
+     170
+    ],
+    "wpm_with_pauses": [
+     130,
+     150
+    ],
+    "pause_in_block_s": [
+     0.2,
+     0.4
+    ],
+    "silence_between_blocks_s": [
+     30,
+     180
+    ],
+    "pitch_shift_semitones": [
+     2,
+     4
+    ],
+    "pitch_range_semitones": [
+     12,
+     14
+    ],
+    "level_db_vs_neutral": 3,
+    "stability": 0.4,
+    "similarity": 0.8
+   }
+  }
+ ],
+ "music_rule": "מוזיקה כברירת מחדל בכל הליכה מודרכת ובכל אימון; בהליכה חופשית המתאמן בוחר; במדיטציה גם \"בלי מוזיקה\" בלחיצה אחת. שלושה סטים לכל אופי: assets/music-sets.json"
+}

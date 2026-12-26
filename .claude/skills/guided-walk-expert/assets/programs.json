@@ -1,0 +1,56 @@
+{
+ "note": "מסלולים: סדרה של הליכות מאותו תחום לקראת יעד אחד. מספר ההליכות והמרווחים הם הצעת עיצוב; מה המחקר אומר: references/programs.md",
+ "rules": {
+  "open_topics_max": 2, "note_max_words": 20, "per_week_default": 2, "per_week_range": [1, 3], "min_gap_days": 1,
+  "missed_days_restart": 10, "same_step_missed": 2
+ },
+ "programs": [
+  {"id": "vision_year", "name": "החזון שלי, בעוד שנה", "family": "coaching", "goal_prompt": "במשפט אחד: מה יהיה אחרת בעוד שנה?", "single_ok": "הליכת חזון אחת נותנת תמונה ומצב רוח. המסלול הופך אותה לצעדים.",
+   "walks": [
+    {"type": "future_self", "title": "לראות", "focus": "יום אחד רגיל, בעוד שנה", "note": "משפט אחד מהעתיד", "check": null},
+    {"type": "values", "title": "למה זה חשוב", "focus": "מה בתמונה הזאת באמת שלי", "note": "מילה אחת שמובילה את השנה", "check": "מה נשאר מהתמונה?", "bridge": "בהליכה הקודמת ראינו שנה קדימה. היום שואלים מה בתמונה הזאת באמת חשוב."},
+    {"type": "wish", "title": "מה יעצור אותי", "focus": "המכשול שבתוכי, ותוכנית אם־אז", "note": "אם... אז...", "check": "איפה המילה הופיעה מאז?", "bridge": "יש תמונה, ויש מילה. היום שואלים מה בתוכי עלול לעצור."},
+    {"type": "habit", "title": "צעד ראשון", "focus": "דבר אחד קטן, השבוע, ומתי", "note": "הצעד והיום", "check": "האם־אז קרה? מה היה?", "bridge": "היום הופכים את התמונה לצעד אחד, לשבוע הזה."},
+    {"type": "review", "title": "איך הולך", "focus": "מה זז, מה לא, מה מקטינים", "note": "מה למדתי", "check": "הצעד קרה, חלקית, או עוד לא?", "bridge": "חוזרים לצעד. מה זז, ומה אפשר להקטין."},
+    {"type": "future_self", "title": "לראות שוב", "focus": "אותה שנה, אחרי מה שלמדתי; מתקנים את התמונה", "note": "המשפט המעודכן", "check": "המשפט מהפעם הראשונה עדיין נכון?", "bridge": "חוזרים לאותה שנה, עם מה שנלמד בדרך."}
+   ],
+   "follow_up": {"type": "review", "every_days": 28, "times": 12, "minutes": 15, "title": "בדיקה חודשית", "check": "איפה זה עומד היום, 0 עד 10? ומה הצעד של החודש?"},
+   "final": {"type": "future_self", "title": "שנה אחרי", "after_days": 364, "minutes": 30, "check": "מה מהתמונה קרה, ומה השתנה בה?"}},
+  {"id": "decision", "name": "להחליט", "family": "coaching", "goal_prompt": "מה ההחלטה, ועד מתי?", "single_ok": "החלטה קטנה: הליכה אחת מספיקה.",
+   "walks": [
+    {"type": "decision", "title": "לפתוח", "focus": "כל האפשרויות, גם המוזרות", "note": "שתי אפשרויות שנשארו", "check": null},
+    {"type": "values", "title": "לפי מה", "focus": "מה חשוב כאן יותר מהכול", "note": "הקריטריון", "check": "איזו משתי האפשרויות עלתה שוב מאז?", "bridge": "יש שתי אפשרויות. היום לא בוחרים, רק שואלים לפי מה."},
+    {"type": "ambivalence", "title": "רוצה ולא רוצה", "focus": "מה מושך לכל צד", "note": "0 עד 10 לכל אפשרות", "check": "משהו השתנה מאז?", "bridge": "היום נותנים לכל צד לדבר, אחד אחרי השני."},
+    {"type": "decision", "title": "לבחור", "focus": "לבחור, וללכת עם זה עשר דקות", "note": "ההחלטה והצעד הראשון", "check": "איזה מספר זז מאז?", "bridge": "היום בוחרים, והולכים עם הבחירה עשר דקות."}
+   ],
+   "follow_up": {"type": "review", "every_days": 14, "times": 2, "minutes": 15, "title": "אחרי ההחלטה", "check": "הצעד קרה? איך זה מרגיש?"}},
+  {"id": "habit_build", "name": "הרגל אחד קטן", "family": "coaching", "goal_prompt": "איזה הרגל, אחרי מה ביום, וכמה קטן?", "single_ok": "הליכה אחת מספיקה כדי לנסח; ההרגל עצמו נבנה בחזרות.",
+   "walks": [
+    {"type": "habit", "title": "קטן מספיק", "focus": "הגרסה שאפשר גם ביום גרוע", "note": "אחרי..., אני...", "check": null},
+    {"type": "wish", "title": "מה יפריע", "focus": "המכשול הצפוי, ואם־אז", "note": "אם... אז...", "check": "כמה פעמים קרה השבוע?"},
+    {"type": "habit", "title": "לתקן", "focus": "להקטין או להזיז, לא להתאמץ יותר", "note": "הגרסה החדשה", "check": "מה הכי עזר?"},
+    {"type": "strengths", "title": "מה עובד אצלי", "focus": "החוזקה שמחזיקה את זה", "note": "מה עובד", "check": "כמה פעמים קרה השבוע?"}
+   ],
+   "per_week": 1,
+   "follow_up": {"type": "habit", "every_days": 14, "times": 3, "minutes": 10, "title": "עדיין שם?", "check": "זה כבר קורה בלי לחשוב?"}},
+  {"id": "calm_base", "name": "בסיס של שקט", "family": "meditation", "goal_prompt": null, "single_ok": "כל הליכה עומדת לבדה.", "journal": "optional",
+   "walks": [
+    {"type": "steps", "title": "צעד אחר צעד", "focus": "עוגן אחד"}, {"type": "breath_steps", "title": "נשימה", "focus": "עוגן שני"}, {"type": "senses", "title": "חושים", "focus": "החוצה"}, {"type": "body_check", "title": "הגוף הולך", "focus": "פנימה"},
+    {"type": "noting", "title": "לציין", "focus": "מחשבה, צליל, צעד"}, {"type": "metta", "title": "לב רחב", "focus": "אליי ואל אחרים"}, {"type": "open", "title": "פתוח", "focus": "בלי עוגן אחד"}, {"type": "silent", "title": "בשקט", "focus": "פחות קול"}
+   ]},
+  {"id": "awe_weeks", "name": "שמונה שבועות של פליאה", "family": "journey", "goal_prompt": null, "single_ok": "כל הליכה עומדת לבדה.", "journal": "optional", "per_week": 1, "minutes": 15,
+   "basis": "אותו מינון כמו במחקר: 15 דקות בשבוע, 8 שבועות, מבוגרים (Sturm)",
+   "walks": [{"type": "awe", "title": "משהו גדול", "focus": "מקום חדש", "repeat": 8}]},
+  {"id": "inner_path", "name": "הדרך פנימה", "family": "journey", "goal_prompt": null, "single_ok": "כל מסע עומד לבדו.", "journal": "optional", "per_week": 1,
+   "walks": [
+    {"type": "elements", "title": "יסודות", "focus": "להגיע לגוף ולמקום"}, {"type": "labyrinth", "title": "מבוך", "focus": "לשחרר, לקבל, לחזור"}, {"type": "calling", "title": "ייעוד", "focus": "שאלה אחת, בלי תשובה מיידית"}, {"type": "hero", "title": "הסיפור שלי", "focus": "לחבר הכול לסיפור אחד"}
+   ]},
+  {"id": "walk_fitter", "name": "לשפר כושר בהליכה", "family": "walk", "goal_prompt": null, "single_ok": "כל אימון עומד לבדו.", "per_week": 3, "journal": "none",
+   "walks": [
+    {"type": "easy_walk", "title": "להכיר את הקצב", "focus": "כיול אישי"}, {"type": "brisk_walk", "title": "מהיר", "focus": "אפשר לדבר, לא לשיר"}, {"type": "easy_walk", "title": "קל", "focus": "התאוששות"},
+    {"type": "intervals_33", "title": "3–3", "focus": "שלוש חזרות"}, {"type": "easy_walk", "title": "קל", "focus": "התאוששות"}, {"type": "brisk_walk", "title": "מהיר", "focus": "חמש דקות יותר"},
+    {"type": "intervals_33", "title": "3–3", "focus": "ארבע חזרות"}, {"type": "easy_walk", "title": "קל", "focus": "התאוששות"}, {"type": "long_walk", "title": "ארוך", "focus": "זמן, לא מהירות"},
+    {"type": "intervals_33", "title": "3–3", "focus": "חמש חזרות"}, {"type": "brisk_walk", "title": "מהיר", "focus": "אותו מסלול כמו בפעם הראשונה"}, {"type": "easy_walk", "title": "קל", "focus": "מדידה חוזרת של הקצב"}
+   ]}
+ ]
+}

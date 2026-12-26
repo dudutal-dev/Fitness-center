@@ -1,0 +1,35 @@
+{
+ "model_id": "gemini-3.1-flash-image",
+ "style": "A REAL photograph of a real place on Earth taken by a master landscape photographer on a medium-format camera: natural optics, natural light, true geology, plants, water and weather, believable scale, organic irregularity, fine grain, real fabric and skin on the person, real footprints and wear. It must look like an unretouched award-winning photograph, not CGI, not a 3D render, not digital art, no fantasy, no synthetic patterns, no glowing objects. Vivid colour that comes only from nature and light, strong contrast, deep blacks. Upper 40 percent calm open sky or calm tone. Bottom 20 percent dark and quiet. The person is an ordinary adult, face not visible. No text, no letters, no logo, no watermark, no border.",
+ "wide": " Wide cinematic panorama, the person is small, at the left third of the frame, about one fifth of the frame height; the right half is calm and darker.",
+ "images": {
+  "meditation": {
+   "he": "מדיטציה: כף רגל ואדוות",
+   "prompt": "Mindful walking. A barefoot person in simple loose dark linen clothes walks extremely slowly across a vast mirror-still tidal flat covered by a few millimetres of water before sunrise, seen from behind and slightly to the side, one heel just lifting; perfect fine ripple rings spread from the foot. The water mirrors a petrol-blue sky with a burning coral band at the horizon."
+  },
+  "coaching": {
+   "he": "קואוצ'ינג: צומת שבילים",
+   "prompt": "A decision. A person with a small daypack stands seen from behind at a real fork of two narrow footpaths on a high grassy mountain ridge; the left path descends into a deep blue shadowed valley with mist, the right path climbs toward a slope blazing in orange sunset light. Weathered rock beside the fork, wind in the grass, dark indigo storm clouds above."
+  },
+  "journey": {
+   "he": "מסע רוחני: בין שני שמיים",
+   "prompt": "A spiritual journey. Night on a perfectly still black mountain lake with natural stepping stones leading across the water; a person seen from behind has paused on a stone in the lower middle, looking up. A real, crisp Milky Way arches in the sky and is reflected unbroken in the water, so the person seems to stand between two heavens; a last thin amber line of dusk behind black cliffs. Overwhelming silence, awe and humility."
+  },
+  "threshold": {
+   "he": "מסע רוחני: מעבר וסף",
+   "prompt": "A spiritual journey, crossing a threshold. Inside a colossal dark natural sandstone cleft hundreds of metres high, a person seen from behind, small, with one hand lightly touching the rock, walks toward the narrow opening where the first warm sunlight pours in through real dust and mist, turning the walls from black through violet to burning copper. Sand floor with footprints."
+  },
+  "walk": {
+   "he": "אימון הליכה: כביש ושדה צהוב",
+   "prompt": "Brisk training walk. A fit person in fitted black sportswear, strong power-walking stride, bent arms, seen from behind, on a straight wet dark asphalt road that rises and falls over five steep hills like waves toward the horizon through blazing bright yellow canola fields, a violent dark slate-blue storm sky behind, one shaft of low hard sun lighting the yellow fields and the road edges, long crisp shadow."
+  },
+  "run": {
+   "he": "ריצה: שביל מעל הים",
+   "prompt": "Easy running. A runner in light sportswear in relaxed mid-stride, seen from behind, on a narrow red-earth coastal trail winding along cliffs above an intensely turquoise sea, low golden side light, dust lifting from the shoe, wild grass, deep teal sky."
+  },
+  "finish": {
+   "he": "סיום: מסלול מלמעלה",
+   "prompt": "Straight-down aerial drone photograph of a real volcanic crater lake, intense turquoise and emerald water, dark rust and black crater rim, and one thin pale walking trail forming a complete closed loop around the lake on the rim, tiny details of scree and shrubs. The lake and trail are in the upper half; the lower 40 percent is dark lava field in shadow."
+  }
+ }
+}

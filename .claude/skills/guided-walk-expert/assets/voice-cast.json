@@ -1,0 +1,143 @@
+{
+ "note": "ליהוק מוצע, 26.12.2026. מועמדים שנבחרו לפי תיאור הספק ומדידה, עוד לא באוזן. הקולות בעברית מסווגים אצל ElevenLabs professional / high_quality (שיבוט של דובר אמיתי, לא קול שהומצא מטקסט). name = שם בספרייה, לא שם המנחה באפליקציה.",
+ "model": "eleven_v3",
+ "settings": {
+  "stability": 0.5,
+  "similarity_boost": 0.8
+ },
+ "he": {
+  "guide": {
+   "families": [
+    "meditation",
+    "journey"
+   ],
+   "f": [
+    {
+     "name": "Tamar - Calm Israeli Storyteller",
+     "voice_id": "PhPWomYAknMwwIN7FAh0",
+     "measured_hz": "162–174",
+     "why": "נמוך וצר, רגוע"
+    },
+    {
+     "name": "Liron - Warm Hebrew Female",
+     "voice_id": "XyY767T8b2eIDzJgCWgg",
+     "measured_hz": "156–159",
+     "why": "הנמוך ביותר, הפסקות מגוונות"
+    }
+   ],
+   "m": [
+    {
+     "name": "Alon - Classic Documentary Narrator",
+     "voice_id": "T07QiFEc1LlpeQAwToV1",
+     "measured_hz": "96–100",
+     "why": "בוגר, רגוע, נשימות נשמעות"
+    },
+    {
+     "name": "Eitan - Engaging Audiobook Narrator",
+     "voice_id": "z5wIv4R2Cvw5uEVAmBV1",
+     "measured_hz": "80–81",
+     "why": "עמוק, למסעות"
+    }
+   ]
+  },
+  "partner": {
+   "families": [
+    "coaching"
+   ],
+   "f": [
+    {
+     "name": "Maya - Warm, Natural & Engaging",
+     "voice_id": "DwEX1bYIaaaG9Hn19vOi",
+     "measured_hz": "190–202",
+     "why": "שיחתית, נשימות נשמעות; \"שנה\" תקין ב-4 מ-4"
+    },
+    {
+     "name": "Liron - Warm Hebrew Female",
+     "voice_id": "XyY767T8b2eIDzJgCWgg",
+     "measured_hz": "156–159",
+     "why": "נמוכה ורגועה יותר"
+    }
+   ],
+   "m": [
+    {
+     "name": "Eilai - Friendly",
+     "voice_id": "5ZuCTWWvxNUUVgzchR0n",
+     "measured_hz": "98–99",
+     "why": "הכי הרבה נשימות בין המשפטים"
+    },
+    {
+     "name": "Noam - Easygoing & Conversational",
+     "voice_id": "ro1Qyihtd4QDySSdklpV",
+     "measured_hz": "121–123",
+     "why": "מנגינה רחבה, שיחתי"
+    }
+   ]
+  },
+  "coach": {
+   "families": [
+    "walk",
+    "run"
+   ],
+   "f": [
+    {
+     "name": "Orly - Friendly, Easygoing Communicator",
+     "voice_id": "96ghu3vHmoT2J9c2zbaw",
+     "measured_hz": "197–210",
+     "why": "בהירה, בוגרת, קצבית"
+    },
+    {
+     "name": "Dalit - Natural Israeli Hebrew",
+     "voice_id": "MEuFCMd6dNJqQaLoEa8r",
+     "measured_hz": "176–180",
+     "why": "נמוכה מעט, נשימות"
+    }
+   ],
+   "m": [
+    {
+     "name": "Omri - Upbeat Brand & Podcast",
+     "voice_id": "bGV509WmTqTzl8CEkYQd",
+     "measured_hz": "102–108",
+     "why": "קצבי, יציב בין ניסיונות"
+    },
+    {
+     "name": "Dorian - Expressive Young man",
+     "voice_id": "PBHwEnXdzx0yfhIO2UCH",
+     "measured_hz": "104–133",
+     "why": "מביע; זה גם הקול של אורי ב-MOVA"
+    }
+   ]
+  }
+ },
+ "en": {
+  "guide": {
+   "f": "ROMJ9yK1NAMuu1ggrjDW",
+   "m": "nPczCjzI2devNBz1zQrb"
+  },
+  "partner": {
+   "f": "eL7xfWghif0oJwtmX2qs",
+   "m": "iP95p4xoKVk53GoZ742B"
+  },
+  "coach": {
+   "f": "YNSIMo7UPo2Hi8ifMF0B",
+   "m": "6Hu6SxxVMKGbhFGr2u0a"
+  }
+ },
+ "rejected": [
+  {
+   "name": "Zina",
+   "why": "רעש רקע רציף בשני הניסיונות; אין הפסקות נקיות"
+  },
+  {
+   "name": "Viktor M",
+   "why": "איטי מדי ושטוח למאמן"
+  },
+  {
+   "name": "Gad Tamir (SSaO8heNHx6ee5ZRpZ1X)",
+   "why": "הושבת על ידי בעליו"
+  },
+  {
+   "name": "Shani (nuuc5IxOF8nXjwigOQWK)",
+   "why": "\"שנה\" יצאה משובשת בכמחצית מהניסיונות, גם מנוקדת"
+  }
+ ]
+}

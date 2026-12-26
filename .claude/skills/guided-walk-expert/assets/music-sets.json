@@ -1,0 +1,374 @@
+{
+ "model_id": "music_v2_5",
+ "note": "שלושה סטים לכל אופי מוזיקה: אותה קשת ואותו קצב, צליל אחר. מקור יחיד לייצור: scripts/generate_music.py",
+ "rule": {
+  "guided": "on",
+  "free": "user_choice",
+  "no_music_button": [
+   "meditation"
+  ],
+  "he": "מוזיקה כברירת מחדל בכל הליכה מודרכת ובכל אימון; בהליכה חופשית המתאמן בוחר; במדיטציה גם \"בלי מוזיקה\" בלחיצה אחת"
+ },
+ "bpm": {
+  "_he": "BPM לפי משפחה וקצב הליכה. null = בלי פעימה. הליכה זריזה ונמרצת וריצה: מחליפים בצעדים לדקה שנמדדו (‎--cadence).",
+  "soft_pulse": {
+   "*": 72
+  },
+  "warm": {
+   "*": 72
+  },
+  "bright": {
+   "slow": 84,
+   "natural": 96,
+   "brisk": 112,
+   "power": 112,
+   "*": 96
+  },
+  "reflect": {
+   "slow": 80,
+   "natural": 84,
+   "brisk": 110,
+   "power": 110,
+   "*": 84
+  },
+  "action": {
+   "slow": 96,
+   "natural": 104,
+   "brisk": 112,
+   "power": 114,
+   "*": 104
+  },
+  "journey": {
+   "stand": null,
+   "very_slow": null,
+   "slow": 68,
+   "natural": 88,
+   "brisk": 108,
+   "power": 114,
+   "*": 88
+  },
+  "walk_mid": {
+   "slow": 98,
+   "natural": 104,
+   "brisk": 112,
+   "*": 104
+  },
+  "walk_brisk": {
+   "slow": 100,
+   "natural": 106,
+   "brisk": 120,
+   "*": 106
+  },
+  "walk_power": {
+   "slow": 102,
+   "natural": 108,
+   "brisk": 122,
+   "power": 132,
+   "*": 108
+  },
+  "intervals_walk": {
+   "slow": 102,
+   "natural": 106,
+   "fast": 130,
+   "*": 106
+  },
+  "run_ambient": {
+   "stand": null,
+   "slow": 80,
+   "natural": 80,
+   "brisk": 80,
+   "*": 80
+  },
+  "run_easy": {
+   "slow": 104,
+   "natural": 106,
+   "brisk": 118,
+   "easy_run": 160,
+   "fast": 160,
+   "*": 106
+  },
+  "run_fast": {
+   "slow": 106,
+   "natural": 108,
+   "brisk": 120,
+   "easy_run": 160,
+   "tempo": 174,
+   "fast": 180,
+   "*": 108
+  }
+ },
+ "sets": {
+  "silence": [
+   {
+    "name": "קערות רחוקות",
+    "key": "D",
+    "palette": "bronze singing bowls struck every twenty seconds, long natural decay, faint warm air pad, almost silence"
+   },
+   {
+    "name": "מיתר אחד",
+    "key": "A",
+    "palette": "single bowed cello harmonic held very softly, long gaps, faint room air"
+   },
+   {
+    "name": "נשיפת עץ",
+    "key": "G",
+    "palette": "breathy low bansuri long tones, wide gaps, very soft tanpura drone"
+   }
+  ],
+  "nature": [
+   {
+    "name": "מים ומיתר",
+    "key": "G",
+    "palette": "soft stream water texture, single nylon guitar harmonic now and then, airy pad"
+   },
+   {
+    "name": "רוח ועץ",
+    "key": "D",
+    "palette": "soft wind texture, low wooden flute long tones, warm pad"
+   },
+   {
+    "name": "אור בין עלים",
+    "key": "A",
+    "palette": "felt piano single notes, glass harmonics, very soft string air"
+   }
+  ],
+  "drone": [
+   {
+    "name": "אוויר",
+    "key": "A",
+    "palette": "warm analog drone, soft evolving pads, crystal bowl every ten seconds"
+   },
+   {
+    "name": "אדמה",
+    "key": "D",
+    "palette": "harmonium and tanpura drone, low warm strings, distant bronze bowl"
+   },
+   {
+    "name": "ים",
+    "key": "F",
+    "palette": "slow tidal pad swells, soft bass clarinet drone, glass overtones"
+   }
+  ],
+  "soft_pulse": [
+   {
+    "name": "פסנתר רך",
+    "key": "D major",
+    "palette": "felt piano repeating four-note pattern, soft pad, round bass"
+   },
+   {
+    "name": "הנדפן",
+    "key": "E minor",
+    "palette": "handpan gentle ostinato, warm pad, soft shaker breath"
+   },
+   {
+    "name": "נבל",
+    "key": "G major",
+    "palette": "harp slow arpeggio, cello long tones, airy pad"
+   }
+  ],
+  "warm": [
+   {
+    "name": "מיתרים",
+    "key": "F major",
+    "palette": "warm string quartet long tones, felt piano, simple rising three-note theme"
+   },
+   {
+    "name": "קלימבה",
+    "key": "C major",
+    "palette": "kalimba soft theme, warm pad, muted cello"
+   },
+   {
+    "name": "קולות",
+    "key": "D major",
+    "palette": "wordless soft choir, harp, warm low strings"
+   }
+  ],
+  "bright": [
+   {
+    "name": "זריחה",
+    "key": "D major",
+    "palette": "marimba and nylon guitar, light hand percussion entering later, warm synth"
+   },
+   {
+    "name": "חלון פתוח",
+    "key": "G major",
+    "palette": "bright felt piano, soft claps later, plucked strings"
+   },
+   {
+    "name": "רחוב מתעורר",
+    "key": "A major",
+    "palette": "warm electric piano, brushed drums later, upright bass"
+   }
+  ],
+  "reflect": [
+   {
+    "name": "קלימבה ובס",
+    "key": "E minor",
+    "palette": "one repeating three-note kalimba motif, upright bass, soft pad, low density"
+   },
+   {
+    "name": "פסנתר ומרחב",
+    "key": "A minor",
+    "palette": "one repeating three-note felt piano motif, tape texture, soft sub pad"
+   },
+   {
+    "name": "גיטרה ואור",
+    "key": "G major",
+    "palette": "one repeating three-note muted electric guitar motif, warm synth pad, light bass"
+   }
+  ],
+  "action": [
+   {
+    "name": "ידיים ורגליים",
+    "key": "E major",
+    "palette": "light kick, hand drums, kalimba motif, upright bass"
+   },
+   {
+    "name": "עץ ומתכת",
+    "key": "D major",
+    "palette": "marimba motif, light kick, shaker, round synth bass"
+   },
+   {
+    "name": "קדימה",
+    "key": "A major",
+    "palette": "muted guitar motif, soft kick, claps, warm analog bass"
+   }
+  ],
+  "journey": [
+   {
+    "name": "מדבר",
+    "key": "D minor",
+    "palette": "frame drum, duduk-like reed playing a simple five-note theme, low bowed drone, distant wordless choir"
+   },
+   {
+    "name": "יער",
+    "key": "E minor",
+    "palette": "low wooden flute playing a simple five-note theme, nyckelharpa drone, soft hand drum, wordless female voice"
+   },
+   {
+    "name": "ים פתוח",
+    "key": "G minor",
+    "palette": "cello playing a simple five-note theme, glass pads, deep soft tom, wordless choir"
+   }
+  ],
+  "walk_mid": [
+   {
+    "name": "אורגני",
+    "key": "A minor",
+    "palette": "organic house, warm bass, light kick, plucked kora"
+   },
+   {
+    "name": "שמש",
+    "key": "C major",
+    "palette": "indie electronic, nylon guitar, brushed drums, round bass"
+   },
+   {
+    "name": "עיר",
+    "key": "E minor",
+    "palette": "nu-disco light groove, electric piano, clean guitar"
+   }
+  ],
+  "walk_brisk": [
+   {
+    "name": "אורגני",
+    "key": "A minor",
+    "palette": "organic house, driving warm bass, four on the floor kick, plucked kora hook"
+   },
+   {
+    "name": "ניאון",
+    "key": "F minor",
+    "palette": "melodic electronic, analog arpeggio, punchy kick, clap"
+   },
+   {
+    "name": "פאנק",
+    "key": "G major",
+    "palette": "modern funk, clean rhythm guitar, tight drums, slap bass"
+   }
+  ],
+  "walk_power": [
+   {
+    "name": "דופק",
+    "key": "A minor",
+    "palette": "melodic techno, driving bass, four on the floor, bright synth hook"
+   },
+   {
+    "name": "תופים",
+    "key": "E minor",
+    "palette": "tribal house, big hand percussion, four on the floor, deep bass"
+   },
+   {
+    "name": "רוק",
+    "key": "D major",
+    "palette": "electronic rock, driving drums, distorted bass, guitar riff"
+   }
+  ],
+  "intervals_walk": [
+   {
+    "name": "דופק",
+    "key": "A minor",
+    "palette": "organic house, warm bass, kick, bright synth hook"
+   },
+   {
+    "name": "תופים",
+    "key": "E minor",
+    "palette": "percussion-led house, hand drums, deep bass"
+   },
+   {
+    "name": "ניאון",
+    "key": "F minor",
+    "palette": "analog arpeggio, punchy kick, clap"
+   }
+  ],
+  "run_ambient": [
+   {
+    "name": "אופק",
+    "key": "D major",
+    "palette": "airy pads, soft muted pulse, felt piano, no drums in front"
+   },
+   {
+    "name": "זרם",
+    "key": "A minor",
+    "palette": "flowing soft arpeggio, warm pad, light shaker"
+   },
+   {
+    "name": "שחר",
+    "key": "G major",
+    "palette": "handpan, light airy synth, soft pulse"
+   }
+  ],
+  "run_easy": [
+   {
+    "name": "זורם",
+    "key": "A major",
+    "palette": "light drum groove, clean guitar, warm bass, airy synth"
+   },
+   {
+    "name": "שמש",
+    "key": "D major",
+    "palette": "indie dance, hand claps, round bass, electric piano"
+   },
+   {
+    "name": "לילה",
+    "key": "E minor",
+    "palette": "light synthwave, soft gated drums, analog arpeggio"
+   }
+  ],
+  "run_fast": [
+   {
+    "name": "דרייב",
+    "key": "E minor",
+    "palette": "drum and bass light, driving bass, sharp hook"
+   },
+   {
+    "name": "תופים",
+    "key": "A minor",
+    "palette": "fast breakbeat, live drums, distorted bass"
+   },
+   {
+    "name": "אורות",
+    "key": "F minor",
+    "palette": "fast electronic rock, big synth riff, punchy drums"
+   }
+  ]
+ }
+}

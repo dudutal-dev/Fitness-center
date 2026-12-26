@@ -19,7 +19,7 @@ metadata:
 4. **לקרוא את קובצי הידע הרלוונטיים בלבד** (טבלה למטה).
 5. **לכתוב**, לפי `references/script-examples.md`.
 6. **לבדוק:** `python scripts/lint_script.py script.txt --type <id> --minutes 20`. הבודק גם מחשב אורך לפי מהירות הדיבור ו-`[שקט N]`. לתקן שגיאות; אזהרה אפשר להשאיר עם נימוק. הבודק מזהה ניסוחים מוכרים בלבד, לכן לקרוא גם בקול.
-7. **להכין להקלטה:** `python scripts/prepare_speech.py script.txt` מתקן מספרים וקיצורים ומסמן מילים עם שתי קריאות. הגייה שגויה היא הפגם הראשון ששומעים.
+7. **להכין להקלטה:** `python scripts/prepare_speech.py script.txt` מתקן מספרים וקיצורים, מסמן מילים עם שתי קריאות ומילים שנכשלו בהקלטה ("מאטים", "שנה" לבד). `--voice f` או `m` נותן לשורות ליבה את הנוסח שנבדק בקול הזה. אחרי ההקלטה: `scripts/check_transcript.py`, ואז אוזן. הגייה שגויה היא הפגם הראשון ששומעים.
 8. **להגיש** לפי המבנה שלמטה, ולהפריד בין מה שנחקר למה שהוא החלטת עיצוב.
 
 אין הרצת קוד? הכול נמצא גם ב-`references/session-catalog.md`; חשב ידנית: שניות דיבור × מילים לדקה עם הפסקות ÷ 60.
@@ -33,7 +33,7 @@ metadata:
 | מסעות רוחניים, קשת, מקורות וגבולות | `references/journeys.md` |
 | מה נאמר מילה במילה, כמה, ומתי שותקים | `references/guidance.md`, `references/guidance-scripts.md` (חיפוש לפי `id`) |
 | בחירת קול, אישה וגבר, קול שנשמע אנושי, הפקה ב-TTS, מיקס | `references/voice.md`, `assets/voice-cast.json` |
-| הגייה בעברית ובאנגלית, ניקוד, מספרים, מונחים | `references/pronunciation.md`, `assets/pronunciation-lexicon.json` |
+| הגייה בעברית ובאנגלית, ניקוד, מספרים, מונחים | `references/pronunciation.md`, `assets/pronunciation-lexicon.json`, `assets/homographs.json` |
 | משך, הליכה אחת או מסלול לקראת יעד, רישום קצר | `references/programs.md`, `assets/programs.json` |
 | מתי להגביר, להאט ולשתוק; כיול אישי | `references/pace-engine.md` |
 | ריצה: האם ואיך | `references/running.md` |

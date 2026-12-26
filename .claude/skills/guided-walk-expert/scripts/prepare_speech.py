@@ -3,11 +3,13 @@
 
   prepare_speech.py script.txt               # טקסט להקלטה + רשימת החלטות
   prepare_speech.py script.txt --lang en     # הטרונימים באנגלית
+  prepare_speech.py script.txt --voice f     # שורות ליבה בניקוד שנבדק בקול שנבחר (f / m)
   prepare_speech.py script.txt --strict      # גם מילים שלרוב נקראות נכון
 
 הסוגריים המרובעים והכותרות נשארים כמו שהם. קוד יציאה 1 כשנשארו החלטות פתוחות. לא מחליף האזנה."""
 import argparse, json, pathlib, re, sys
-LEX = json.loads((pathlib.Path(__file__).resolve().parent.parent / 'assets/pronunciation-lexicon.json').read_text(encoding='utf-8'))
+ASSETS = pathlib.Path(__file__).resolve().parent.parent / 'assets'
+LEX = json.loads((ASSETS / 'pronunciation-lexicon.json').read_text(encoding='utf-8'))
 F = ['אֶפֶס', 'אַחַת', 'שְׁתַּיִם', 'שָׁלוֹשׁ', 'אַרְבַּע', 'חָמֵשׁ', 'שֵׁשׁ', 'שֶׁבַע', 'שְׁמוֹנֶה', 'תֵּשַׁע', 'עֶשֶׂר']
 M = ['אֶפֶס', 'אֶחָד', 'שְׁנַיִם', 'שְׁלוֹשָׁה', 'אַרְבָּעָה', 'חֲמִישָּׁה', 'שִׁישָּׁה', 'שִׁבְעָה', 'שְׁמוֹנָה', 'תִּשְׁעָה', 'עֲשָׂרָה']
 TENS = {20: 'עֶשְׂרִים', 30: 'שְׁלוֹשִׁים', 40: 'אַרְבָּעִים', 50: 'חֲמִישִּׁים', 60: 'שִׁישִּׁים', 70: 'שִׁבְעִים', 80: 'שְׁמוֹנִים', 90: 'תִּשְׁעִים'}
@@ -25,7 +27,7 @@ def number(n, g, noun=False):
 
 
 def he(line, strict):
-    asks = []
+    asks = [(m[0], f"להחליף ב: {r['use']} ({r['why']})") for r in LEX['avoid'] for m in re.finditer(rf"(?<![א-ת\u0591-\u05c7])ו?{r['find']}(?![א-ת\u0591-\u05c7])", line)]
     for r in LEX['always']: line = re.sub(rf"(?<![א-ת]){r['find']}(?![א-ת])", r['say'], line)
     def dec(m): return f"{number(int(m[1]), 'f')} נקודה {' '.join(number(int(d), 'f') for d in m[2])}"
     line = re.sub(r'(?<![\d.])(\d{1,2})\.(\d{1,2})(?![\d.])', dec, line)
@@ -44,10 +46,11 @@ def en(line):
 
 
 if __name__ == '__main__':
-    a = argparse.ArgumentParser(); a.add_argument('file'); a.add_argument('--lang', choices=['he', 'en'], default='he'); a.add_argument('--strict', action='store_true'); a = a.parse_args()
-    todo = []
+    a = argparse.ArgumentParser(); a.add_argument('file'); a.add_argument('--lang', choices=['he', 'en'], default='he'); a.add_argument('--strict', action='store_true'); a.add_argument('--voice', choices=['f', 'm']); a = a.parse_args()
+    todo, said = [], json.loads((ASSETS / 'spoken-lines.json').read_text(encoding='utf-8'))['lines'] if a.voice and a.lang == 'he' else {}
     for n, ln in enumerate(pathlib.Path(a.file).read_text(encoding='utf-8').splitlines(), 1):
         if ln.startswith(('#', '[שקט', '[פעמון')) or not ln.strip(): print(ln); continue
+        if a.voice in said.get(ln.strip(), {}): print(said[ln.strip()][a.voice]); continue
         parts = [(x, []) if x.startswith('[') else he(x, a.strict) if a.lang == 'he' else en(x) for x in re.split(r'(\[[^\]]*\])', ln)]
         print(''.join(x for x, _ in parts)); todo += [(n, *x) for _, q in parts for x in q]
     if todo: print('\n--- להחליט לפני הקלטה ---', file=sys.stderr); [print(f'שורה {n}: "{w}" → {o}', file=sys.stderr) for n, w, o in todo]

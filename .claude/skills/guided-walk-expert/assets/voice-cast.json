@@ -1,5 +1,5 @@
 {
- "note": "ליהוק מוצע, 26.12.2026. מועמדים שנבחרו לפי תיאור הספק ומדידה, עוד לא באוזן. הקולות בעברית מסווגים אצל ElevenLabs professional / high_quality (שיבוט של דובר אמיתי, לא קול שהומצא מטקסט). name = שם בספרייה, לא שם המנחה באפליקציה.",
+ "note": "ליהוק. עברית: הראשון בכל תא נבחר באוזן על ידי בעל המוצר, 26.12.2026; השני הוא קול גיבוי. אנגלית: מועמד אחד לכל תפקיד, לא נפסל ולא נבחר במפורש. קולות נוספים יתווספו בהמשך. הקולות בעברית מסווגים אצל ElevenLabs professional / high_quality (שיבוט של דובר אמיתי, לא קול שהומצא מטקסט). name = שם בספרייה, לא שם המנחה באפליקציה.",
  "model": "eleven_v3",
  "settings": {
   "stability": 0.5,
@@ -16,7 +16,8 @@
      "name": "Tamar - Calm Israeli Storyteller",
      "voice_id": "PhPWomYAknMwwIN7FAh0",
      "measured_hz": "162–174",
-     "why": "נמוך וצר, רגוע"
+     "why": "נמוך וצר, רגוע",
+     "chosen": true
     },
     {
      "name": "Liron - Warm Hebrew Female",
@@ -30,7 +31,8 @@
      "name": "Alon - Classic Documentary Narrator",
      "voice_id": "T07QiFEc1LlpeQAwToV1",
      "measured_hz": "96–100",
-     "why": "בוגר, רגוע, נשימות נשמעות"
+     "why": "בוגר, רגוע, נשימות נשמעות",
+     "chosen": true
     },
     {
      "name": "Eitan - Engaging Audiobook Narrator",
@@ -49,7 +51,8 @@
      "name": "Maya - Warm, Natural & Engaging",
      "voice_id": "DwEX1bYIaaaG9Hn19vOi",
      "measured_hz": "190–202",
-     "why": "שיחתית, נשימות נשמעות; \"שנה\" תקין ב-4 מ-4"
+     "why": "שיחתית, נשימות נשמעות; אומרים \"שנה אחת\" ולא \"שנה\"",
+     "chosen": true
     },
     {
      "name": "Liron - Warm Hebrew Female",
@@ -63,7 +66,8 @@
      "name": "Eilai - Friendly",
      "voice_id": "5ZuCTWWvxNUUVgzchR0n",
      "measured_hz": "98–99",
-     "why": "הכי הרבה נשימות בין המשפטים"
+     "why": "הכי הרבה נשימות בין המשפטים",
+     "chosen": true
     },
     {
      "name": "Noam - Easygoing & Conversational",
@@ -83,7 +87,8 @@
      "name": "Orly - Friendly, Easygoing Communicator",
      "voice_id": "96ghu3vHmoT2J9c2zbaw",
      "measured_hz": "197–210",
-     "why": "בהירה, בוגרת, קצבית"
+     "why": "בהירה, בוגרת, קצבית",
+     "chosen": true
     },
     {
      "name": "Dalit - Natural Israeli Hebrew",
@@ -97,7 +102,8 @@
      "name": "Omri - Upbeat Brand & Podcast",
      "voice_id": "bGV509WmTqTzl8CEkYQd",
      "measured_hz": "102–108",
-     "why": "קצבי, יציב בין ניסיונות"
+     "why": "קצבי, יציב בין ניסיונות",
+     "chosen": true
     },
     {
      "name": "Dorian - Expressive Young man",

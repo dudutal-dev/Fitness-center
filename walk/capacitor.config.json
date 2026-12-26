@@ -1,0 +1,3 @@
+{ "appId": "il.co.kolhaderech.app", "appName": "קול הדרך", "webDir": "www", "backgroundColor": "#05090B",
+  "android": { "useLegacyBridge": true },
+  "ios": { "contentInset": "never", "backgroundColor": "#05090B" } }

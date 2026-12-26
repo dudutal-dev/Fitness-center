@@ -1,0 +1,101 @@
+/* קול הדרך. המסך הוא מקום: תמונה אחת, מעט טקסט גדול, והקרקע הכהה היא הכפתור. הכללים: guided-walk-expert/references/ui-design.md */
+:root { --a: #FF6B4A; --ink: #fff; --bg: #05090B; --pad: 24px; --t: env(safe-area-inset-top, 0px); --b: env(safe-area-inset-bottom, 0px); --out: cubic-bezier(.23,1,.32,1); --sheet: cubic-bezier(.32,.72,0,1); color-scheme: dark; }
+* { box-sizing: border-box; min-width: 0; -webkit-tap-highlight-color: transparent; }
+html, body { margin: 0; height: 100%; background: var(--bg); overscroll-behavior: none; }
+body { color: var(--ink); font: 400 18px/1.45 'Miriam Libre', sans-serif; -webkit-text-size-adjust: 100%; user-select: none; -webkit-user-select: none; }
+h1, h2, p, ul { margin: 0; padding: 0; } ul { list-style: none; }
+button, a, input, textarea { font: inherit; color: inherit; touch-action: manipulation; }
+button { background: none; border: 0; padding: 0; margin: 0; text-align: start; cursor: pointer; border-radius: 0; }
+:focus-visible { outline: 3px solid var(--a); outline-offset: 4px; }
+.vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+bdi, .num { font-variant-numeric: tabular-nums; unicode-bidi: isolate; }
+#app { height: 100dvh; max-width: 520px; margin: 0 auto; position: relative; overflow: hidden; }
+
+/* מסך */
+.scr { position: absolute; inset: 0; display: flex; flex-direction: column; padding: calc(var(--t) + 28px) var(--pad) 0; overflow: hidden; background: var(--bg); }
+.scr.in { animation: in .4s var(--out) both; } @keyframes in { from { opacity: 0 } }
+.pic { position: absolute; inset: 0; z-index: 0; overflow: hidden; }
+.pic img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; }
+.pic img + img { animation: in .6s linear both; }
+.pic::after { content: ''; position: absolute; inset: 0; background: linear-gradient(#05090Bd9 0, #05090Bb8 26%, #05090B4d 44%, #05090B14 54%, #05090B8c 66%, #05090Be8 78%, #05090B 92%); }
+.scr > :not(.pic) { position: relative; z-index: 1; }
+.top { display: flex; justify-content: space-between; align-items: baseline; font-size: 18px; font-weight: 700; min-height: 48px; }
+.top button { min-height: 48px; padding: 0 2px; font-weight: 700; }
+.mid { flex: 1; min-height: 24px; }
+.lnk { border-bottom: 3px solid var(--a); padding-bottom: 1px; font-weight: 700; }
+.txt { font-size: 18px; font-weight: 700; border-bottom: 2px solid #fff; min-height: 44px; display: inline-flex; align-items: center; }
+.big { font-size: 60px; line-height: 1; font-weight: 700; letter-spacing: -.01em; }
+/* הקרקע: כל הרצועה התחתונה היא הפעולה */
+.go { display: block; margin: 0 calc(var(--pad) * -1); padding: 14px var(--pad) 18px; width: calc(100% + var(--pad) * 2); min-height: 96px; transition: transform .12s var(--out); transform-origin: 100% 50%; }
+.go:active { transform: scale(.97); } .go[disabled] { opacity: .75; }
+.foot { display: flex; justify-content: space-between; align-items: center; gap: 16px; min-height: 64px; padding-bottom: calc(var(--b) + 14px); }
+.foot button { min-height: 56px; display: inline-flex; align-items: center; }
+.foot button > span { border-bottom: 2px solid currentColor; font-weight: 700; font-size: 18px; }
+
+/* פתיחה */
+.moods { margin-top: 10px; } .moods button { display: block; font-size: 33px; line-height: 1; padding: 9px 0; min-height: 50px; opacity: 1; }
+.moods [aria-pressed=true] { font-weight: 700; } .moods [aria-pressed=true] span { border-bottom: 5px solid var(--a); padding-bottom: 2px; }
+.ask { font-size: 20px; } .sent { font-size: 20px; line-height: 2.1; } .sent button { display: inline; min-height: 40px; }
+.rec { margin-top: 8px; font-size: 26px; font-weight: 700; line-height: 1.2; } .rec + p { font-size: 18px; margin-top: 4px; }
+
+/* לפני היציאה */
+.name { font-size: 54px; line-height: 1.02; font-weight: 700; margin-top: 4px; text-wrap: balance; } .one { font-size: 21px; margin-top: 12px; max-width: 17em; }
+.play { min-height: 48px; display: inline-flex; align-items: center; gap: 10px; font-size: 18px; font-weight: 700; } .play i { width: 0; height: 0; border-block: 8px solid transparent; border-left: 14px solid var(--a); } .play.on i { width: 14px; height: 14px; border: 0; background: var(--a); }
+.warn { font-size: 18px; margin-top: 10px; border-inline-start: 4px solid var(--a); padding-inline-start: 12px; }
+.bar { height: 4px; background: #ffffff59; margin-top: 10px; } .bar i { display: block; height: 100%; background: var(--a); width: 0; transition: width .3s linear; }
+
+/* כל ההליכות: רצועות של מקומות */
+.list { position: absolute !important; inset: 0; overflow-y: auto; overscroll-behavior: contain; padding: 0 0 calc(var(--b) + 24px); -webkit-overflow-scrolling: touch; }
+.bar-top { position: sticky; top: 0; z-index: 3; background: var(--bg); padding: calc(var(--t) + 14px) var(--pad) 6px; display: flex; justify-content: space-between; align-items: center; } .bar-top h1 { font-size: 28px; }
+.bar-top button { min-height: 48px; font-weight: 700; border-bottom: 0; }
+.fam { font-size: 20px; font-weight: 700; padding: 26px var(--pad) 10px; }
+.strip { display: block; position: relative; width: 100%; height: 148px; overflow: hidden; margin-bottom: 3px; padding: 0 var(--pad); }
+.strip img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% var(--y, 42%); transition: transform .4s var(--out); } .strip:active img { transform: scale(1.03); }
+.strip::after { content: ''; position: absolute; inset: 0; background: linear-gradient(to left, #05090Bf0, #05090Bd6 52%, #05090Bb8 72%, #05090B33 92%, #05090B1a); }
+.strip div { position: absolute; z-index: 1; inset-block: 0; inset-inline: var(--pad); display: flex; flex-direction: column; justify-content: center; } .strip b { font-size: 32px; line-height: 1.1; } .strip span { font-size: 18px; margin-top: 5px; } .strip em { font-style: normal; color: var(--a); font-weight: 700; }
+
+/* חי */
+.live .stage { font-size: 58px; line-height: 1; font-weight: 700; text-wrap: balance; transition: opacity .4s; } .live .now { font-size: 21px; margin-top: 14px; } .live .cap { font-size: 25px; line-height: 1.35; margin-top: 18px; max-width: 15em; }
+.live .clock { font-size: 112px; line-height: .95; font-weight: 700; letter-spacing: -.03em; direction: ltr; text-align: right; } .live .word { font-size: 34px; font-weight: 700; color: var(--a); min-height: 1.3em; margin-top: 6px; } .live .meas { font-size: 22px; }
+.road { position: relative; height: 22px; margin: 0 0 6px; } .road::before { content: ''; position: absolute; inset-inline: 0; top: 10px; height: 2px; background: #fff; } .road i { position: absolute; top: 7px; height: 8px; inset-inline-start: 0; background: var(--a); width: 0; } .road b { position: absolute; top: 2px; width: 2px; height: 18px; background: #fff; }
+.paused .pic { filter: saturate(.35) brightness(.7); }
+.menu button { display: block; font-size: 24px; min-height: 60px; font-weight: 700; } .menu small { font-size: 18px; font-weight: 400; display: block; }
+.pic img.near { transform: scale(var(--z, 1)); transform-origin: 50% 58%; transition: transform 2s linear; }
+.map { position: absolute !important; inset: 0; z-index: 2 !important; background: #101a1f; } .map .x { position: absolute; z-index: 3; top: calc(var(--t) + 16px); inset-inline-start: 16px; background: var(--bg); padding: 0 18px; min-height: 56px; font-weight: 700; }
+.rmap-tiles, .rmap-line { position: absolute; inset: 0; width: 100%; height: 100%; overflow: hidden; } .rmap-tiles { filter: grayscale(1) invert(1) contrast(.85) brightness(.75); } .rmap-tiles img { position: absolute; left: 0; top: 0; width: 256px; height: 256px; }
+.rmap-line polyline { fill: none; stroke-linecap: round; stroke-linejoin: round; } .rmap-line .edge { stroke: #05090B; stroke-width: 11; } .rmap-line .path { stroke: var(--a); stroke-width: 6; } .rmap-line .a { fill: #fff; } .rmap-line .b { fill: var(--a); stroke: #fff; stroke-width: 3; } .rmap-line .halo { fill: #fff3; }
+.rmap-credit { position: absolute; left: 0; bottom: var(--b); background: #05090Bcc; font-size: 14px; padding: 4px 8px; direction: ltr; }
+
+/* "זה יותר מדי" */
+.plain { background: #0B1D24; justify-content: flex-end; } .plain .line { font-size: 40px; line-height: 1.25; font-weight: 700; margin: auto 0; max-width: 11em; } .plain .help { font-size: 18px; margin-bottom: 14px; } .plain .help a { font-weight: 700; }
+.two { display: grid; gap: 4px; padding-bottom: calc(var(--b) + 14px); } .two button { min-height: 76px; font-size: 34px; font-weight: 700; }
+
+/* סיום */
+textarea { width: 100%; background: none; border: 0; border-bottom: 3px solid var(--a); font-size: 24px; line-height: 1.35; font-weight: 700; padding: 8px 0; resize: none; border-radius: 0; user-select: text; -webkit-user-select: text; } textarea::placeholder { color: #fff; opacity: .85; font-weight: 400; } textarea:focus { outline: none; }
+.feel { display: flex; gap: 20px; flex-wrap: wrap; } .feel button { min-height: 52px; font-size: 21px; } .feel [aria-pressed=true] { font-weight: 700; border-bottom: 4px solid var(--a); }
+.stats { display: flex; gap: 28px; font-size: 18px; } .stats b { display: block; font-size: 38px; line-height: 1.1; }
+.trace { width: 100%; flex: 1; min-height: 60px; } .trace path { fill: none; stroke: var(--a); stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 1; stroke-dashoffset: 1; animation: trace .9s .3s var(--out) forwards; } @keyframes trace { to { stroke-dashoffset: 0 } } .trace circle { fill: #fff; }
+
+.fin .pic::after { background: linear-gradient(#05090Bd9 0, #05090B80 24%, #05090B40 36%, #05090Bd9 50%, #05090Bf2 66%, #05090B); }
+.fine { font-size: 16px; }
+
+.home .pic::after { background: linear-gradient(#05090Bd9 0, #05090Bc7 34%, #05090Ba6 44%, #05090B26 54%, #05090Bbf 65%, #05090Be8 74%, #05090B 90%); }
+.prep .pic::after { background: linear-gradient(#05090Bd9 0, #05090Bbf 28%, #05090B33 40%, #05090B14 52%, #05090Bbf 64%, #05090Beb 74%, #05090B 90%); }
+.work .pic::after { background: linear-gradient(#05090Bd9 0, #05090Bbf 30%, #05090B99 38%, #05090B26 48%, #05090B8c 66%, #05090Be8 78%, #05090B 92%); }
+
+/* חלונית */
+.veil { position: absolute; inset: 0; z-index: 20; background: #05090Bb3; animation: in .25s both; } .sheet { position: absolute; z-index: 21; inset-inline: 0; bottom: 0; max-height: 82%; overflow-y: auto; background: #0D1518; padding: 26px var(--pad) calc(var(--b) + 22px); animation: up .36s var(--sheet) both; } @keyframes up { from { transform: translateY(100%) } }
+.sheet h2 { font-size: 24px; margin-bottom: 10px; } .opt { display: flex; justify-content: space-between; align-items: center; width: 100%; min-height: 60px; font-size: 24px; border-top: 1px solid #ffffff40; gap: 12px; } .opt small { font-size: 18px; } .opt[aria-checked=true] { font-weight: 700; } .opt[aria-checked=true] > span:first-child { border-bottom: 4px solid var(--a); }
+.sheet p { font-size: 18px; margin-top: 10px; } .sheet .steps li { display: flex; justify-content: space-between; border-top: 1px solid #ffffff40; padding: 11px 0; }
+
+/* יומן והגדרות */
+.page { padding: 0 var(--pad); } .entry { display: block; width: 100%; border-top: 1px solid #ffffff40; padding: 16px 0; } .entry b { font-size: 24px; display: block; } .entry q { display: block; quotes: none; font-size: 21px; margin-top: 6px; border-inline-start: 4px solid var(--a); padding-inline-start: 12px; } .page h2 { font-size: 24px; margin: 30px 0 8px; } .page p { margin-bottom: 10px; user-select: text; -webkit-user-select: text; }
+.toast { position: absolute; z-index: 30; inset-inline: var(--pad); top: calc(var(--t) + 18px); background: #fff; color: #05090B; padding: 14px 18px; font-weight: 700; animation: in .2s both; }
+.name.long { font-size: 44px; }
+@media (hover: hover) and (pointer: fine) { .txt:hover, .foot button:hover > span, .opt:hover > span:first-child { color: var(--a); } }
+@media (max-height: 700px) {
+  .home .pic::after { background: linear-gradient(#05090Bd9 0, #05090Bcc 46%, #05090B80 54%, #05090Bbf 60%, #05090Beb 70%, #05090B 88%); }
+  .prep .pic::after { background: linear-gradient(#05090Bd9 0, #05090Bcc 32%, #05090B4d 42%, #05090B40 48%, #05090Bd9 57%, #05090Beb 72%, #05090B 88%); }
+  .work .pic::after { background: linear-gradient(#05090Bd9 0, #05090Bcc 40%, #05090B40 52%, #05090Bcc 68%, #05090B 88%); }
+  .one { font-size: 19px; margin-top: 8px; } .two button { min-height: 60px; font-size: 28px; } .mid { min-height: 8px; } .fine { line-height: 1.3; } .live .cap { font-size: 22px; margin-top: 12px; } .moods button { font-size: 29px; padding: 6px 0; min-height: 44px; } .name { font-size: 46px; } .live .stage { font-size: 48px; } .live .clock { font-size: 92px; } .big { font-size: 52px; } .go { min-height: 88px; padding-block: 10px; } .scr { padding-top: calc(var(--t) + 16px); } }
+@media (prefers-reduced-motion: reduce) { .sheet { animation: in .2s both; } .trace path { animation-duration: .01s; } .pic img.near { transform: none; } .go:active, .strip:active img { transform: none; } }

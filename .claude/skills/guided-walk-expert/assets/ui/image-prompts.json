@@ -30,6 +30,42 @@
   "finish": {
    "he": "סיום: מסלול מלמעלה",
    "prompt": "Straight-down aerial drone photograph of a real volcanic crater lake, intense turquoise and emerald water, dark rust and black crater rim, and one thin pale walking trail forming a complete closed loop around the lake on the rim, tiny details of scree and shrubs. The lake and trail are in the upper half; the lower 40 percent is dark lava field in shadow."
+  },
+  "senses": {
+   "he": "חמישה חושים: סמטה אחרי גשם",
+   "prompt": "Awakened senses. An ordinary adult seen from behind walks slowly through a narrow old stone alley just after rain, one open hand trailing along a wall covered with wet vivid green leaves; drops on the leaves are sharp, laundry and a crimson bougainvillea move in the wind far above, wet cobbles mirror a strip of clear cobalt evening sky."
+  },
+  "metta": {
+   "he": "לב רחב: רציף עם אנשים",
+   "prompt": "Warm-hearted attention to strangers. A long wooden seaside promenade at the last minute of sunset; one ordinary adult seen from behind walks toward several other unhurried people who pass by at a distance, all as dark soft silhouettes without faces, sky saturated rose and vermilion above a calm deep violet sea."
+  },
+  "gratitude": {
+   "he": "הודיה: שדה חיטה",
+   "prompt": "Gratitude. An older adult with grey hair seen from behind walks on a narrow footpath through tall ripe golden wheat, open palm lightly brushing the tops of the ears, low warm late-afternoon light from the side, a single huge old carob tree ahead, deep clean blue sky."
+  },
+  "evening": {
+   "he": "סוף היום: חלונות נדלקים",
+   "prompt": "End of the day. An ordinary adult seen from behind strolls slowly down a quiet residential street on a hill in deep blue dusk; a few distant windows glow warm amber, cypress trees are black silhouettes, the last thin line of orange lies over a far valley with small town lights, wet asphalt."
+  },
+  "wish": {
+   "he": "משאלה אחת: ראש ההר",
+   "prompt": "One wish. An ordinary adult seen from behind walks up the last metres of a pale footpath along a bare mountain spur toward the very edge of a vast desert valley at first light, a single far summit catches intense orange sun while everything else is still deep blue-violet."
+  },
+  "forest": {
+   "he": "רחצת יער: אלונים וערפל",
+   "prompt": "Forest bathing. An ordinary adult seen from behind stands still on a soft narrow path among enormous ancient mossy oaks and ferns, looking up; saturated emerald green, real morning mist between the trunks, thin shafts of natural light far away, damp black bark."
+  },
+  "easy_walk": {
+   "he": "הליכה קלה: טיילת בבוקר",
+   "prompt": "Easy everyday walk. An ordinary adult in simple comfortable clothes and sneakers walks relaxed, arms loose, seen from behind, on a curving pale path along a turquoise sea with white limestone cliffs, clean bright morning, deep saturated blue sky, wild yellow flowers along the path."
+  },
+  "intervals": {
+   "he": "אינטרוולים: גשר אדום",
+   "prompt": "Interval training walk. A fit adult in dark sportswear in a strong fast walking stride, both feet close to the ground, bent arms, clearly walking and not running, seen from behind in the centre of a long red steel pedestrian bridge whose repeating girders make strong rhythm toward the vanishing point, wet deck, dramatic dark indigo sky before a storm, hard low side light on the red steel."
+  },
+  "icon": {
+   "he": "אייקון: דרך מתעקלת",
+   "prompt": "Straight-down aerial drone photograph of one single road making one bold smooth S curve from the bottom to the top of the frame through a completely black lava field, the road freshly painted in vivid coral-orange morning light, nothing else in the frame, extremely simple graphic composition, strong contrast."
   }
  }
 }

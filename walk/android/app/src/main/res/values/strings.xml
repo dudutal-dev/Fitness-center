@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">קול הדרך</string>
+    <string name="title_activity_main">קול הדרך</string>
+    <string name="package_name">il.co.kolhaderech.app</string>
+    <string name="custom_url_scheme">il.co.kolhaderech.app</string>
+    <string name="capacitor_background_geolocation_notification_channel_name">הליכה פעילה</string>
+    <string name="capacitor_background_geolocation_notification_icon">drawable/ic_walk</string>
+    <string name="capacitor_background_geolocation_notification_color">#FF6B4A</string>
+</resources>

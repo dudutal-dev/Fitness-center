@@ -53,7 +53,7 @@ export async function sendPush(subscription, payloadObj, vapid, { ttl = 3600, ur
   const res = await fetch(subscription.endpoint, {
     method: 'POST',
     headers: { Authorization: await vapidAuth(subscription.endpoint, vapid), 'Content-Encoding': 'aes128gcm', 'Content-Type': 'application/octet-stream', TTL: String(ttl), Urgency: urgency },
-    body,
+    body, redirect: 'manual', signal: AbortSignal.timeout(10000),   // שרת דחיפה שלא עונה לא מעכב את כל השאר, והפניות לא אוכלות את מכסת הבקשות של הריצה
   });
   return res.status;
 }

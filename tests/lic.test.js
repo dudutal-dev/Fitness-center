@@ -18,7 +18,7 @@ const DAY = 864e5;
 
 test('licences: admin password, issuing a link, one phone per link, expiry, revoke, reset', async () => {
   const env = makeEnv();
-  assert.deepEqual(APPS, ['lohem', 'studio', 'calisthenics', 'behind', 'breathe']);
+  assert.deepEqual(APPS, ['lohem', 'studio', 'calisthenics', 'behind', 'breathe', 'mova2', 'walk']);
   // ברירת מחדל: האפליקציה פתוחה לכולם
   const cfg = async (app) => (await worker.fetch(new Request(`https://w.dev/lic/cfg?app=${app}`, { headers: { Origin: ORIGIN } }), env));
   const r0 = await cfg('studio'); assert.equal(r0.headers.get('Access-Control-Allow-Origin'), ORIGIN); assert.deepEqual(await r0.json(), { enforce: false });
@@ -38,7 +38,7 @@ test('licences: admin password, issuing a link, one phone per link, expiry, revo
   assert.ok(made.ok && /^P\.[a-z0-9]{8}\.[A-Za-z0-9_-]{22}$/.test(made.token));
   let list = await admin('list');
   assert.equal(list.passes.length, 1); assert.equal(list.passes[0].name, 'יוסי'); assert.equal(list.passes[0].token, made.token);
-  assert.ok(Math.abs(list.passes[0].exp - list.now - 30 * DAY) < 5000); assert.deepEqual(list.cfg, { lohem: false, studio: false, calisthenics: false, behind: false, breathe: false });
+  assert.ok(Math.abs(list.passes[0].exp - list.now - 30 * DAY) < 5000); assert.deepEqual(list.cfg, { lohem: false, studio: false, calisthenics: false, behind: false, breathe: false, mova2: true, walk: true });
 
   // הפעלה: טלפון אחד בלבד, רק באפליקציה שלה הונפק, וחתימה מזויפת נדחית
   const A = 'phoneaaaa1', B = 'phonebbbb2';
@@ -193,4 +193,56 @@ test('calendar feed: the schedule is stored and served as a subscribable calenda
   ics = await (await get(id)).text(); assert.match(ics, /BEGIN:VCALENDAR/); assert.equal((ics.match(/BEGIN:VEVENT/g) || []).length, 0);
   assert.deepEqual(Object.keys(JSON.parse(env.kv.get('cal:' + id))).sort(), ['calName', 'desc', 'mins', 'settings', 'title']);
   assert.equal((await get('00000000-0000-0000-0000-000000000000')).status, 404); assert.equal((await get('nope')).status, 404);
+});
+
+// ───── מכסת הכתיבות של האחסון (25.11.2026) ─────
+test('licences: storage write quota — few writes, and a failed write does not lock anyone out', async () => {
+  const env = makeEnv(); let writes = 0, fail = false; const put0 = env.SUBS.put;
+  env.SUBS.put = async (k, v, o) => { if (fail) throw new Error('KV put() limit exceeded for the day.'); writes++; return put0(k, v, o); };
+  const pw = 'correct horse', admin = (op, o = {}) => post(env, 'admin', { pw, op, ...o });
+  await admin('claim'); const made = await admin('create', { app: 'studio', name: 'x', days: 30 });
+  const dev = 'phonecccc3', act = await post(env, 'activate', { app: 'studio', token: made.token, dev });
+  assert.equal(act.ok, true, JSON.stringify(act));
+  // אישור כניסה (זיהוי פנים): נכתב פעם אחת, ולא בכל פעולת ניהול
+  const sess = 'S'.repeat(40); await env.SUBS.put('lic:sess:' + sess, String(Date.now()), {}); writes = 0;
+  for (let i = 0; i < 5; i++) assert.equal((await post(env, 'admin', { sess, op: 'list' })).ok, true);
+  assert.equal(writes, 0, 'חמש פעולות ניהול בלי כתיבה');
+  env.kv.set('lic:sess:' + sess, String(Date.now() - 11 * 60e3)); await post(env, 'admin', { sess, op: 'list' }); assert.equal(writes, 1, 'אחרי עשר דקות האישור מתחדש');
+  env.kv.set('lic:sess:' + sess, '1'); assert.equal((await post(env, 'admin', { sess, op: 'list' })).ok, true, 'אישור בפורמט הישן עדיין תקף');
+  // המכסה נגמרה: בדיקת רישיון ממשיכה לעבוד, פעולת ניהול שכותבת מחזירה תשובה מסודרת, והאפליקציות לא ננעלות
+  fail = true;
+  const p = JSON.parse(env.kv.get('lic:p:' + made.id)); p.devs[0].seen = Date.now() - 3600e3; env.kv.set('lic:p:' + made.id, JSON.stringify(p));
+  assert.equal((await post(env, 'check', { id: made.id, dev })).ok, true, 'הרישיון בתוקף גם כשרישום הפתיחה נכשל');
+  const r = await worker.fetch(new Request('https://w.dev/lic/admin', { method: 'POST', headers: { Origin: ORIGIN }, body: JSON.stringify({ pw, op: 'create', app: 'studio', name: 'y', days: 30 }) }), env);
+  assert.equal(r.status, 503); assert.equal(r.headers.get('Access-Control-Allow-Origin'), ORIGIN); assert.deepEqual(await r.json(), { ok: false, why: 'busy' });
+  assert.equal((await post(env, 'admin', { pw, op: 'list' })).ok, true, 'קריאה ממשיכה לעבוד');
+  const u = await worker.fetch(new Request('https://w.dev/lic/use', { method: 'POST', headers: { Origin: ORIGIN }, body: JSON.stringify({ app: 'studio', ev: { 'screen:home': 1 } }) }), env);
+  assert.equal(u.status, 503, 'דיווח שימוש שלא נשמר — הטלפון ישלח שוב');
+  await assert.rejects(post(env, 'activate', { app: 'studio', token: made.token, dev: 'phonedddd4' }), 'הפעלה חדשה נכשלת כשגיאת שרת, והאפליקציה מפרשת אותה כ"אין תשובה"');
+});
+
+test('MOVA 2 has its own licences: locked by default, and links do not cross between MOVA and MOVA 2', async () => {
+  const env = makeEnv(), admin = (op, o = {}) => post(env, 'admin', { pw: 'correct horse', op, ...o });
+  const cfg = async (app) => (await worker.fetch(new Request(`https://w.dev/lic/cfg?app=${app}`, { headers: { Origin: ORIGIN } }), env)).json();
+  assert.deepEqual(await cfg('mova2'), { enforce: true }); assert.deepEqual(await cfg('studio'), { enforce: false });
+  await admin('claim');
+  const m1 = await admin('create', { app: 'studio', name: 'א', days: 30 }), m2 = await admin('create', { app: 'mova2', name: 'ב', days: 30 });
+  assert.equal((await post(env, 'activate', { token: m1.token, dev: 'phoneaaaa1', app: 'mova2' })).why, 'bad');
+  assert.equal((await post(env, 'activate', { token: m2.token, dev: 'phoneaaaa1', app: 'studio' })).why, 'bad');
+  assert.equal((await post(env, 'activate', { token: m2.token, dev: 'phoneaaaa1', app: 'mova2' })).ok, true);
+  assert.equal((await post(env, 'activate', { token: m1.token, dev: 'phoneaaaa1', app: 'studio' })).ok, true);
+  // האכיפה של כל אפליקציה נפרדת, ובחירה במסך הניהול גוברת על ברירת המחדל
+  await admin('cfg', { app: 'mova2', enforce: false }); assert.deepEqual(await cfg('mova2'), { enforce: false });
+  await admin('cfg', { app: 'studio', enforce: true }); assert.deepEqual(await cfg('mova2'), { enforce: false }); assert.deepEqual(await cfg('studio'), { enforce: true });
+  await admin('revoke', { id: m1.id, on: true });
+  assert.equal((await post(env, 'check', { id: m2.id, dev: 'phoneaaaa1' })).ok, true);
+});
+
+test('קול הדרך: נעולה מהיום הראשון, מכתובת משלה, וקישור שלה לא עובד באפליקציה אחרת', async () => {
+  const env = makeEnv(), O = 'https://kol-haderech.dudu-tal.workers.dev', cfg = async (app) => worker.fetch(new Request(`https://w.dev/lic/cfg?app=${app}`, { headers: { Origin: O } }), env);
+  const r = await cfg('walk'); assert.equal(r.headers.get('Access-Control-Allow-Origin'), O); assert.deepEqual(await r.json(), { enforce: true });
+  assert.deepEqual(await (await cfg('studio')).json(), { enforce: false });
+  await post(env, 'admin', { op: 'claim', pw: 'correct horse' }); const m = await post(env, 'admin', { op: 'create', pw: 'correct horse', app: 'walk', name: 'בודק', days: 30 });
+  assert.equal((await post(env, 'activate', { token: m.token, dev: 'abcdefgh1', app: 'studio' })).why, 'bad'); assert.equal((await post(env, 'activate', { token: m.token, dev: 'abcdefgh1', app: 'walk' })).ok, true);
+  assert.equal((await post(env, 'activate', { token: m.token, dev: 'abcdefgh2', app: 'walk' })).why, 'used');
 });

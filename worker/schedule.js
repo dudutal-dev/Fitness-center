@@ -4,14 +4,18 @@
 export const COACH = { ori: 'אורי', noa: 'נועה', maya: 'מאיה', tamar: 'תמר', guy: 'גיא', shira: 'שירה', lia: 'ליה', yael: 'יעל' };
 const WINDOW = 5; // דקות — הקרון רץ כל 5 דקות
 
+// השעון המקומי. אזור זמן שלא קיים נחשב כשעון ישראל, ותאריך פגום כאילו אינו: רשומה אחת לא מפילה את התזכורות של כולם (27.12.2026)
+const FMT = new Map();   // בנייה של Intl יקרה: פעם אחת לכל אזור זמן
+const fmt = (tz) => { if (FMT.size > 50) FMT.clear(); if (!FMT.has(tz)) FMT.set(tz, new Intl.DateTimeFormat('en-US', { timeZone: tz, hourCycle: 'h23', weekday: 'short', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit' })); return FMT.get(tz); };
+export const validTz = (tz) => { try { return typeof tz === 'string' && !!tz && !!fmt(tz); } catch { return false; } };
+export const validDate = (d) => !!d && (typeof d === 'string' || typeof d === 'number') && Number.isFinite(+new Date(d));
 export function localNow(tz, now = new Date()) {
-  const parts = Object.fromEntries(new Intl.DateTimeFormat('en-US', { timeZone: tz || 'Asia/Jerusalem', hourCycle: 'h23', weekday: 'short', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit' })
-    .formatToParts(now).map((p) => [p.type, p.value]));
+  const parts = Object.fromEntries(fmt(validTz(tz) ? tz : 'Asia/Jerusalem').formatToParts(now).map((p) => [p.type, p.value]));
   const dow = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'].indexOf(parts.weekday);
   return { date: `${parts.year}-${parts.month}-${parts.day}`, dow, min: Number(parts.hour) * 60 + Number(parts.minute) };
 }
 
-const toMin = (hhmm) => { const [h, m] = String(hhmm || '0:0').split(':').map(Number); return h * 60 + (m || 0); };
+const toMin = (hhmm) => { const [h, m] = String(hhmm || '0:0').slice(0, 5).split(':').map(Number); return h * 60 + (m || 0); };
 const inWindow = (min, target) => min >= target && min < target + WINDOW;
 const pick = (arr, seed) => arr[Math.abs(seed) % arr.length];
 
@@ -35,7 +39,7 @@ function texts(sub, seed) {
       { title: '💧 הפסקת מים', body: `${n}כוס מים עכשיו. ${army ? 'בשטח ובחום — לשתות לפני שצמאים.' : 'עדיף לשתות לפני שצמאים.'}` },
       { title: '💧 שתייה', body: `${n}${f ? 'שתי' : 'שתה'} כוס מים ו${f ? 'סמני' : 'סמן'} באפליקציה.` },
     ], seed),
-    weigh: { title: '⚖️ שקילה שבועית', body: `${n}בבוקר, אחרי שירותים ולפני אוכל — ${f ? 'עלי' : 'עלה'} על המשקל ו${f ? 'רשמי' : 'רשום'}.` },
+    weigh: { title: '⚖️ שקילה שבועית', body: `${n}${sub.app === 'mova2' ? 'בבוקר, מיד אחרי הקימה' : 'בבוקר, אחרי שירותים ולפני אוכל'} — ${f ? 'עלי' : 'עלה'} על המשקל ו${f ? 'רשמי' : 'רשום'}.` },
     comeback: { title: `${coach}: חסר לי ${f ? 'אותך' : 'אותך'} 👀`, body: `${n}עברו כמה ימים מהאימון האחרון. ${sub.coach === 'yael' ? 'אפילו שיעור קצר ורגוע שומר על הרצף.' : sub.coach === 'tamar' ? 'אפילו עשר דקות של מוביליטי שומרות על הרצף.' : ['guy', 'shira'].includes(sub.coach) ? 'אפילו ריצה קצרה וקלה שומרת על הרצף.' : army ? 'אפילו אימון שטח קצר שומר על הרצף.' : 'אפילו אימון קצר שומר על הרצף.'}` },
   };
 }
@@ -46,7 +50,8 @@ export function dueReminders(sub, now = new Date()) {
   const sent = sub.sent || {};
   const out = [];
   const T = texts(sub, L.min + L.dow);
-  const trainedToday = sub.lastWorkout && localNow(sub.tz, new Date(sub.lastWorkout)).date === L.date;
+  const last = validDate(sub.lastWorkout) ? new Date(sub.lastWorkout) : null;
+  const trainedToday = last && localNow(sub.tz, last).date === L.date;
   if (s.workout?.on && (s.workout.days || []).includes(L.dow) && inWindow(L.min, toMin(s.workout.times?.[L.dow] || s.workout.time)) && !trainedToday) {
     const key = `workout:${L.date}`;
     if (!sent[key]) out.push({ key, tag: 'workout', url: './#/home', ...T.workout });
@@ -63,8 +68,8 @@ export function dueReminders(sub, now = new Date()) {
     const key = `weigh:${L.date}`;
     if (!sent[key]) out.push({ key, tag: 'weigh', url: './#/progress', ...T.weigh });
   }
-  if (s.comeback?.on && sub.lastWorkout && inWindow(L.min, toMin('19:00'))) {
-    const days = (now - new Date(sub.lastWorkout)) / 864e5;
+  if (s.comeback?.on && last && inWindow(L.min, toMin('19:00'))) {
+    const days = (now - last) / 864e5;
     const key = `comeback:${L.date}`;
     const lastCb = Object.keys(sent).filter((k) => k.startsWith('comeback:')).sort().pop();
     const recent = lastCb && (new Date(L.date) - new Date(lastCb.slice(9))) / 864e5 < 2;

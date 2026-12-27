@@ -1,4 +1,4 @@
-// רישיונות (קישורי הפעלה אישיים) לאפליקציות: LOHEM, סטודיו כושר, קליסתניקס, "מאחורי הקלעים" (behind) ו"נשימה" (breathe).
+// רישיונות (קישורי הפעלה אישיים) לאפליקציות: LOHEM, סטודיו כושר, קליסתניקס, "מאחורי הקלעים" (behind), "נשימה" (breathe), MOVA 2 (mova2) ו"קול הדרך" (walk).
 // אותו מנגנון כמו באפליקציות אתונה וליסבון (athens/push-worker/lic.js), בלי "מקומות לקבוצה".
 // הכול נשמר ב-KV (binding בשם SUBS) תחת המפתחות lic:*.
 //   lic:key            מפתח ההנפקה הראשי (HMAC). נוצר בשרת ולא יוצא ממנו.
@@ -13,7 +13,10 @@
 const te = new TextEncoder();
 const b64u = (buf) => btoa(String.fromCharCode(...new Uint8Array(buf))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
 const DAY = 86400e3, STALE = 60 * DAY, MAX_DEV = 1;
-export const APPS = ['lohem', 'studio', 'calisthenics', 'behind', 'breathe'];
+export const APPS = ['lohem', 'studio', 'calisthenics', 'behind', 'breathe', 'mova2', 'walk'];
+// דרישת קישור כל עוד לא נבחר אחרת במסך הניהול: MOVA 2 וקול הדרך נעולות מהיום הראשון; בשאר האפליקציות ברירת המחדל נשארת פתוחה, כמו שהייתה
+const LOCKED = ['mova2', 'walk'];
+const enforced = async (env, app) => { const c = await env.SUBS.get('lic:cfg:' + app, 'json'); return typeof c?.enforce === 'boolean' ? c.enforce : LOCKED.includes(app); };
 
 async function hmacKey(env) {
   let k = await env.SUBS.get('lic:key');
@@ -104,7 +107,7 @@ export async function lic(req, env, url, json, now = Date.now()) {
   const path = url.pathname.slice(5);
   if (path === 'cfg') {
     const app = url.searchParams.get('app'); if (!APPS.includes(app)) return json({ error: 'bad app' }, 400);
-    return json({ enforce: !!((await env.SUBS.get('lic:cfg:' + app, 'json')) || {}).enforce });
+    return json({ enforce: await enforced(env, app) });
   }
   if (req.method !== 'POST') return json({ error: 'method' }, 405);
   let b; try { b = await req.json(); } catch { return json({ error: 'bad json' }, 400); }
@@ -196,7 +199,7 @@ export async function lic(req, env, url, json, now = Date.now()) {
       await putPass(env, p); return json({ ok: true, id: p.id, token: await token(env, p.id) });
     }
     if (b.op === 'list') {
-      const cfg = {}; for (const a of APPS) cfg[a] = !!((await env.SUBS.get('lic:cfg:' + a, 'json')) || {}).enforce;
+      const cfg = {}; for (const a of APPS) cfg[a] = await enforced(env, a);
       const out = []; let cursor;
       do {
         const r = await env.SUBS.list({ prefix: 'lic:p:', cursor }); cursor = r.list_complete ? null : r.cursor;
